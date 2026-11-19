@@ -9,8 +9,8 @@ from __future__ import annotations
 
 from briefing.ingest import Item
 
-NOTE = ("*Automated headline digest: the analysis for this section could not be generated "
-        "this edition (Claude usage limit or outage).*")
+NOTE = ("*Solo titoli automatici: l'analisi di questa sezione non è stata generata in questa "
+        "edizione (limite di utilizzo di Claude o guasto).*")
 
 
 def _line(it: Item) -> str:
@@ -24,13 +24,13 @@ def _line(it: Item) -> str:
 
 def section(items: list[Item], limit: int = 8) -> str:
     if not items:
-        return NOTE + "\n\nNo fresh headlines from the feeds for this section."
+        return NOTE + "\n\nNessun titolo recente dai feed per questa sezione."
     return NOTE + "\n\n" + "\n".join(_line(i) for i in items[:limit])
 
 
 def glance(items: list[Item], limit: int = 10) -> str:
     """Front-page fallback when the editor run fails: the top-ranked headlines."""
     if not items:
-        return "No fresh headlines available."
-    return ("*Top headlines by relevance (editor summary unavailable this edition).*\n\n"
+        return "Nessun titolo recente disponibile."
+    return ("*Titoli principali per rilevanza (riassunto non disponibile in questa edizione).*\n\n"
             + "\n".join(f"- **{i.title}** ({i.source})" for i in items[:limit]))

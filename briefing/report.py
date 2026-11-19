@@ -14,11 +14,12 @@ from datetime import datetime
 import markdown as md
 
 from briefing.dispatch import MARKETS, EditionSpec, Section, local_now
+from briefing.i18n import date_it, t
 from briefing.markets import GROUPS, Quote
 
 _MD_EXTENSIONS = ["tables", "sane_lists"]
 _SAFE_HREF = re.compile(r'href="(?!https?://)[^"]*"')
-_SOURCES_P = re.compile(r"<p><em>(Sources?:)")
+_SOURCES_P = re.compile(r"<p><em>(Sources?:|Fonti:|Fonte:)")
 
 
 def _slug(text: str) -> str:
@@ -45,7 +46,7 @@ def _pct(v: float | None) -> str:
 
 def markets_html(quotes: list[Quote]) -> str:
     if not quotes:
-        return "<p><em>Market data unavailable this edition.</em></p>"
+        return "<p><em>Dati di mercato non disponibili in questa edizione.</em></p>"
     by_label = {q.label: q for q in quotes}
     blocks = []
     for group, instruments in GROUPS.items():
@@ -55,11 +56,12 @@ def markets_html(quotes: list[Quote]) -> str:
         trs = "".join(
             f"<tr><td>{html.escape(q.label)}</td><td class=\"num\">{_fmt_num(q.last)}</td>"
             f"{_pct(q.change_pct)}{_pct(q.week_pct)}</tr>" for q in rows)
-        blocks.append(f'<div class="mkt"><table class="markets"><thead><tr><th>{group}</th>'
-                      f'<th class="num">Last</th><th class="num">Day</th><th class="num">Week</th>'
+        blocks.append(f'<div class="mkt"><table class="markets"><thead><tr><th>{t(group)}</th>'
+                      f'<th class="num">Ultimo</th><th class="num">Giorno</th>'
+                      f'<th class="num">Settimana</th>'
                       f"</tr></thead><tbody>{trs}</tbody></table></div>")
-    note = ('<p class="sources"><em>Delayed exchange quotes, last daily close (Yahoo Finance). '
-            "Prices, not policy facts.</em></p>")
+    note = ('<p class="sources"><em>Quotazioni ritardate, ultima chiusura giornaliera (Yahoo '
+            "Finance). Sono prezzi, non decisioni politiche.</em></p>")
     return '<div class="mkt-grid">' + "".join(blocks) + "</div>" + note
 
 
@@ -95,7 +97,7 @@ CSS = """
   size: A4; margin: 20mm 17mm 20mm 17mm;
   @top-left { content: string(edition) " · " string(date); font-size: 7.5pt; color: #6b7280; }
   @top-right { content: string(part); font-size: 7.5pt; color: #6b7280; }
-  @bottom-center { content: "Page " counter(page) " of " counter(pages);
+  @bottom-center { content: "Pagina " counter(page) " di " counter(pages);
                    font-size: 7.5pt; color: #6b7280; }
 }
 @page :first { @top-left { content: none; } @top-right { content: none; } }
@@ -183,45 +185,47 @@ _ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
 def render_html(spec: EditionSpec, now: datetime, bodies: dict[str, str], quotes: list[Quote],
                 meta_line: str = "", phone: bool = False) -> str:
     loc = local_now(now)
-    title = f"{spec.title} — {loc:%d %B %Y}"
+    title = f"{t(spec.title)} — {date_it(loc, weekday=False)}"
     first, rest = spec.parts[0], spec.parts[1:]
 
     def section_html(s: Section) -> str:
         body = markets_html(quotes) if s.desk == MARKETS else _body_html(bodies.get(s.heading, ""))
-        return f'<h2 id="{_slug(s.heading)}">{html.escape(s.heading)}</h2>{body}'
+        return f'<h2 id="{_slug(s.heading)}">{html.escape(t(s.heading))}</h2>{body}'
 
     out = [
         '<div class="masthead"><div class="brand">Global Intelligence</div>'
-        f"<h1>{html.escape(spec.title)}</h1>"
-        f'<div class="date" data-short="{loc:%d %B %Y}">{loc:%A %d %B %Y} · {loc:%H:%M} Italy time</div>'
+        f"<h1>{html.escape(t(spec.title))}</h1>"
+        f'<div class="date" data-short="{date_it(loc, weekday=False)}">'
+        f"{date_it(loc).capitalize()} · ore {loc:%H:%M}</div>"
         + (f'<div class="meta">{html.escape(meta_line)}</div>' if meta_line else "")
         + "</div>",
     ]
     glance = first.sections[0]
     out.append(f'<div class="glance">{section_html(glance)}</div>')
 
-    toc = ['<div class="toc"><h2>Contents</h2><ol>']
+    toc = ['<div class="toc"><h2>Indice</h2><ol>']
     for s in first.sections[1:]:
-        toc.append(f'<li class="sec"><a href="#{_slug(s.heading)}">{html.escape(s.heading)}</a></li>')
+        toc.append(f'<li class="sec"><a href="#{_slug(s.heading)}">{html.escape(t(s.heading))}</a></li>')
     for i, part in enumerate(rest):
-        toc.append(f'<li class="part">{_ROMAN[i]}. {html.escape(part.title)}</li>')
+        toc.append(f'<li class="part">{_ROMAN[i]}. {html.escape(t(part.title))}</li>')
         for s in part.sections:
             toc.append(f'<li class="sec"><a href="#{_slug(s.heading)}">'
-                       f"{html.escape(s.heading)}</a></li>")
+                       f"{html.escape(t(s.heading))}</a></li>")
     toc.append("</ol></div>")
     out += toc
     out += [section_html(s) for s in first.sections[1:]]
 
     for i, part in enumerate(rest):
-        out.append(f'<h1 class="part" data-title="{_ROMAN[i]}. {html.escape(part.title)}">'
+        out.append(f'<h1 class="part" data-title="{_ROMAN[i]}. {html.escape(t(part.title))}">'
                    f'<span class="num">{_ROMAN[i]}</span>'
-                   f"{html.escape(part.title)}</h1>")
+                   f"{html.escape(t(part.title))}</h1>")
         out += [section_html(s) for s in part.sections]
 
-    out.append('<p class="footer-note">Compiled automatically from reputable news, official and '
-               "research sources with AI-assisted research and writing. Verify critical facts "
-               "with the linked sources before acting on them. Not investment advice.</p>")
-    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
+    out.append('<p class="footer-note">Compilato automaticamente da fonti giornalistiche, '
+               "ufficiali e di ricerca affidabili, con ricerca e scrittura assistite "
+               "dall'intelligenza artificiale. Verifica i fatti importanti con le fonti "
+               "linkate prima di agire. Non è una consulenza finanziaria.</p>")
+    return (f'<!doctype html><html lang="it"><head><meta charset="utf-8">'
             f"<title>{html.escape(title)}</title><style>{CSS}{PHONE_CSS if phone else ''}"
             "</style></head>"
             f"<body>{''.join(out)}</body></html>")

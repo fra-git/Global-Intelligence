@@ -14,6 +14,7 @@ import shutil
 from pathlib import Path
 
 from briefing.dispatch import SPECS, Edition
+from briefing.i18n import t
 
 _H2 = re.compile(r"^## (.+)$", re.MULTILINE)
 _H3 = re.compile(r"^### (.+)$", re.MULTILINE)
@@ -70,7 +71,7 @@ def entries(site_dir: Path) -> list[dict]:
         out.append({
             "date": md_path.parent.name,
             "edition": edition.value,
-            "title": spec.title,
+            "title": t(spec.title),
             "pages": meta.get("pages", 0),
             "pdf": f"reports/{md_path.parent.name}/{md_path.stem}.pdf",
             "phone": (f"reports/{md_path.parent.name}/{md_path.stem}-phone.pdf"

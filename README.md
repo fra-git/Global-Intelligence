@@ -29,6 +29,8 @@ Telegram receives a **phone-format PDF** (narrow pages, large text, no zooming);
 
 **Podcast (off by default):** setting the repository variable `BRIEFING_PODCAST` to `1` adds an Italian audio version of the morning report (about 17 minutes on weekdays, 25 at weekends), written by Claude from the finished report and read aloud by a free local voice (Piper). It adds roughly 15–20% to the morning run's Claude usage. Run the workflow with edition `PODCAST_TEST` to hear the voices without using Claude.
 
+**Language:** the report, the Telegram summary and the PDF are written in Italian. Section keys stay in English in the code and in Claude's raw output, and are translated for display (`briefing/i18n.py`).
+
 Every story follows the same pattern: **what happened → why it matters → what it means for Europe & Italy → market impact → what to watch**, with source links. Complex stories get a **Background** box explaining the context.
 
 The **Sunday Weekly Deep-Dive** covers the same sections for the whole week, and adds **Trends of the Week**, a long **Deep Dive** essay on the week's most consequential theme, a **Scenario Scorecard** (which of the week's scenarios played out), and **Week Ahead**.

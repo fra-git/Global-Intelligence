@@ -1,3 +1,4 @@
+import pytest
 import re
 from datetime import datetime, timedelta, timezone
 
@@ -34,6 +35,9 @@ class FakeTelegram:
     def __init__(self):
         self.messages, self.documents = [], []
 
+    def get_me(self):
+        return {"username": "test_bot"}
+
     def send_briefing(self, chat, md):
         self.messages.append((chat, md))
         return [1]
@@ -69,8 +73,9 @@ def test_daily_runs_every_desk_then_editor_and_delivers_pdf(tmp_path):
     assert r.pdf.startswith(b"%PDF") and r.pages > 5
     assert r.phone_pdf.startswith(b"%PDF") and r.phone_pages > r.pages
     (chat, msg), = tg.messages
-    assert msg.startswith("**DAILY INTELLIGENCE REPORT**") and "At a Glance story" in msg
-    assert f"{r.phone_pages} pages" in msg
+    assert msg.startswith("**RAPPORTO QUOTIDIANO**") and "At a Glance story" in msg
+    assert "*Giovedì 8 ottobre 2026*" in msg and "pagine" in msg
+    assert f"{r.phone_pages} pagine" in msg
     (_, name, data, caption, mime), = tg.documents
     assert name == "Global-Intelligence_Daily_2026-10-08.pdf" and data == r.phone_pdf
     day = tmp_path / "archive" / "2026-10-08"
@@ -87,7 +92,7 @@ def test_failed_desk_becomes_headline_digest_rest_still_written(tmp_path, monkey
     assert r.meta["mode"] == "partial" and r.meta["desks"]["world"]["mode"] == "digest"
     assert "Africa" in r.meta["fallback_sections"] and "Italy" not in r.meta["fallback_sections"]
     africa = r.markdown.split("## Africa", 1)[1].split("\n## ", 1)[0]
-    assert "Automated headline digest" in africa and t in africa
+    assert "Solo titoli automatici" in africa and t in africa
     assert w.calls[0]["domains"]  # web research enabled
     assert tg.documents
 
@@ -142,7 +147,7 @@ def test_report_html_neutralises_raw_html_and_unsafe_links():
     assert "<script>" not in out and 'href="#"' in out and 'href="https://ft.com/ok"' in out
     assert '<p class="sources">' in out
     page = render_html(SPECS[Edition.EVENING], NOW, {"What Changed Today": "- **x:** y"}, [])
-    assert "Evening Update" in page and "Market data unavailable" in page
+    assert "Aggiornamento serale" in page and "Dati di mercato non disponibili" in page
 
 
 def test_morning_podcast_written_from_report_and_sent_before_pdf(tmp_path, monkeypatch):
@@ -183,3 +188,22 @@ def test_no_podcast_in_the_evening(tmp_path):
     w = FakeWriter()
     run_edition(Edition.EVENING, NOW + timedelta(hours=15), s, OPTS, writer=w, telegram=FakeTelegram())
     assert len(w.calls) == 1
+
+
+def test_broken_telegram_token_stops_before_any_claude_usage(tmp_path):
+    from briefing.telegram import TelegramError
+
+    class DeadBot(FakeTelegram):
+        def get_me(self):
+            raise TelegramError(401, "Unauthorized")
+
+    w = FakeWriter()
+    with pytest.raises(RuntimeError, match="TELEGRAM_BOT_TOKEN"):
+        run_edition(Edition.DAILY, NOW, _settings(tmp_path), OPTS, writer=w, telegram=DeadBot())
+    assert w.calls == []
+
+
+def test_pdf_labels_are_italian():
+    page = render_html(SPECS[Edition.DAILY], NOW, {"At a Glance": "- **x:** y"}, [])
+    assert all(x in page for x in ("Rapporto quotidiano", "In breve", "Indice", "Grandi potenze",
+                                   "Giovedì 8 ottobre 2026", 'lang="it"'))
