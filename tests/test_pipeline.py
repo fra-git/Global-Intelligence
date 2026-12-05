@@ -38,6 +38,9 @@ class FakeTelegram:
     def get_me(self):
         return {"username": "test_bot"}
 
+    def can_reach(self, chat):
+        return None
+
     def send_briefing(self, chat, md):
         self.messages.append((chat, md))
         return [1]
@@ -207,3 +210,16 @@ def test_pdf_labels_are_italian():
     page = render_html(SPECS[Edition.DAILY], NOW, {"At a Glance": "- **x:** y"}, [])
     assert all(x in page for x in ("Rapporto quotidiano", "In breve", "Indice", "Grandi potenze",
                                    "Giovedì 8 ottobre 2026", 'lang="it"'))
+
+
+def test_wrong_chat_id_stops_before_any_claude_usage(tmp_path):
+    from briefing.telegram import TelegramError
+
+    class BotChat(FakeTelegram):
+        def can_reach(self, chat):
+            raise TelegramError(403, "Forbidden: the bot can't send messages to the bot")
+
+    w = FakeWriter()
+    with pytest.raises(RuntimeError, match="userinfobot"):
+        run_edition(Edition.DAILY, NOW, _settings(tmp_path), OPTS, writer=w, telegram=BotChat())
+    assert w.calls == []
