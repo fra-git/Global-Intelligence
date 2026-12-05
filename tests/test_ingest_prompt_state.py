@@ -105,7 +105,7 @@ def test_market_implications_in_every_long_edition():
     assert "How Others See It" in [s.heading for s in SPECS[Edition.WEEKLY].sections]
     assert "Market Implications of the Week" in [s.heading for s in SPECS[Edition.WEEKLY].sections]
     from briefing.config import load_system_prompt
-    assert "**Market impact:**" in load_system_prompt()
+    assert "**Impatto sui mercati:**" in load_system_prompt()
 
 
 def test_editor_message_includes_desk_reports_and_week_memory():

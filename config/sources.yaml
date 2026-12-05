@@ -283,9 +283,6 @@ feeds:
   - name: C4ISRNET
     url: https://www.c4isrnet.com/arc/outboundfeeds/rss/?outputType=xml
     tags: [defence, space]
-  - name: ESA Space Transportation
-    url: https://www.esa.int/rssfeed/Our_Activities/Space_Transportation
-    tags: [space]
   - name: NASA News
     url: https://www.nasa.gov/news-release/feed/
     tags: [space]

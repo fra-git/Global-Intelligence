@@ -19,7 +19,8 @@ from briefing.prompt import (REPAIR_INSTRUCTION, build_desk_message, build_edito
                              fmt_calendar)
 from briefing.report import assemble_markdown, render_html, render_pdf
 from briefing.state import State, archive, outline_of, prior_context
-from briefing.telegram import Telegram
+from briefing.i18n import date_it, t
+from briefing.telegram import Telegram, TelegramError
 
 log = logging.getLogger(__name__)
 
@@ -86,10 +87,10 @@ def _fallback(spec: EditionSpec, heading: str, tags: tuple[str, ...], pool: list
     if heading == spec.summary_heading:
         return digest.glance(pool)
     if heading in _CALENDAR_SECTIONS:
-        return digest.NOTE + "\n\nScheduled events:\n\n" + fmt_calendar(calendar, now)
+        return digest.NOTE + "\n\nEventi in calendario:\n\n" + fmt_calendar(calendar, now)
     if tags:
         return digest.section(ingest.select(pool, tags, 8, per_tag=8))
-    return "*Not available this edition.*"
+    return "*Non disponibile in questa edizione.*"
 
 
 def make_podcast(writer: Writer, report_markdown: str, now: datetime, minutes: int,
@@ -116,9 +117,10 @@ def make_podcast(writer: Writer, report_markdown: str, now: datetime, minutes: i
 
 def _summary_message(spec: EditionSpec, now: datetime, summary: str, pages: int) -> str:
     loc = local_now(now)
-    tail = (f"📄 *Full report attached — {pages} pages.*" if pages
-            else "📄 *Full report attached.*")
-    return (f"**{spec.title.upper()}**\n*{loc:%A %d %B %Y}*\n\n{summary.strip()}\n\n{tail}")
+    tail = (f"📄 *Report completo in allegato — {pages} pagine.*" if pages
+            else "📄 *Report completo in allegato.*")
+    return (f"**{t(spec.title).upper()}**\n*{date_it(loc).capitalize()}*\n\n{summary.strip()}"
+            f"\n\n{tail}")
 
 
 def run_edition(
@@ -141,6 +143,15 @@ def run_edition(
         log.warning("%s session of %s already delivered; skipping (use --force to resend)",
                     slot_session, slot_day)
         return EditionResult(edition, skipped=True)
+
+    if opts.send:
+        # Check the bot before spending any Claude usage on a report nobody would receive.
+        telegram = telegram or Telegram(settings.telegram_bot_token)
+        try:
+            telegram.get_me()
+        except TelegramError as exc:
+            raise RuntimeError(f"Telegram bot not usable ({exc}); update the TELEGRAM_BOT_TOKEN "
+                               "secret. No Claude usage was spent.") from exc
 
     sources = load_sources()
     system = load_system_prompt()
@@ -207,8 +218,8 @@ def run_edition(
     modes = {m["mode"] for m in desk_meta.values()}
     mode = "ai" if modes == {"ai"} and not fallbacks else "digest" if "ai" not in modes else "partial"
     searches_used = sum(m.get("web_tool_calls", 0) for m in desk_meta.values())
-    meta_line = (f"{len(pool)} news items scanned · {searches_used} web lookups"
-                 + (" · some sections are headline-only this edition" if fallbacks else ""))
+    meta_line = (f"{len(pool)} notizie analizzate"
+                 + (" · alcune sezioni contengono solo titoli" if fallbacks else ""))
 
     markdown = assemble_markdown(spec, now, bodies, quotes)
     pdf, pages, phone_pdf, phone_pages = None, 0, None, 0
@@ -286,7 +297,7 @@ def deliver(result: EditionResult, spec: EditionSpec, now: datetime, settings: S
         name, data, mime, pages = f"{stem}.pdf", result.pdf, "application/pdf", result.pages
     else:
         name, data, mime, pages = f"{stem}.md", result.markdown.encode(), "text/markdown", 0
-    caption = f"{spec.title} — {loc:%d %B %Y}" + (f" ({pages} pages)" if pages else "")
+    caption = f"{t(spec.title)} — {date_it(loc, weekday=False)}" + (f" ({pages} pagine)" if pages else "")
     message = _summary_message(spec, now, result.summary, pages)
     for chat in settings.telegram_chat_ids:
         ids = telegram.send_briefing(chat, message)
