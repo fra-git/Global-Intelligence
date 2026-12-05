@@ -290,9 +290,6 @@ feeds:
   - name: ECB Press
     url: https://www.ecb.europa.eu/rss/press.html
     tags: [eu, econ]
-  - name: Federal Reserve
-    url: https://www.federalreserve.gov/feeds/press_all.xml
-    tags: [us, econ]
   - name: BIS Central Bank Speeches
     url: https://www.bis.org/doclist/cbspeeches.rss
     tags: [econ]

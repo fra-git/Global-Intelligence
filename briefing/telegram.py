@@ -118,6 +118,11 @@ class Telegram:
     def get_me(self) -> dict:
         return self._call("getMe")
 
+    def can_reach(self, chat_id: str) -> None:
+        """Raise TelegramError if the bot cannot post to this chat (wrong ID, bot never
+        started by the user, not an admin of the channel). Shows only a brief 'typing'."""
+        self._call("sendChatAction", chat_id=chat_id, action="typing")
+
 
 class TelegramError(RuntimeError):
     def __init__(self, status: int, description: str):

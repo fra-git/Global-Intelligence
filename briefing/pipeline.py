@@ -147,11 +147,22 @@ def run_edition(
     if opts.send:
         # Check the bot before spending any Claude usage on a report nobody would receive.
         telegram = telegram or Telegram(settings.telegram_bot_token)
+        if not settings.telegram_chat_ids:
+            raise RuntimeError("TELEGRAM_CHAT_IDS is not set. No Claude usage was spent.")
         try:
             telegram.get_me()
         except TelegramError as exc:
             raise RuntimeError(f"Telegram bot not usable ({exc}); update the TELEGRAM_BOT_TOKEN "
                                "secret. No Claude usage was spent.") from exc
+        for chat in settings.telegram_chat_ids:
+            try:
+                telegram.can_reach(chat)
+            except TelegramError as exc:
+                raise RuntimeError(
+                    f"Telegram cannot deliver to chat {chat!r} ({exc}). TELEGRAM_CHAT_IDS must be "
+                    "YOUR user id (from @userinfobot, after pressing Start on the bot) or a "
+                    "channel where the bot is an admin, never the bot's own id. No Claude usage "
+                    "was spent.") from exc
 
     sources = load_sources()
     system = load_system_prompt()
