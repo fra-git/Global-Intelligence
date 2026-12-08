@@ -1,0 +1,106 @@
+{
+  "edition": "EVENING",
+  "generated_at": "2026-12-08T06:34:44.173268+00:00",
+  "mode": "ai",
+  "desks": {
+    "evening": {
+      "mode": "ai",
+      "model": "claude-sonnet-5-5",
+      "web_tool_calls": 0,
+      "turns": 8,
+      "usage": {
+        "input_tokens": 6,
+        "output_tokens": 9269,
+        "cache_read_input_tokens": 46606,
+        "cache_creation_input_tokens": 28460
+      },
+      "session_ids": [
+        "cdc9b074-0d33-460d-8b0f-d888e5609103"
+      ],
+      "repair": null,
+      "missing": [],
+      "words": 2239,
+      "feed_items": 60
+    }
+  },
+  "usage_total": {
+    "input_tokens": 6,
+    "output_tokens": 9269,
+    "cache_read_input_tokens": 46606,
+    "cache_creation_input_tokens": 28460
+  },
+  "fallback_sections": [],
+  "words": 2578,
+  "pages": 6,
+  "phone_pages": 10,
+  "feed_items": 304,
+  "feed_status": {
+    "BBC World": "ok (34)",
+    "BBC Europe": "ok (26)",
+    "BBC Middle East": "ok (30)",
+    "BBC Africa": "ok (33)",
+    "BBC Latin America": "ok (17)",
+    "BBC Asia": "ok (17)",
+    "BBC US & Canada": "ok (25)",
+    "BBC Technology": "ok (21)",
+    "The Economist Europe": "ok (300)",
+    "The Economist Middle East & Africa": "ok (300)",
+    "The Economist The Americas": "ok (300)",
+    "The Economist Asia": "ok (300)",
+    "The Economist China": "ok (300)",
+    "The Economist Finance": "ok (300)",
+    "The Economist Science & Technology": "ok (300)",
+    "Politico Europe": "ok (10)",
+    "ANSA Top News": "ok (10)",
+    "ANSA Economia": "ok (43)",
+    "ANSA Politica": "ok (18)",
+    "Il Sole 24 Ore Italia": "ok (12)",
+    "Il Sole 24 Ore Economia": "ok (12)",
+    "Il Sole 24 Ore Mondo": "ok (10)",
+    "Bloomberg Markets": "ok (20)",
+    "Bloomberg Politics": "ok (20)",
+    "Bloomberg Technology": "ok (20)",
+    "Bloomberg Economics": "ok (20)",
+    "FT World": "ok (25)",
+    "FT Markets": "ok (25)",
+    "FT Technology": "ok (25)",
+    "FT US": "ok (25)",
+    "FT China": "ok (25)",
+    "FT Russia": "ok (25)",
+    "FT Emerging Markets": "ok (25)",
+    "FT India": "ok (25)",
+    "FT Middle East": "ok (25)",
+    "FT Africa": "ok (25)",
+    "FT Americas": "ok (25)",
+    "FT Asia-Pacific": "ok (25)",
+    "FT Italy": "ok (25)",
+    "FT Energy": "ok (25)",
+    "WSJ World": "ok (20)",
+    "WSJ Markets": "ok (20)",
+    "WSJ Business": "ok (20)",
+    "Nikkei Asia": "ok (0)",
+    "Japan Times": "ok (30)",
+    "Handelsblatt": "ok (50)",
+    "Defense One": "ok (23)",
+    "Defense News": "ok (10)",
+    "Breaking Defense": "ok (15)",
+    "War on the Rocks": "ok (100)",
+    "The Record (cyber)": "ok (5)",
+    "MIT Technology Review": "ok (10)",
+    "SpaceNews": "ok (11)",
+    "C4ISRNET": "ok (10)",
+    "NASA News": "ok (10)",
+    "ECB Press": "ok (15)",
+    "BIS Central Bank Speeches": "ok (50)"
+  },
+  "sent_to": [
+    {
+      "chat": "8878562919",
+      "message_ids": [
+        10,
+        11
+      ],
+      "at": "2026-12-08T06:36:09.856478+00:00"
+    }
+  ]
+}
