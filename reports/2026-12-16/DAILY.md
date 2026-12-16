@@ -1,586 +1,648 @@
 # Daily Intelligence Report
-*Wednesday 16 December 2026 — 01:48 Italy time*
+*Wednesday 16 December 2026 — 16:40 Italy time*
 
 # Front Page
 
 ## At a Glance
 
-- **La Bce decide giovedì, con Lagarde in uscita:** i mercati scommettono, con oltre il 95% di probabilità, su un rialzo di 0,25 punti, da 2,50% a 2,75% sui depositi. Lagarde lascerà il 7 febbraio 2027. Il Parlamento europeo ha dato un ampio appoggio allo spagnolo Pablo Hernández de Cos come successore.
-- **Giornata di vendite sulle Borse:** Londra ha perso l'1,42%, Parigi l'1,12% e Francoforte lo 0,85%. A Wall Street il Dow Jones ha cancellato tutto il guadagno del 2026. Pesano i dubbi sull'AI e l'attesa delle banche centrali.
-- **Nvidia vale metà del massimo storico:** sono andati in fumo circa 2.900 miliardi di dollari. Oracle ha invece guadagnato circa il 10% grazie al cloud.
-- **G20 di Miami, Trump firma con Vietnam e India:** sono altri accordi bilaterali sui dazi. Trump ha cenato con Xi e ha detto che la tregua commerciale con la Cina, in scadenza il 10 gennaio, sarà estesa. I testi non sono ancora noti.
-- **Ucraina: scambio di prigionieri e scontro al G20:** Russia e Ucraina hanno scambiato circa 1.000 prigionieri, la prima parte del più grande scambio della guerra. Intanto Putin, Merz e Burnham si sono scontrati. Trump ha risposto: «Ci vogliono due per ballare».
-- **Cina verso la deflazione:** a novembre le vendite al dettaglio sono cresciute solo dello 0,5%. Gli investimenti immobiliari hanno perso il 22,1% e il rendimento a 10 anni è sceso all'1,5%, un minimo storico. Una domanda debole spinge l'export cinese e la reazione europea.
-- **Manovra in commissione alla Camera:** il governo taglia circa 400 milioni alla carta anziani e prepara uno sconto Irpef del 30% sulle assunzioni di under 30. Lo spread Btp-Bund è a 101 punti.
-- **Petrolio ai minimi da quattro mesi:** il Brent è a circa 82 dollari, nonostante gli attacchi alle petroliere nel Golfo. Il gas Ttf, a 71,25 euro al megawattora, resta alto.
-- **Wave di attacchi informatici in Australia:** Woolworths è paralizzata da oltre una settimana, e hanno colpito anche Origin Energy e NIB. Non c'è alcuna attribuzione ufficiale.
-- **Difesa europea:** la Nato ordina intercettori Patriot per circa 2,7 miliardi di dollari per Germania, Paesi Bassi, Spagna e Svezia.
+- **Bce, Boe e Boj verso il rialzo:** domani la Bce dovrebbe alzare il tasso sui depositi da 2,50% a 2,75%. I mercati danno più del 95% di probabilità a questa mossa. Nello stesso giorno decide la Bank of England, venerdì la Bank of Japan. La Fed ha già alzato i tassi il 9 dicembre, al 4,00-4,25%.
+- **Inflazione italiana al 5,4% a novembre:** Istat ha rivisto al ribasso la stima (prima 5,5%). Resta molto sopra l'obiettivo Bce del 2%, trainata dall'energia. La bolletta energetica italiana del 2026 è di 68,3 miliardi di euro, il 31% in più.
+- **Scambio record di prigionieri Russia-Ucraina:** secondo la BBC, tra martedì e mercoledì sono stati scambiati più di 2.000 prigionieri, in Bielorussia, con gli inviati Usa Witkoff e Kushner. Bloomberg scrive che lo scambio precede alcune tregue brevi. Una pace stabile resta lontana.
+- **Chip, Trump-Xi e caso Nvidia:** secondo Xinhua, Trump e Xi hanno concordato di «cooperare» sui chip. È una versione cinese, senza testo pubblico. Giovedì il ministro Lutnick è al Senato Usa, mentre il Congresso spinge per controlli più duri. La tregua commerciale scade il 10 gennaio.
+- **Borse in calo, Nvidia dimezzata:** l'Euro Stoxx 50 perde circa il 4% in una settimana. Nvidia vale la metà del record di ottobre, circa 2.900 miliardi di dollari in meno. Oggi i tecnologici Usa rimbalzano.
+- **Ue-India, firmato l'accordo di libero scambio:** elimina o riduce i dazi sul 96,6% dell'export europeo di beni verso l'India. Servono ancora le ratifiche, e le fonti non indicano una data di entrata in vigore.
+- **Manovra, pensioni e Quota 103:** il governo alza la rivalutazione per gli assegni medio-alti e propone una Quota 103 solo per il 2027. La fiducia alla Camera è attesa venerdì 18, ma la data non è confermata.
+- **Bilancio Ue 2028-2034 rinviato a gennaio:** il vertice del 17-18 dicembre non ne discuterà, su richiesta della Spagna. Slitta anche il prestito da 45 miliardi all'Ucraina.
+- **Ets, scontro Roma-Parigi:** l'Italia guida una minoranza di blocco sulla riforma del mercato europeo della CO2. Parigi la accusa di aver fatto saltare l'intesa. Il voto slitta al 2027.
+- **Cause sull'AI negli Usa:** cinque Stati fanno causa a nove aziende, tra cui OpenAI, Anthropic, Google e DeepSeek. Parlano di attività «ultra-pericolosa».
 
 ## What It Means for You in Italy
 
-- **Mutui e prestiti:** un rialzo Bce a 2,75% sui depositi, se confermato giovedì, farebbe salire le rate dei mutui a tasso variabile. Il ritocco passa con qualche settimana di ritardo. Il tono sul 2027 conta più del singolo quarto di punto.
-- **Carburanti e bollette:** il Brent a circa 82 dollari, ai minimi da quattro mesi, può alleggerire un po' i prezzi alla pompa. Il gas a 71,25 euro al megawattora tiene alte le bollette. Le imprese di Brescia vedono la bolletta salire a 2 miliardi (+53%).
-- **Prezzi di Natale:** il cesto natalizio costa 88,60 euro (+26,9% sul 2024). Spumanti e panettoni sono +16,6% sul 2025.
-- **Risparmio e Btp:** il Btp decennale rende il 4,12% e lo spread è a 101 punti. È un rendimento più alto di qualche anno fa, ma i prezzi dei titoli già in circolazione soffrono se i tassi salgono.
-- **Lavoro e tasse:** per le assunzioni di under 30 la flat tax all'1% sugli aumenti lascia il posto a uno sconto Irpef del 30%, con soglia a 40.000 euro. Il testo non è definitivo.
-- **Pensioni:** la carta anziani da 300 euro per gli over 75 con pensione fino a 28.000 euro viene rimodulata. Il taglio previsto è di circa 400 milioni.
-- **Trasferirsi all'estero:** l'exit tax è stata ridimensionata e riguarda solo chi si sposta verso Paesi della lista nera fiscale Ue.
-- **Auto:** il Parlamento europeo ammorbidisce lo stop ai motori a combustione. Non cambia nulla subito, perché serve ancora il negoziato con gli Stati membri.
+- **Mutui e prestiti:** se la Bce alza il tasso sui depositi a 2,75%, i mutui a tasso variabile e i prestiti diventano più cari. Il rialzo è già nei prezzi di mercato, quindi l'effetto sulle rate arriva con l'aggiornamento dei parametri di riferimento. I tempi dipendono dal contratto.
+- **Prezzi:** l'inflazione è al 5,4%, ma il carrello della spesa cresce solo del 2,2% annuo. Gli aumenti pesano di più su energia e servizi.
+- **Energia:** il gas Ttf è sceso a circa 67 euro al megawattora (-12% in una settimana). Resta molto sopra i livelli precedenti la crisi di Hormuz. Un calo delle bollette non è garantito.
+- **Risparmi e Btp:** il Btp decennale rende il 4,12%, con spread a 101 punti. Con l'inflazione al 5,4% il rendimento reale è negativo. Se i prezzi rallentano, il calcolo cambia.
+- **Pensioni:** nella manovra, l'adeguamento sale al 90% per gli assegni tra 4 e 5 volte il minimo Inps e al 60% tra 5 e 6 volte. La nuova Quota 103 per il 2027 permette l'uscita a 64 anni con 39 di contributi, ma l'assegno è tutto contributivo. Le misure non sono ancora legge.
+- **Viaggi e cultura:** dal 2027 il Cenacolo di Milano passa da 15 a 25 euro.
+- **PNRR:** la decima rata da 28,4 miliardi è attesa entro il 31 dicembre. Il governo conta di incassarla, ma il pagamento non è ancora avvenuto.
 
 ## Markets Dashboard
 
 | Instrument | Last | Day | Week |
 |---|---:|---:|---:|
-| Euro Stoxx 50 | 6,075.15 | -0.00% | -1.83% |
-| FTSE MIB (Italy) | 49,258.00 | +0.04% | -1.01% |
-| DAX (Germany) | 25,358.32 | +0.17% | -1.71% |
-| CAC 40 (France) | 8,216.08 | -0.17% | -1.57% |
-| IBEX 35 (Spain) | 19,018.40 | -0.13% | -2.46% |
-| FTSE 100 (UK) | 10,757.70 | -0.31% | -2.00% |
-| S&P 500 | 6,893.46 | -1.30% | -5.01% |
-| Nasdaq 100 | 25,728.48 | -0.86% | -3.61% |
-| VIX (US volatility) | 25.40 | +3.21% | +16.35% |
-| Bovespa (Brazil) | 162,465.66 | -0.66% | -3.14% |
-| Nikkei 225 (Japan) | 57,125.94 | -2.65% | -4.81% |
-| CSI 300 (China) | 3,991.33 | – | – |
-| Hang Seng (Hong Kong) | 22,332.37 | +0.47% | -0.09% |
-| KOSPI (South Korea) | 4,894.28 | -4.62% | -8.15% |
-| Taiex (Taiwan) | 37,028.17 | +0.58% | -4.78% |
-| Nifty 50 (India) | 25,931.50 | +0.04% | +0.04% |
-| US 10Y yield (%) | 4.8390 | -0.41% | -3.30% |
+| Euro Stoxx 50 | 5,958.25 | -0.83% | -4.06% |
+| FTSE MIB (Italy) | 48,378.18 | -0.63% | -4.11% |
+| DAX (Germany) | 24,850.13 | -1.16% | -4.33% |
+| CAC 40 (France) | 8,016.10 | -1.33% | -4.29% |
+| IBEX 35 (Spain) | 18,609.90 | -1.42% | -4.40% |
+| FTSE 100 (UK) | 10,499.22 | -1.00% | -4.36% |
+| S&P 500 | 6,910.70 | +0.25% | -4.79% |
+| Nasdaq 100 | 25,985.14 | +1.00% | -3.23% |
+| VIX (US volatility) | 24.70 | -2.76% | +19.15% |
+| Bovespa (Brazil) | 162,892.27 | +0.26% | -3.10% |
+| Nikkei 225 (Japan) | 58,198.21 | -0.83% | -3.02% |
+| CSI 300 (China) | 3,995.20 | – | – |
+| Hang Seng (Hong Kong) | 21,956.81 | -0.77% | -2.17% |
+| KOSPI (South Korea) | 5,010.04 | -2.36% | -5.97% |
+| Taiex (Taiwan) | 36,866.52 | +2.12% | -4.57% |
+| Nifty 50 (India) | 25,666.70 | -0.90% | -1.14% |
+| US 10Y yield (%) | 4.8750 | +0.74% | -1.26% |
 | US 2Y yield (%) | 4.8200 | – | – |
-| EUR/USD | 1.0763 | +0.19% | -0.95% |
-| EUR/GBP | 0.8381 | +0.24% | +0.40% |
-| EUR/CHF | 0.9337 | +0.29% | +0.41% |
-| EUR/CNY | 7.1741 | -0.39% | -1.00% |
-| US Dollar Index (DXY) | 105.81 | -0.11% | +1.02% |
-| USD/JPY | 161.82 | +0.03% | +0.67% |
-| USD/CNH | 6.7056 | – | – |
-| USD/RUB | 83.25 | +3.62% | -0.00% |
-| USD/INR | 92.18 | -0.21% | -0.59% |
-| USD/BRL | 5.7694 | +0.44% | +1.42% |
-| USD/TRY | 51.25 | +0.19% | +0.37% |
-| Bitcoin ($) | 44,455.45 | -2.72% | -5.17% |
-| Brent ($/bbl) | 81.75 | -3.57% | -9.92% |
-| WTI ($/bbl) | 75.93 | -2.05% | -7.73% |
-| Dutch TTF gas (EUR/MWh) | 71.03 | +0.90% | -10.59% |
-| Gold ($/oz) | 3,717.00 | +0.74% | -2.11% |
-| Silver ($/oz) | 42.83 | +2.62% | -4.67% |
-| Copper ($/lb) | 5.3035 | +1.31% | -3.62% |
-| Wheat (c/bu) | 562.75 | +6.43% | +1.72% |
+| EUR/USD | 1.0696 | -0.44% | -1.56% |
+| EUR/GBP | 0.8377 | +0.19% | +0.36% |
+| EUR/CHF | 0.9326 | +0.17% | +0.30% |
+| EUR/CNY | 7.1495 | -0.34% | -1.40% |
+| US Dollar Index (DXY) | 106.39 | +0.64% | +1.67% |
+| USD/JPY | 162.01 | +0.15% | +0.79% |
+| USD/CNH | 6.7150 | – | – |
+| USD/RUB | 83.71 | +0.56% | +1.17% |
+| USD/INR | 92.08 | -0.11% | -0.50% |
+| USD/BRL | 5.7655 | -0.07% | +0.96% |
+| USD/TRY | 51.27 | +0.23% | +0.41% |
+| Bitcoin ($) | 42,744.19 | -3.37% | -8.92% |
+| Brent ($/bbl) | 83.78 | +0.73% | -6.60% |
+| WTI ($/bbl) | 77.76 | +2.21% | -5.18% |
+| Dutch TTF gas (EUR/MWh) | 66.76 | -6.86% | -12.10% |
+| Gold ($/oz) | 3,654.00 | -2.25% | -3.89% |
+| Silver ($/oz) | 42.06 | -2.06% | -7.50% |
+| Copper ($/lb) | 5.3090 | +1.25% | -4.83% |
+| Wheat (c/bu) | 555.25 | -1.33% | +2.92% |
 
 # Europe & Italy
 
 ## Italy
 
-La manovra 2027 è ancora in commissione Bilancio alla Camera, dove il governo continua a ritoccare il testo. Intanto i mercati sono scesi e lo spread è rimasto stabile.
+Il Paese arriva alla fine dell'anno con la legge di bilancio in commissione alla Camera e con un'inflazione ancora molto alta. Venerdì 18 dicembre dovrebbe arrivare in Aula con la fiducia. La data viene da una fonte specializzata e va confermata, perché il calendario può slittare.
 
-### Manovra: tagli alla carta anziani, sconto del 30% per i bonus giovani
-Secondo Il Sole 24 Ore, la "carta anziani" vale 300 euro nel 2027 per i pensionati over 75 con pensione fino a 28.000 euro. Sarà rimodulata per dare più fondi alla sanità. Si parla di un taglio di circa 400 milioni su una misura da quasi 1,7 miliardi. Per le assunzioni di under 30, la flat tax all'1% sugli aumenti in busta paga sarà sostituita da una riduzione dell'imponibile Irpef. Lo sconto più probabile è del 30% (era stato proposto il 50%), con soglia di reddito a 40.000 euro. Il governo dovrebbe depositare altri emendamenti in serata. Resta aperta la norma sulle concessioni idroelettriche (articolo 78), riscritta dopo alcune risposte arrivate da Bruxelles.
+### Manovra: più rivalutazione per le pensioni medio-alte e nuova Quota 103
 
-**Perché conta:** la manovra è la legge di bilancio. Passa prima alla Camera e poi al Senato. Negli ultimi anni il governo ha chiuso l'esame ponendo la fiducia.
+Il governo ha presentato due emendamenti sulle pensioni. L'indicizzazione ai prezzi sale dall'85% al 90% per gli assegni tra 4 e 5 volte il minimo Inps. Sale dal 53% al 60% per quelli tra 5 e 6 volte il minimo, cioè fino a circa 3.670 euro lordi al mese. Il costo è di 153 milioni di euro l'anno tra il 2027 e il 2029.
 
-**Da seguire:** il pacchetto di emendamenti del governo e il voto in commissione.
+Poi c'è la nuova Quota 103, solo per il 2027. Chi ha maturato i requisiti entro il 31 dicembre 2026 può uscire a 64 anni, con 39 anni di contributi (38 per le donne, secondo il Sole 24 Ore). L'assegno però si calcola interamente con il sistema contributivo. Fino all'età della pensione di vecchiaia non può superare 4 volte il minimo Inps. Il costo stimato è di 695 milioni nel 2027 e di circa 1,06 miliardi nel 2028.
 
-*Fonti: [Il Sole 24 Ore](https://www.ilsole24ore.com/art/manovra-meno-fondi-carta-sanitaria-gli-anziani-il-bonus-giovani-arriva-sconto-30percento-AJszuwmC)*
+**Perché conta:** nella legge di bilancio le pensioni sono sempre il capitolo più delicato per la maggioranza. Ogni punto di rivalutazione costa centinaia di milioni in anni di conti stretti.
 
-### Exit tax ridimensionata
-Secondo il Financial Times, il governo Meloni ha attenuato la tassa, molto impopolare, su chi trasferisce la residenza fiscale all'estero. Colpirà solo chi si sposta verso Paesi della lista nera fiscale dell'Ue, come la Russia. Il testo iniziale riguardava chi ha beni per almeno 800.000 euro.
+**Da seguire:** i voti finali in commissione e la fiducia in Aula, poi il passaggio al Senato.
 
-*Fonti: [FT](https://www.ft.com/content/74e50af6-c43e-48f6-be0c-379688fde6ea?syn-25a6b1a6=1)*
+*Fonti: [Il Sole 24 Ore](https://www.ilsole24ore.com/art/si-alza-percentuale-rivalutazione-pensioni-oltre-quattro-fino-sei-volte-minimo-AJFhbPnC)*
 
-### Borsa in calo, spread a 101 punti
-Piazza Affari ha chiuso in calo, con banche ed Eni deboli e Brunello Cucinelli in forte discesa. Hanno tenuto Leonardo, Fincantieri e Nexi. Le Borse europee hanno chiuso tutte in negativo: Londra -1,42%, Parigi -1,12%, Francoforte -0,85%. Pesano i timori sull'intelligenza artificiale e l'attesa per le banche centrali. Nvidia ha perso metà della capitalizzazione rispetto al massimo storico, circa 2.900 miliardi di dollari. A Wall Street il Dow Jones ha cancellato tutto il guadagno del 2026. Lo spread Btp-Bund (la differenza di rendimento tra titoli decennali italiani e tedeschi) è sceso a 101 punti da 102. Il Btp decennale rende il 4,12%. Stamattina Tokyo ha aperto in calo dell'1,35%.
+### Inflazione confermata al 5,4% a novembre
 
-**Impatto sui mercati:** il gas Ttf di Amsterdam è salito dell'1,22%, a 71,25 euro al megawattora. Questo livello pesa su famiglie e imprese.
+Istat ha rivisto al ribasso la stima di novembre. I prezzi al consumo sono scesi dello 0,4% sul mese, mentre la stima preliminare era -0,3%. Su base annua l'inflazione è al 5,4%, dal 5,5% di ottobre. Il «carrello della spesa» rallenta al +2,2% annuo.
 
-**Da seguire:** la decisione della Bce, attesa giovedì.
+**Perché conta:** il dato resta molto sopra l'obiettivo del 2% della Bce, e il costo dell'energia pesa ancora. Il presidente dell'associazione di settore, Gianni Murano, ha detto che la bolletta energetica italiana nel 2026 è di 68,3 miliardi di euro, il 31% in più. La crisi di Hormuz ha spinto i costi, ma l'Italia ha solo il 3,6% di esposizione diretta allo Stretto.
 
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/15/lo-spread-tra-btp-e-bund-chiude-in-calo-a-101-punti_4f87f17a-b370-4e2d-bfb8-4e49c215ead6.html), [ANSA Borsa](https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-milano-chiude-in-calo-con-le-banche-scivola-cucinelli_dccb28a4-f4c9-472c-b1b7-d4f0bfa54289.html), [ANSA Europa](https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-leuropa-chiude-in-calo-tra-timori-per-lia-e-banche-centrali_edb196dd-6514-4813-acb0-3289ba6b60ae.html), [ANSA Nvidia](https://www.ansa.it/sito/notizie/economia/2026/12/15/nvidia-dimezza-la-capitalizzazione-dai-massimi-storici-e-brucia-2.900-miliardi_a7c4e1a9-1ab7-4b55-bad8-41116b7d0435.html)*
+**Impatto sui mercati:** lo spread Btp-Bund è stabile a 101 punti base e il rendimento del decennale è al 4,12%. Piazza Affari è in calo dello 0,5% a metà mattina. Il gas Ttf cala del 4% a circa 68 euro al megawattora e l'euro perde lo 0,5% sul dollaro. Gli operatori attendono la Bce di giovedì.
 
-### Energia e prezzi pesano su imprese e famiglie
-Le imprese bresciane vedono la bolletta energetica salire a due miliardi (+53%). Il presidente di Confindustria Brescia, Paolo Streparava, dice che per il 2027 è già qualcosa che non si preveda un calo. In Sardegna, Confindustria e sindacati chiedono un incontro a governo e Regione sul gas per l'industria. Il cesto natalizio costa 88,60 euro (+26,9% sul 2024), secondo Eures-Adoc. Spumanti e panettoni sono +16,6% sul 2025.
+**Da seguire:** la decisione della Bce di domani e l'inflazione di dicembre.
 
-*Fonti: [Il Sole 24 Ore](https://www.ilsole24ore.com/art/per-imprese-brescia-sale-due-miliardi-53percento-bolletta-dell-energia-AJOIV0lC), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/15/stangata-di-natale-a-tavola-bollicine-e-panettoni-volano-al-166-sul-2025_3770a00d-1757-44ea-9f27-c0a871cf1cf0.html)*
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/16/istat-inflazione-novembre-a-54-stime-riviste-al-ribasso_9354568d-7daa-420a-b1d2-1734f818dde3.html), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/energia-bolletta-683-miliardi-31percento-ma-l-italia-tiene-grazie-diversificazione-e-raffinerie-AJN1i6mC), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-leuropa-in-calo-attende-la-bce-milano-05_27ac0eb4-af71-42bf-9f14-9d9ed9aa61c7.html)*
+
+### Altre notizie
+
+Leonardo e la Regione Liguria hanno firmato un'intesa su intelligenza artificiale, uso dei dati e cybersicurezza. Dal 2027 salgono i biglietti dei musei: il Cenacolo di Milano passa da 15 a 25 euro.
 
 ## European Union
 
-### Lagarde lascerà la Bce il 7 febbraio, il Parlamento europeo sostiene de Cos
-Il Parlamento europeo ha sostenuto lo spagnolo Pablo Hernández de Cos come prossimo presidente della Bce. La sua candidatura ha avuto ampio appoggio tra gli eurodeputati. Il voto è solo consultivo. La nomina spetta al Consiglio europeo, a maggioranza qualificata dei Paesi dell'euro. Christine Lagarde lascerà il 7 febbraio 2027, circa nove mesi prima della fine del mandato. De Cos, 55 anni, sarebbe il primo spagnolo alla guida della Bce.
+### L'Ue firma l'accordo di libero scambio con l'India
 
-**Perché conta:** la Bce ha ripreso ad alzare i tassi nel 2026. Secondo Bloomberg Economics, i funzionari potrebbero esitare a promettere altri rialzi prima del passaggio di consegne.
+A Bruxelles Ue e India hanno firmato l'accordo di libero scambio. India e Ue ne avevano annunciato la conclusione il 27 gennaio a Nuova Delhi. Il testo elimina o riduce i dazi sul 96,6% delle esportazioni europee di beni verso l'India. Secondo le stime della Commissione, farà risparmiare circa 4 miliardi di euro l'anno di dazi e farà crescere l'export europeo del 54% entro il 2037.
 
-**Impatto sui mercati:** i tassi della Bce decidono il costo del debito italiano. Per questo lo spread resta molto sensibile al tono della riunione.
+> **Contesto — vent'anni di trattative:** i negoziati sono partiti nel 2007, si sono fermati nel 2013 e sono ripresi nel 2022. Von der Leyen lo chiamò «la madre di tutti gli accordi». Per la Commissione è anche un modo di diversificare gli scambi rispetto agli Stati Uniti.
 
-**Da seguire:** la riunione della Bce di giovedì 17 dicembre e la nomina formale di de Cos.
+**Per l'Europa e l'Italia:** il Handelsblatt vede opportunità per auto e farmaceutica tedesche, ma segnala ostacoli. Per l'Italia contano macchinari, moda e alimentare.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/de-cos-backed-by-european-parliament-to-become-ecb-president), [Bloomberg Economics](https://www.bloomberg.com/news/newsletters/2026-12-15/lagarde-s-early-exit-clouds-the-ecb-s-rate-outlook), [Brussels Signal](https://brusselssignal.eu/2026/12/european-parliament-backs-hernandez-de-cos-as-next-ecb-president/)*
+**Da seguire:** le fonti di oggi non danno una data di entrata in vigore. Mancano ancora le ratifiche.
 
-### Il Parlamento europeo ammorbidisce lo stop ai motori a combustione
-Secondo Politico Europe, il Parlamento ha approvato la sua posizione negoziale sul pacchetto auto della Commissione. Il testo attenua il divieto di vendere auto nuove a combustione. Seguirà il negoziato con gli Stati membri. Non ho potuto verificare il numero dei voti né i dettagli tecnici.
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/16/ue-e-india-firmano-laccordo-di-libero-scambio_93efdd22-1617-480c-94c6-b02fd57c40da.html), [Handelsblatt](https://www.handelsblatt.com/politik/deutschland/freihandel-freihandelsabkommen-zwischen-eu-und-indien-unterzeichnet/100278379.html), [Al Jazeera](https://www.aljazeera.com/news/2026/1/27/india-eu-agree-on-mother-of-all-trade-deals)*
 
-**Per l'Europa e l'Italia:** il governo italiano chiede da tempo più flessibilità sull'auto. Il tema pesa su una filiera che in Italia e in Germania è già sotto pressione.
+### Bilancio 2028-2034 rinviato a gennaio
 
-*Fonti: [Politico Europe](https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)*
+Il Consiglio europeo del 17-18 dicembre non discuterà il bilancio pluriennale. Il presidente António Costa ha rinviato il tema alla seconda metà di gennaio, su richiesta della Spagna. Il premier uscente Pedro Sánchez ha detto di non poter vincolare il governo successivo. Anche la decisione sul prestito di 45 miliardi di euro all'Ucraina slitta. Si parla del 21-22 gennaio, ma la data non è ufficiale.
 
-### Difesa: ordine Nato da 2,7 miliardi di dollari per i Patriot
-L'agenzia Nato per gli acquisti (NSPA) ha ordinato intercettori Patriot, i missili che abbattono altri missili, a COMLOG. È una joint venture tra RTX e MBDA con stabilimento in Baviera. L'ordine vale circa 2,6-2,7 miliardi di dollari, secondo le due testate. Servirà a Germania, Paesi Bassi, Spagna e Svezia.
+**Perché conta:** secondo la Commissione, il bilancio deve essere operativo dal 1° gennaio 2028. Per ora non c'è un piano B.
 
-*Fonti: [Breaking Defense](https://breakingdefense.com/2026/12/nato-places-2-7-billion-order-for-patriot-interceptors-from-rtx-mbda-joint-venture/), [Defense News](https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/)*
+*Fonti: [Al Jazeera](https://aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate), [EUobserver](https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate/)*
 
-### Sanzioni agli atleti russi e timori del Giappone
-Le sanzioni Ue sugli atleti russi mettono in difficoltà le federazioni sportive. Centinaia di qualificazioni per Los Angeles 2028 si terranno in Europa nei prossimi 18 mesi. Il Giappone, con la premier Takaichi, teme che le misure Ue contro i prodotti cinesi a basso costo danneggino anche i suoi export.
+### La Turchia minaccia ritorsioni sul «Made in Europe»
 
-*Fonti: [Japan Times](https://www.japantimes.co.jp/sports/2026/12/15/more-sports/eu-sanctions-olympics-russia/), [Japan Times](https://www.japantimes.co.jp/business/2026/12/15/economy/japan-takaichi-concerns-eu-industrial-policies/)*
+Secondo il Financial Times, il presidente turco Erdoğan ha sollevato la questione con Merz e Macron. Teme che le regole europee di preferenza per i prodotti fatti in Europa danneggino la sua industria. La norma è parte dell'Industrial Accelerator Act, proposto dalla Commissione il 4 marzo. Francia e Germania cercano un compromesso, che tocca anche le auto.
+
+*Fonti: [FT](https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1), [EUobserver](https://euobserver.com/243425/europes-new-franco-german-auto-deal-will-protect-combustion-engines-not-european-jobs/)*
+
+### Altre notizie
+
+Il commissario al Commercio Maroš Šefčovič dice che Ue e Regno Unito sono vicini a un accordo sui dazi sull'acciaio ([FT](https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1)). Il presidente rwandese Kagame ha definito un atto di «disprezzo» le sanzioni Ue contro il nuovo ministro delle Miniere ([BBC](https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss)).
 
 ## Italy in the EU & PNRR
 
-L'Italia deve chiudere con Bruxelles alcune norme della manovra, come quella sulle concessioni idroelettriche. Intanto cerca di rendere meno rigido lo stop alle auto a combustione. Nelle ultime ore non risultano nuove procedure d'infrazione né pareri della Commissione sul bilancio italiano.
+### Scontro Francia-Italia sul mercato del carbonio
+
+Secondo il Financial Times, Parigi sfida Roma sul piano europeo per l'industria verde dei veicoli. Lo scontro nasce dopo che Giorgia Meloni e i suoi alleati hanno fatto saltare l'intesa sulla riforma del mercato del carbonio (Ets). L'Italia guida una minoranza di blocco: chiede una revisione più ampia dell'Ets e del sistema collegato per edifici e trasporti (Ets2), che parte dal 2028. A ottobre il Consiglio europeo non le ha concesso il rinvio. Ha chiesto invece alla Commissione di rivalutare l'impatto dell'Ets2.
+
+**Perché conta:** l'Ets fa pagare le quote di emissione di CO2 alle imprese. Roma teme costi alti per la sua industria. La Francia, secondo i resoconti, teme che più quote gratuite tolgano risorse ai fondi per la transizione industriale.
+
+**Da seguire:** i negoziati sull'Ets continuano e, secondo la stampa, slitteranno al 2027.
+
+*Fonti: [FT](https://www.ft.com/content/2c10b243-8a6e-48ac-978a-173e7d61d0ee?syn-25a6b1a6=1), [Il Sole 24 Ore](https://en.ilsole24ore.com/art/ets-no-agreement-between-governments-on-revising-the-emissions-trading-scheme-AJgoP5jC)*
 
 ### PNRR tracker
-Il governo dice di aver raggiunto tutti i 576 obiettivi del piano. Il 29 settembre ha chiesto alla Commissione la decima e ultima rata, da 28,4 miliardi di euro. Secondo la stampa italiana, la Commissione l'ha già valutata in modo positivo. Con questa rata l'Italia incasserebbe tutti i 194,4 miliardi del piano. Non ho trovato conferma dell'accredito. Il termine per i pagamenti Ue è il 31 dicembre.
+
+Il 29 settembre l'Italia ha chiesto la decima e ultima rata, da 28,4 miliardi di euro, con 156 obiettivi che il governo dice di aver raggiunto. Intorno al 30 novembre la Commissione ha dato una valutazione positiva, annunciata da Raffaele Fitto. Palazzo Chigi indica l'erogazione entro fine 2026.
 
 | Voce | Stato | Prossimo passo |
 |---|---|---|
-| Decima rata (28,4 miliardi) | Richiesta inviata il 29 settembre, valutazione preliminare positiva | Parere del comitato economico-finanziario Ue, decisione di pagamento della Commissione, entro fine anno |
-| Obiettivi | Tutti i 576 dichiarati raggiunti dal governo | Controlli finali della Commissione |
+| Decima rata (28,4 miliardi) | Richiesta inviata, valutazione positiva della Commissione | Pagamento atteso entro il 31 dicembre |
+| Obiettivi del Piano | Raggiunti, secondo il governo | Monitoraggio dei risultati |
 
-**Da seguire:** l'accredito dei fondi entro il 31 dicembre.
-
-*Fonti: [Teleborsa](https://www.teleborsa.it/News/2026/09/29/pnrr-inviata-a-commissione-ue-richiesta-pagamento-ultima-rata-221.html), [ItaliaOggi](https://www.italiaoggi.it/enti-locali-e-pa/pnrr/pnrr-via-libera-ue-alla-decima-rata-da-28-4-miliardi-italia-verso-tutti-i-194-4-miliardi-hqhbx7xa)*
+*Fonti: [Il Sole 24 Ore](https://en.ilsole24ore.com/art/fitto-via-libera-valutazione-positiva-dell-ultima-rata-pnrr-italiano-AJs463WC), [Teleborsa](https://www.teleborsa.it/AMP/News/2026/09/29/pnrr-inviata-a-commissione-ue-richiesta-pagamento-ultima-rata-221.html)*
 
 ## Across Europe
 
 ### Germania
-Il confronto tra Volkswagen e il sindacato IG Metall si è chiuso dopo tre ore senza risultato, riporta Handelsblatt. Il gruppo mantiene le sue richieste di forti risparmi, e gli scioperi di avvertimento sembrano più vicini. Secondo altre fonti, la pace sindacale scade il 31 dicembre, quindi gli scioperi sarebbero possibili da gennaio. Il consiglio di fabbrica chiede cambi nel vertice. Al G20 di Miami c'è stato uno scontro a distanza tra Putin e il cancelliere Merz. Merz ha poi usato toni diversi. Trump ha detto che "ci vogliono due persone per ballare il tango".
-
-*Fonti: [Handelsblatt](https://www.handelsblatt.com/unternehmen/industrie/vw-volkswagen-tarifrunde-nach-drei-stunden-gespraech-ergebnislos-beendet/100278110.html), [Handelsblatt G20](https://www.handelsblatt.com/politik/international/trumps-gipfel-was-folgt-aus-dem-g20-rededuell-zwischen-putin-und-merz/100277779.html), [BBC](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss)*
+L'Spd si prepara a cambiare vertice. Manuela Schwesig, designata alla presidenza, vuole proporre come co-presidente l'ex ministro del Lavoro Hubertus Heil. Il congresso eleggerà la nuova guida a gennaio. A Berlino la coalizione rosso-verde-rossa punta a socializzare le case dei grandi gruppi immobiliari. Il ministro dell'Interno Alexander Dobrindt risponde con una legge per rendere la mossa molto difficile.
+*Fonti: [Handelsblatt](https://www.handelsblatt.com/politik/deutschland/spd-schwesig-will-hubertus-heil-als-co-vorsitzenden-vorschlagen/100273065.html), [Handelsblatt](https://www.handelsblatt.com/politik/deutschland/wohnungsmangel-darum-geht-es-bei-der-vergesellschaftung-von-wohnungen/100278157.html)*
 
 ### Francia
-Il Financial Times osserva che i mercati dei bookmaker sui candidati alla presidenza influenzano i rendimenti dei titoli di Stato. Le presidenziali sono previste nella primavera 2027. Per questo il "spread" francese oggi dipende anche dai sondaggi.
-
-*Fonti: [FT](https://www.ft.com/content/fb4051ac-8f6f-4e57-bcc3-42f17c1594b7?syn-25a6b1a6=1)*
+Il premier Sébastien Lecornu ha superato quattro mozioni di sfiducia, secondo Euronews. Ora cerca di far approvare il bilancio 2027 prima di Natale. L'americana AppLovin ha offerto 1,5 miliardi di dollari per la società pubblicitaria Criteo, con sede a Parigi.
+*Fonti: [Euronews](https://euronews.com/2026/12/15/europe-today-european-leaders-confront-putin-at-g20-summit), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/applovin-agrees-to-buy-french-ad-firm-criteo-for-1-5-billion)*
 
 ### Regno Unito
-Il premier Andy Burnham dice che la linea su Russia e Ucraina non cambia. Boris Johnson lo aveva criticato per aver detto che Londra non cerca "la sconfitta strategica" della Russia. L'incontro con Xi Jinping segna un rapporto più prevedibile con Pechino. Il governo dovrebbe ridurre l'obbligo di auto elettriche dall'80% al 53% entro il 2030. Questo rischia uno scontro con Scozia, Galles e Irlanda del Nord. L'autorità FCA ha abbandonato lo schema di risarcimento da 9,1 miliardi di sterline per i prestiti auto. Trump ha accettato di testimoniare il 19 gennaio nella causa da 10 miliardi di dollari contro la BBC.
+Il premier Andy Burnham dice che la linea su Mosca non cambia. Aveva detto che Londra non cerca «la sconfitta strategica della Russia». L'ex premier Boris Johnson lo ha criticato.
+*Fonti: [BBC](https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss)*
 
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss), [BBC](https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss), [FT](https://www.ft.com/content/e55a7887-0280-4ea6-bdd3-0df68a28480b?syn-25a6b1a6=1), [FT](https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/trump-agrees-to-jan-19-deposition-in-10-billion-bbc-lawsuit)*
+### Spagna
+Il governo è in fase di transizione. Secondo la stampa, il Partito popolare di Alberto Núñez Feijóo punta a formare un esecutivo entro metà gennaio, con trattative in corso con Vox. Intanto Madrid ha bloccato il negoziato europeo sul bilancio.
+*Fonti: [Al Jazeera](https://aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate)*
 
-### Estonia e Baltici
-Il ministro della Difesa estone Martin Herem ha detto che "gli obiettivi della Russia non sono cambiati" e che la minaccia è "esistenziale". Il piano di difesa rinvia l'acquisto di missili balistici e definisce il futuro dei veicoli CV90. Intanto, secondo un'analisi dei servizi europei, Mosca vuole creare caos senza una guerra più ampia. La Nato si ritiene superiore sul piano militare.
+### Paesi Bassi
+L'Aia ha allentato le condizioni per le agevolazioni fiscali ai fondi pensione esteri. Vuole attirare 45 miliardi di euro di investimenti privati per costruire 140.000 case.
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/netherlands-eases-tax-breaks-for-foreign-pension-funds-to-build-100-000-homes)*
 
-*Fonti: [Breaking Defense](https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future/), [Japan Times](https://www.japantimes.co.jp/news/2026/12/16/world/politics/spies-europe-russia-chaos-war/)*
+### Baltici e Nord
+Il servizio di intelligence lettone avverte che la Russia prepara provocazioni «sotto falsa bandiera» in Europa, per dare la colpa all'Ucraina e seminare panico. La Danimarca vede crescere il rischio russo nel Baltico.
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/latvia-s-spy-agency-warns-of-russian-false-flag-plots-in-europe), [Handelsblatt](https://www.handelsblatt.com/politik/international/ukraine-us-gesandte-zu-russisch-ukrainischem-gefangenenaustausch-eingetroffen/27982126.html)*
 
 # Great Powers
 
 ## United States
 
-Il G20 di Miami (14-15 dicembre, nel resort di Trump a Doral) si è chiuso con Trump al centro della scena sui dossier commercio, Cina e Ucraina. Intanto Wall Street arriva al fine anno in affanno.
+Washington è divisa tra il caso Nvidia e la politica sui chip. Intanto la Fed ha già alzato i tassi e Wall Street cerca di riprendersi.
 
-### Trump firma accordi commerciali con Vietnam e India
-Ai margini del G20 gli Stati Uniti hanno firmato intese con Vietnam e India. Secondo Trump, abbassano i dazi sui prodotti americani e favoriscono agricoltura, difesa e aerospazio. Prima del vertice, Washington aveva detto che Hanoi avrebbe azzerato i dazi sui beni industriali Usa. I testi completi non sono ancora noti.
+### Caso Nvidia: giovedì Lutnick davanti al Senato
 
-**Perché conta:** dopo un anno di dazi, la Casa Bianca costruisce una rete di accordi bilaterali. Canada e Messico, invece, restano senza intesa e, frustrati, si sono avvicinati tra loro a Miami (Bloomberg).
+Il segretario al Commercio Howard Lutnick deve presentarsi giovedì 17 dicembre davanti alla commissione Bancaria del Senato, che indaga sull'export di chip verso la Cina. Il formato non è chiaro. La commissione parla di un'audizione a porte chiuse, giurata e trascritta, mentre il Commercio aveva annunciato una testimonianza pubblica. La commissione aveva anche autorizzato con voto a voce una citazione in giudizio (subpoena) nel caso in cui Lutnick non si fosse presentato. Il senatore repubblicano Thom Tillis dice che il «divario si allarga» tra i repubblicani del Congresso e la Casa Bianca sui controlli sui chip. Secondo Bloomberg, il capo di Nvidia Jensen Huang avrebbe rivelato altri rapporti con cittadini stranieri in un'audizione a porte chiuse.
 
-**Da seguire:** la tregua commerciale con la Cina, che secondo fonti scade il 10 gennaio. Trump ha detto: «La estenderemo».
+**Perché conta:** il Congresso spinge per stringere i limiti all'export. Il Match Act, inserito nella legge sulla difesa (NDAA), vuole allineare i controlli degli alleati a quelli Usa. L'NDAA non è passata la scorsa settimana, ma può essere riscritta prima del 3 gennaio.
 
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/frustrated-with-trump-canada-and-mexico-turn-to-each-other)*
+**Impatto sui mercati:** Nvidia ha perso circa 2.900 miliardi di dollari dal record di ottobre, cioè circa la metà del valore. In apertura a Wall Street il Dow Jones era a -0,29%, il Nasdaq a +0,81% e l'S&P 500 a +0,38%. I titoli tecnologici si sono ripresi dopo la notizia del dialogo con Pechino sui chip.
 
-### Wall Street in calo: il Dow cancella i guadagni dell'anno
-Gli indici Usa hanno chiuso in ribasso e il Dow Jones ha azzerato i guadagni del 2026. Pesano i timori sull'AI. Nvidia ha perso più del 3% e vale circa la metà del massimo storico: sono andati in fumo circa 2.900 miliardi di dollari. Oracle ha invece guadagnato circa il 10% grazie alla crescita del cloud. Il principale indice delle banche Usa è sceso del 22% dal picco di agosto, tra tassi alti e rischi cyber.
+**Da seguire:** l'esito dell'incontro di giovedì, il testo finale dell'NDAA e la scadenza della tregua commerciale con la Cina il 10 gennaio.
 
-**Impatto sui mercati:** Milano ha ceduto circa l'1% a metà pomeriggio, in attesa della Bce. Eni e le banche sono scese, mentre Leonardo e Fincantieri hanno tenuto.
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-16/lutnick-avoiding-responsibility-for-anything-tillis-video), [BBC](https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss), [Japan Times](https://www.japantimes.co.jp/business/2026/12/16/companies/japan-chip-stocks-threat/), [FT](https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1)*
 
-*Fonti: [Handelsblatt](https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-minus-dow-jones-gibt-gesamten-jahresgewinn-ab/100277990.html), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/15/nvidia-dimezza-la-capitalizzazione-dai-massimi-storici-e-brucia-2.900-miliardi_a7c4e1a9-1ab7-4b55-bad8-41116b7d0435.html), [FT](https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1)*
+### La Fed ha già alzato, i mercati temono altri rialzi
 
-### Tribunali e giustizia
-Trump ha accettato di farsi interrogare il 19 gennaio nella causa da 10 miliardi di dollari contro la Bbc, dopo aver saltato una data già concordata. In Minnesota è stato incriminato un agente federale per la morte di Alex Pretti, uno dei due civili uccisi a gennaio da agenti dell'immigrazione. Quei fatti avevano provocato proteste in tutto il Paese.
+Il 9 dicembre la Fed ha alzato i tassi di 0,25 punti, al 4,00-4,25%, con voto 12-0. Nel comunicato dice che l'inflazione «resta elevata». Secondo la stampa specializzata, indica altri rialzi nel 2027. Bloomberg scrive che gli investitori restano preoccupati per nuove strette.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/trump-agrees-to-jan-19-deposition-in-10-billion-bbc-lawsuit), [Handelsblatt](https://www.handelsblatt.com/politik/international/fall-alex-pretti-toedliche-schuesse-in-minnesota-us-beamter-angeklagt/100278120.html)*
+**Per l'Europa e l'Italia:** domani la Bce decide e i mercati scommettono su un rialzo di 0,25 punti. Tassi più alti negli Usa e in Europa pesano su mutui e debito pubblico, e quindi sul Btp.
+
+### Altre notizie
+
+- **G20 di Miami:** per il Financial Times è stato «il puro show di Trump». Gli Usa hanno respinto le richieste dell'Ucraina.
+- **Argentina:** il Tesoro ha rinnovato la linea di swap da 20 miliardi di dollari.
+- **Micron e Apple:** hanno annunciato un accordo da 8,5 miliardi di dollari sulle memorie.
+
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/imf-unlocks-about-900-million-for-argentina-in-program-review), [BBC](https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o?at_medium=RSS&at_campaign=rss), [Federal Reserve](https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)*
 
 ## China
 
-I dati di novembre confermano che la domanda interna è debole. La diplomazia, intanto, ha messo Xi al centro del G20.
+Dopo la cena di Miami, Pechino parla di cooperazione sui chip. Washington non ha confermato, e il Congresso va in direzione opposta.
 
-### Consumi e investimenti ai minimi, mercati scommettono sulla deflazione
-A novembre le vendite al dettaglio sono cresciute dello 0,5% su base annua (attese +0,7%). La produzione industriale è salita del 4,6%, contro il 5% atteso: è il dato più basso da luglio. Gli investimenti fissi nei primi 11 mesi sono calati dell'8,9%. Quelli immobiliari hanno perso il 22,1%. I prezzi delle nuove case sono scesi del 2,2% annuo, il 41° mese consecutivo di calo.
+### Xi e Trump: la versione cinese sui chip
 
-**Perché conta:** il rendimento dei titoli di Stato a 10 anni è sceso all'1,5%, un record negativo. Secondo il Financial Times è il segno che gli investitori scommettono su deflazione, cioè prezzi in calo che frenano consumi e profitti. L'Economist prevede un 2027 difficile, tra guerre commerciali e occupazione fragile.
+L'agenzia di Stato Xinhua riferisce che Xi Jinping e Donald Trump hanno concordato di «cooperare» sui semiconduttori. È stato il loro quarto incontro dell'anno, a margine del G20 di Miami. Secondo il Financial Times, citando i media cinesi, Trump si sarebbe offerto di esportare più chip, nonostante lo scandalo Nvidia. È una versione cinese, e il testo di un accordo non è stato pubblicato. La Casa Bianca aveva detto di non aspettarsi grandi annunci.
 
-**Per l'Europa e l'Italia:** una Cina che consuma poco spinge le sue imprese a esportare di più. Per questo Bruxelles prepara misure a difesa dell'industria Ue. La premier giapponese Takaichi teme che colpiscano anche l'export giapponese.
+**Perché conta:** la tregua commerciale scade il 10 gennaio. Trump dice che sarà prorogata, ma finora non ci sono dettagli. Intanto i parlamentari Usa, anche repubblicani, vogliono limiti più duri. Il Match Act nell'NDAA preoccupa i produttori giapponesi esposti alla Cina.
 
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/15/consumi-ancora-deboli-in-cina-vendite-al-dettaglio-crescono-dello-05-a-novembre_130e3ef2-faf9-4923-b561-f86d7293ab50.html), [FT](https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df?syn-25a6b1a6=1), [FT](https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1), [Economist](https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027), [Japan Times](https://www.japantimes.co.jp/business/2026/12/15/economy/japan-takaichi-concerns-eu-industrial-policies/)*
+**Impatto sui mercati:** la notizia ha sostenuto i titoli tecnologici a Wall Street. Il Nasdaq era in rialzo di circa lo 0,8% in apertura.
 
-### Xi a Miami: cena privata con Trump, poca sostanza
-Xi e Trump hanno cenato insieme martedì sera, al quarto incontro in dodici mesi. Xi si è detto pronto a cooperare su AI ed energia. Trump ha parlato di possibili «paletti» sull'intelligenza artificiale. Per il Financial Times c'è molta scena e poca sostanza, e le tensioni di fondo restano. Tra queste c'è il possibile nuovo giro di vite Usa sull'export di tecnologia verso la Cina, che preoccupa i produttori giapponesi di macchinari per chip.
+**Da seguire:** il testo finale dell'NDAA e l'eventuale proroga della tregua prima del 10 gennaio.
 
-**Da seguire:** la proroga della tregua commerciale e le nuove regole Usa sui chip.
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner), [FT](https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1), [Handelsblatt](https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-erholen-sich-kiaktien-im-plus/100278287.html)*
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/trump-xi-meet-for-private-dinner-as-leaders-wrap-up-g20-summit), [FT](https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/china-exposed-japan-chip-gear-stocks-at-risk-on-us-trade-curbs)*
+### Economia: deflazione e squilibri
 
-### Taiwan e altri fronti
-Pechino cerca di isolare Taiwan senza combattere, con pressione diplomatica ed economica (Bloomberg). Satelliti hanno inoltre mostrato droni cinesi Wing Loong III in una base etiope: sarebbe il primo utilizzatore noto oltre alla Cina (Defense News).
+Non ci sono nuovi dati oggi. Restano quelli di novembre: vendite al dettaglio a +0,5%, investimenti immobiliari a -22,1% e rendimento a 10 anni all'1,5%, un minimo storico. Il Financial Times sostiene che il G20 ha perso l'occasione di chiedere alla Cina una moneta più forte, per ridurre le distorsioni del suo modello basato sull'export. Il Japan Times parla di «Shock Cina 3.0»: Pechino punta sull'autosufficienza nelle tecnologie strategiche.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/how-china-is-trying-to-isolate-taiwan-without-going-to-war), [Defense News](https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/)*
+**Per l'Europa e l'Italia:** una domanda interna debole spinge le merci cinesi verso l'Europa. Bruxelles discute come rispondere senza limitarsi alla difesa, come scrive il Financial Times. AliExpress, multata dalla Commissione per 550 milioni di euro a luglio, ora promette più controlli sui falsi.
+
+*Fonti: [FT](https://www.ft.com/content/805a508b-e611-4828-8f6d-f88eb74dea27), [FT](https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1), [Japan Times](https://www.japantimes.co.jp/commentary/2026/12/16/world/china-shock-30/), [Handelsblatt](https://www.handelsblatt.com/unternehmen/handel-konsumgueter/produktfaelschungen-nach-rekordstrafe-aliexpress-verspricht-mehr-kontrollen/100278332.html)*
 
 ## Russia & Ukraine
 
-Il G20 ha mostrato la distanza tra Europa e Trump sulla guerra. Intanto sul terreno c'è un segnale umanitario: lo scambio di prigionieri più grande del conflitto. Il feed non offre dati verificati sul fronte, quindi non li riporto.
+La guerra continua, ma la diplomazia ha prodotto lo scambio di prigionieri più grande dall'inizio dell'invasione.
 
-### Scambio record di prigionieri in Bielorussia
-Martedì Russia e Ucraina hanno scambiato circa 1.000 prigionieri al confine con la Bielorussia, la prima parte di uno scambio che la Bbc definisce il più ampio della guerra. Altri passaggi sono attesi nei prossimi giorni. L'accordo era stato raggiunto nei colloqui di Abu Dhabi del mese scorso.
+### Scambio record in Bielorussia, con gli inviati Usa
 
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss), [BBC video](https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss)*
+Tra martedì e mercoledì sono stati scambiati più di 2.000 prigionieri, secondo la BBC. Lo scambio è il più grande della guerra. Gli inviati americani Jared Kushner e Steve Witkoff sono arrivati in Bielorussia per osservarlo. Secondo il blog di Handelsblatt, in totale ne sono previsti circa 3.400, cioè 1.700 per parte. Questo dato non è confermato da altre fonti. Kushner ha detto che gli Stati Uniti «sono alleati dell'Ucraina» e continuano a dare aiuti. Bloomberg scrive che lo scambio precede una serie di cessate il fuoco di breve durata. Una pace duratura, però, resta lontana.
 
-### Scontro al G20, Trump rilancia: «Ci vogliono due per ballare»
-Putin ha difeso l'invasione come una questione di autodeterminazione e ha messo in dubbio la legittimità della leadership ucraina. Merz e il premier britannico Burnham lo hanno criticato duramente. Trump ha risposto che «ci vogliono due per ballare» e che «Putin vuole un accordo», mentre Zelensky no «perché l'Europa gli dà soldi». Zelensky ha detto di essere pronto a lasciare la presidenza se la Russia fermasse la guerra, ma solo con garanzie di sicurezza sostenute dagli Usa.
+**Perché conta:** è il risultato concreto dei colloqui a tre (Usa, Ucraina, Russia) di Abu Dhabi. Sul territorio e sulle garanzie di sicurezza non c'è invece alcun accordo.
 
-**Per l'Europa e l'Italia:** la linea di Trump spiega perché Bruxelles punta sul sostegno finanziario. Il Fmi approverà nuovi prestiti per 1,6 miliardi di dollari a Kyiv, dopo aver raccolto impegni sufficienti dai partner.
+**Da seguire:** i dettagli e le date dei cessate il fuoco temporanei, e se lo scambio continua nei prossimi giorni.
 
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss), [Japan Times](https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/), [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/16/trump-putin-vuole-un-accordo-zelensky-no-perche-leuropa-gli-da-soldi_9324353d-d4d8-4525-8762-6032cc6871b4.html), [Japan Times](https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/), [FT](https://www.ft.com/content/3282de62-6bba-4295-81b0-ea9ff4e54ca6?syn-25a6b1a6=1)*
+*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/us-envoys-arrive-in-belarus-for-ukraine-russia-prisoner-swap), [Handelsblatt](https://www.handelsblatt.com/politik/international/ukraine-us-gesandte-zu-russisch-ukrainischem-gefangenenaustausch-eingetroffen/27982126.html)*
 
-### Intelligence europea: Mosca vuole caos, non guerra aperta
-Secondo i servizi europei citati dal Japan Times, il Cremlino vuole mettere alla prova la Nato senza combatterla. L'Alleanza si dice sicura della propria superiorità militare. Il ministro della Difesa estone Herem avverte che la minaccia russa è «esistenziale». Intanto le sanzioni Ue sugli atleti russi complicano le qualificazioni olimpiche per Los Angeles 2028.
+### Zelensky: «Lascio se Putin ferma la guerra»
 
-**Da seguire:** i prossimi passaggi dello scambio di prigionieri e l'esito dei contatti sulle garanzie di sicurezza.
+Zelensky ha detto che si farà da parte se Putin metterà fine alla guerra. Accusa il leader russo di mettere in dubbio la sua legittimità per evitare i negoziati. Intanto, secondo il blog di Handelsblatt, un attacco russo ha colpito un impianto petrolifero di Naftogaz nella regione di Sumy, provocando un incendio. Mosca dice di aver colpito una raffineria a Bilowodske che rifornisce l'esercito ucraino. Sono dichiarazioni di parte e non verificate in modo indipendente. Oggi le fonti disponibili non danno dati affidabili sulla linea del fronte.
 
-*Fonti: [Japan Times](https://www.japantimes.co.jp/news/2026/12/16/world/politics/spies-europe-russia-chaos-war/), [Breaking Defense](https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future/), [Japan Times](https://www.japantimes.co.jp/sports/2026/12/15/more-sports/eu-sanctions-olympics-russia/)*
+*Fonti: [Politico Europe](https://www.politico.eu/article/volodymyr-zelenskyy-step-down-vladimir-putin-ends-ukraine-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication), [Handelsblatt](https://www.handelsblatt.com/politik/international/ukraine-us-gesandte-zu-russisch-ukrainischem-gefangenenaustausch-eingetroffen/27982126.html)*
+
+### Minacce ibride e Baltico
+
+Il servizio segreto lettone avverte che la Russia pianifica provocazioni «sotto falsa bandiera» in Europa, per incolpare l'Ucraina e seminare panico. L'intelligence militare danese vede crescere il rischio di escalation nel Baltico e dice che Mosca rafforza le sue forze, soprattutto a Kaliningrad.
+
+**Per l'Europa e l'Italia:** sono avvertimenti di servizi di intelligence, non fatti accertati. Mostrano però dove si concentra la pressione sulla Nato, cioè sul fianco orientale e sul Baltico.
+
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/latvia-s-spy-agency-warns-of-russian-false-flag-plots-in-europe), [Handelsblatt](https://www.handelsblatt.com/politik/international/ukraine-us-gesandte-zu-russisch-ukrainischem-gefangenenaustausch-eingetroffen/27982126.html)*
 
 # World Regions
 
 ## Middle East & Gulf
 
-Il quadro resta diviso in due. La diplomazia si muove a Gerusalemme e ad Ankara. Nel Golfo gli attacchi alle petroliere continuano, ma il petrolio non reagisce.
+Nelle ultime 24 ore non ci sono stati grandi cambiamenti sui fronti militari. Le notizie più concrete riguardano l'economia e il commercio. Il Financial Times scrive che la guerra in Medio Oriente e quella in Ucraina hanno portato i prezzi dell'energia per l'industria ai livelli più alti dalla ripresa dopo il Covid.
 
-### L'Ue e il nuovo governo israeliano provano a ricucire
-Il 15 dicembre l'Alta rappresentante Ue Kaja Kallas ha incontrato a Gerusalemme il nuovo ministro degli Esteri israeliano Yair Lapid. Entrambi hanno promesso di riparare i rapporti, tesi da anni. Hanno parlato della guerra a Gaza e delle violenze dei coloni in Cisgiordania. Il tono, riferisce la BBC, è stato positivo.
+### La Turchia minaccia ritorsioni contro le regole «Made in Europe»
+Il presidente Recep Tayyip Erdoğan ha espresso al cancelliere tedesco Merz e al presidente francese Macron la sua preoccupazione per i piani Ue. Secondo il Financial Times, Ankara teme danni gravi alla propria industria e minaccia ritorsioni. Bloomberg scrive che la Turchia sta facendo un ultimo tentativo per includere i suoi produttori di auto nella proposta. Il testo darebbe la priorità alla produzione dei Paesi membri e metterebbe a rischio miliardi di dollari di export l'anno.
 
-**Perché conta:** dopo l'uscita di scena di Netanyahu, Bruxelles trova a Gerusalemme un interlocutore più aperto. Finora però ci sono solo dichiarazioni, non decisioni.
+**Perché conta:** la Turchia è legata all'Ue da un'unione doganale per i prodotti industriali, in vigore dal 1996. Molte case europee costruiscono auto e componenti sul suo territorio.
 
-**Per l'Europa e l'Italia:** si riapre il dialogo su un possibile ruolo europeo nella ricostruzione di Gaza e sugli accordi Ue-Israele.
+**Per l'Europa e l'Italia:** una norma che escludesse i prodotti turchi colpirebbe anche le filiere europee, fornitori italiani compresi. Bruxelles dovrebbe poi trattare con un partner che ha già molte leve verso l'Ue, dalla migrazione alla difesa.
 
-**Da seguire:** se alle parole seguiranno atti concreti, per esempio sull'accesso umanitario e sui coloni.
+**Da seguire:** il testo definitivo della proposta e la risposta concreta di Ankara.
 
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss), [Handelsblatt](https://www.handelsblatt.com/politik/international/diplomatisches-tauwetter-israels-neue-regierung-und-eu-hoffen-auf-einen-neuanfang/100277923.html)*
+*Fonti: [FT](https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/turkey-seeking-made-in-europe-inclusion-to-defend-auto-exports)*
 
-### Petrolio vicino ai minimi di quattro mesi nonostante gli attacchi alle petroliere
-Secondo Bloomberg, il greggio resta vicino al minimo da quattro mesi. Gli operatori vedono che le esportazioni dal Golfo Persico reggono, nonostante gli attacchi in corso alle petroliere. I prezzi esatti non sono stati verificati.
+### Egitto: finisce il programma Fmi da 8 miliardi
+Dopo più di tre anni di riforme dure, l'accordo con il Fondo monetario internazionale (Fmi) si è chiuso. Secondo Bloomberg, quelle riforme hanno aiutato il Cairo a reggere l'ultimo conflitto in Medio Oriente. Ora gli investitori guardano se il governo manterrà la disciplina senza il controllo del Fondo.
 
-**Impatto sui mercati:** il mercato sconta per ora rischi limitati sull'offerta. Un attacco più grave a Hormuz potrebbe cambiare il quadro. Un petrolio basso aiuta l'inflazione europea.
+**Da seguire:** il cambio della sterlina egiziana e un eventuale nuovo accordo.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16)*
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/egypt-s-next-steps-closely-watched-by-investors-as-imf-deal-ends)*
 
-### Turchia: Trump annuncia un'intesa sugli S-400
-Il 15 dicembre Trump ha detto che Ankara ha accettato di liberarsi dei missili russi S-400. Questo aprirebbe la strada alla vendita di caccia F-35. Il ministero degli Esteri turco non ha risposto. L'ufficio di Erdogan ha parlato di progressi sul ritorno nel programma F-35. Ankara non ha mai detto pubblicamente che fine faranno gli S-400. Una legge Usa del 2019 vieta la vendita finché la Turchia li tiene. Bloomberg ha riferito, citando una fonte, che sarebbero destinati all'Indonesia. Jakarta smentisce.
+### Golfo e Mar Rosso: la pressione sull'Arabia Saudita continua
+Gli houthi, i ribelli yemeniti filo-iraniani, hanno dichiarato un blocco marittimo contro l'Arabia Saudita il 20 luglio. Il 5 dicembre la coalizione guidata da Riad ha detto che hanno colpito con un missile un molo galleggiante nelle isole Farasan. Secondo Bloomberg, la startup saudita Mnzil ha comunque raccolto 61,4 milioni di dollari.
 
-**Per l'Europa e l'Italia:** una Turchia più allineata alla Nato interessa i partner europei.
+**Da seguire:** nuovi attacchi nel Mar Rosso e il prezzo del Brent.
 
-*Fonti: [Defense News](https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/)*
+*Fonti: [Al Jazeera](https://aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/saudi-firm-backed-by-peter-thiel-fund-draws-new-money-during-war), [FT](https://www.ft.com/content/a56e7e18-a810-452c-a8a0-1aa5c3416342)*
 
 ## Indo-Pacific
 
-La giornata è dominata dagli accordi commerciali Usa, dalla corsa ai chip e da un'ondata di attacchi informatici in Australia.
+L'Asia-Pacifico oggi parla soprattutto di commercio e di tassi. L'Ue ha firmato il suo accordo con l'India, Washington ne ha annunciato uno proprio, e la Banca del Giappone (Boj) si prepara a un rialzo.
 
-### Il G20 di Miami: Usa firmano accordi con Vietnam e India
-Trump ha firmato intese commerciali con Vietnam e India. Secondo lui abbassano i dazi sulle esportazioni americane e favoriscono agricoltura, difesa e aerospazio. Prima del vertice, il rappresentante Usa per il commercio Greer aveva detto che il Vietnam avrebbe azzerato i dazi sui beni industriali americani. I dettagli sull'India non sono stati verificati. Trump e Xi Jinping hanno cenato insieme a Doral, a margine del vertice.
+### Ue e India firmano l'accordo di libero scambio
+A Bruxelles Ue e India hanno firmato l'intesa, che azzera o riduce i dazi sul 96,6% dell'export europeo di beni verso l'India. Secondo la Commissione, l'export europeo crescerà del 54% entro il 2037 rispetto allo scenario di base. I dazi risparmiati valgono circa 4 miliardi di euro l'anno. Von der Leyen ha parlato di benefici per cittadini e imprese.
 
-**Perché conta:** Washington ridisegna le catene di approvvigionamento in Asia, mentre il confronto con Pechino resta aperto.
+**Perché conta:** le trattative erano concluse politicamente dal 27 gennaio, dopo quasi vent'anni di tentativi. Per l'Ue è una risposta ai dazi americani.
 
-**Da seguire:** i testi degli accordi e l'esito del dialogo Trump-Xi sulla tregua commerciale.
+**Per l'Europa e l'Italia:** macchinari, auto e prodotti agroalimentari italiani potrebbero avere un accesso più semplice a un mercato enorme.
 
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/trump-xi-meet-for-private-dinner-as-leaders-wrap-up-g20-summit)*
+**Da seguire:** le ratifiche e la data di entrata in vigore. Le fonti consultate non le indicano.
 
-### Chip: Tsmc sceglie il sito in Texas, i fornitori giapponesi temono nuovi limiti
-Tsmc ha scelto il sito texano per un impianto da 22,6 miliardi di dollari. Intanto le azioni giapponesi delle macchine per chip, esposte alla Cina, rischiano per possibili nuove restrizioni Usa all'export. L'apertura di Tokyo è in calo dell'1,35%, per tassi alti più a lungo e dubbi sui ritorni dell'AI.
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/16/ue-e-india-firmano-laccordo-di-libero-scambio_93efdd22-1617-480c-94c6-b02fd57c40da.html), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/ue-e-india-firmano-accordo-libero-scambio-AJKTz1nC)*
 
-**Impatto sui mercati:** pressione sui titoli dei semiconduttori asiatici. I computer Usa esportati verso il Sud-Est asiatico, inclusi server con chip Nvidia, sono cresciuti molto quest'anno. Per questo Washington teme che finiscano in Cina.
+### India-Usa: patto da 500 miliardi, ma i dettagli mancano
+La Bbc scrive che l'intesa annunciata a Miami vale 500 miliardi di dollari. Restano poco chiari i dazi, l'accesso al mercato e i vantaggi per ciascuna parte.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/china-exposed-japan-chip-gear-stocks-at-risk-on-us-trade-curbs), [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/16/borsa-tokyo-apertura-in-ribasso-135_4469c04a-74c7-44df-84c5-01de9f35924d.html)*
+**Da seguire:** la pubblicazione del testo.
 
-### Australia: nuovi attacchi hacker e economia in frenata
-Una nuova ondata di attacchi ha colpito Origin Energy e un servizio dell'assicuratore NIB. La crisi di Woolworths è alla seconda settimana. Intanto l'indice dell'attività privata è ai minimi da maggio 2020, dopo cinque rialzi dei tassi della banca centrale.
+*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss)*
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/fresh-hacks-hit-australia-as-woolworths-crisis-enters-week-two), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/australia-s-private-sector-records-sharpest-drop-since-may-2020)*
+### Giappone: la Boj verso 1,5%, il deficit commerciale cresce
+Il mercato considera quasi certo un rialzo dei tassi all'1,5% venerdì, il livello più alto in 31 anni. A novembre le importazioni giapponesi sono salite del 27,5% annuo e l'export dell'11,5%, meno delle attese. Tokyo ha aperto in calo dell'1,35%. I titoli giapponesi dei chip con affari in Cina rischiano per il Match Act, la norma nella legge sulla difesa Usa che vuole allineare i controlli all'export degli alleati a quelli americani.
+
+**Da seguire:** la decisione della Boj di venerdì 18 dicembre.
+
+*Fonti: [Japan Times](https://www.japantimes.co.jp/business/2026/12/16/economy/boj-dec-meeting-preview/), [Japan Times](https://www.japantimes.co.jp/business/2026/12/16/economy/trade-deficit-november/), [Japan Times](https://www.japantimes.co.jp/business/2026/12/16/companies/japan-chip-stocks-threat/)*
+
+### Altre notizie
+- **Cyber:** il presidente di Park24 lascia a gennaio dopo l'attacco a Times Car, che ha violato 6,6 milioni di account. Woolworths, in Australia, resterà senza siti fino al nuovo anno.
+- **Bangladesh:** il Paese indaga sui decessi di almeno 51 lavoratori russi della centrale nucleare dal 2018.
 
 ## BRICS+ & Global South
 
-Il G20 in Florida mostra un Sud globale che tratta con tutti, senza schierarsi.
+Il G20 di Miami, ospitato da Trump nel suo resort di Doral, ha dato spazio ai Paesi emergenti più che ai temi economici. Per l'Italia conta soprattutto la scelta di molti partner di stringere accordi con più blocchi alla volta.
 
-### Lula e Xi puntano su minerali critici e AI
-A margine del G20 di Miami, il presidente brasiliano Lula e Xi Jinping hanno segnalato la volontà di approfondire la cooperazione su minerali critici e intelligenza artificiale. Xi ha detto che la Cina è pronta a cooperare con gli altri su AI ed energia. Trump ha parlato di "paletti" (guardrails) sull'AI da discutere con Xi.
+### Lula si propone come contrappeso a Trump nelle Americhe
+Secondo Bloomberg, il presidente brasiliano ha usato il vertice per sfidare l'influenza di Trump nel continente. Ha incontrato Xi Jinping, il canadese Carney e la messicana Sheinbaum. Al Jazeera scrive che i temi erano commercio, difesa, minerali critici e narcotraffico. Brasile e Cina hanno respinto l'agenda Usa sulla sovracapacità industriale (SCMP).
 
-**Perché conta:** il Brasile ha grandi riserve di terre rare e altri minerali, e Pechino cerca forniture meno legate agli Usa.
+**Perché conta:** la tregua tra Washington e Pechino scade il 10 gennaio. Il Brasile ha rapporti difficili con gli Usa, soprattutto sul Venezuela.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/lula-seeks-deeper-ties-with-xi-in-critical-minerals-ai-at-g20), [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-businessweek-daily-12-15-2026-video)*
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/lula-emerges-from-g20-as-trump-s-counterweight-in-the-americas), [Al Jazeera](https://aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20)*
 
-### India e Vietnam firmano con Washington, Brasile, Canada e Messico si avvicinano
-L'India, membro dei Brics, ha concluso un accordo commerciale con gli Usa, come il Vietnam. Bloomberg riferisce che Brasile, Canada e Messico hanno avviato una partnership: i dettagli non sono nel testo disponibile. Canada e Messico, frustrati dallo stallo con Trump, hanno fatto fronte comune.
+### Xi offre ai Paesi del G20 la sua organizzazione per l'AI
+Il presidente cinese ha invitato gli altri Paesi a partecipare all'organizzazione che Pechino promuove per sviluppare e governare l'AI. Secondo il Japan Times, ha trovato ascolto anche tra alleati degli Usa. Il G20 ha fatto pochi progressi sulle regole. Il Financial Times invece chiede che il mondo spinga la Cina a rafforzare lo yuan.
 
-**Da seguire:** il Regno Unito del premier Andy Burnham ospiterà il G20 del 2027.
+**Da seguire:** quanti Paesi aderiranno all'iniziativa cinese.
 
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/frustrated-with-trump-canada-and-mexico-turn-to-each-other)*
+*Fonti: [Japan Times](https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/china-xi-us-allies-ai-rules/), [FT](https://www.ft.com/content/805a508b-e611-4828-8f6d-f88eb74dea27)*
 
 ## Africa
 
-Le notizie del giorno riguardano soprattutto la politica interna e l'influenza esterna. Secondo il Financial Times, l'Africa cresce del 4,6% quest'anno nonostante gli shock, ma "deve fare meglio".
+Le notizie di oggi riguardano soprattutto sanzioni, politica interna e sanità. Dai conflitti non arrivano fatti nuovi verificati. In Sudan, War on the Rocks nota che Mosca, Teheran, Riad e Kiev si trovano coinvolti nella stessa guerra.
 
-### Droni cinesi Wing Loong III in Etiopia
-Immagini satellitari mostrano droni da combattimento cinesi Wing Loong III nella principale base aerea etiope. Sarebbe il primo utilizzatore noto oltre alla Cina.
+### Kagame risponde alle sanzioni Ue sul nuovo ministro delle Miniere
+Il presidente ruandese Paul Kagame ha definito le sanzioni europee contro il suo nuovo ministro delle Miniere un atto di «disprezzo» e un tentativo di punire il Ruanda. La Bbc non permette di dire altro: i dettagli sulla misura restano da verificare.
 
-**Perché conta:** Pechino vende armi avanzate nel Corno d'Africa, una regione già instabile.
+**Perché conta:** il Ruanda è accusato di avere un ruolo nello sfruttamento dei minerali critici nell'est del Congo. Le sanzioni mostrano che Bruxelles vuole più controlli sulle catene di approvvigionamento.
 
-*Fonti: [Defense News](https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/)*
+**Da seguire:** la risposta di Kigali.
 
-### Belgio: perquisizioni legate alla famiglia del presidente congolese
-Il Belgio ha confermato le perquisizioni nelle case collegate al presidente congolese Félix Tshisekedi. Nove suoi parenti sono accusati di riciclaggio. I loro avvocati hanno già negato le accuse.
+*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss)*
 
-**Per l'Europa e l'Italia:** il caso riguarda le miniere congolesi, da cui l'Europa vuole minerali critici.
+### Uganda: arrestato l'ex comandante dell'esercito Muntu
+La polizia ha fermato Gregory Mugisha Muntu per «attività sovversive». Alle presidenziali di quest'anno era arrivato quarto con lo 0,5% dei voti.
 
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss)*
+*Fonti: [BBC](https://www.bbc.co.uk/news/articles/c6zxvj0npl0go?at_medium=RSS&at_campaign=rss)*
 
-### Uganda e Nigeria: tensioni politiche
-In Uganda è stato arrestato l'ex comandante dell'esercito Gregory Mugisha Muntu per "attività sovversive". Quest'anno era arrivato quarto alle presidenziali con lo 0,5%. In Nigeria, un avvocato dell'ex ministro del Petrolio ha detto a un tribunale britannico che Abuja conduce una "caccia alle streghe". Secondo lui, il governo vuole incriminarlo per un presunto tentato golpe del 2025.
+### Altre notizie
+- **Somalia:** il parlamento ha approvato le modifiche che aprono al voto con liste chiuse. Sostituirebbe il sistema indiretto basato sui clan, in vigore da decenni.
+- **Etiopia:** i droni cinesi Wing Loong III sono stati visti nella base aerea principale, secondo immagini satellitari.
+- **Kenya:** cinque morti per carne di ippopotamo infetta da antrace. Le autorità hanno introdotto la quarantena.
 
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/c6zxvj0npl0go?at_medium=RSS&at_campaign=rss), [FT](https://www.ft.com/content/0049aa96-7352-4714-a0df-0029c54f281c?syn-25a6b1a6=1), [FT](https://www.ft.com/content/46fd1786-fe39-4d01-a3e2-d5081d69dc32?syn-25a6b1a6=1)*
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/somalia-amends-laws-to-allow-for-closed-list-electoral-system), [Defense News](https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/), [BBC](https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss)*
 
 ## Latin America
 
-Pesano le pressioni di Washington e i conti: salari in Colombia, programma Fmi in Argentina.
+In America Latina contano il sostegno finanziario Usa all'Argentina e il peso politico che Lula ha mostrato al G20 di Miami.
 
-### Trump su Cuba: "cambiamenti molto positivi" entro due anni
-Trump ha previsto "cambiamenti molto positivi" a Cuba nei prossimi due anni. In passato aveva evocato un intervento militare per rimuovere il regime comunista.
+### Argentina: gli Usa rinnovano lo swap da 20 miliardi
+Il segretario al Tesoro Scott Bessent ha confermato il rinnovo della linea di swap da 20 miliardi di dollari con Buenos Aires. Lo ha fatto prima della corsa di Javier Milei alla rielezione, l'anno prossimo. Lo swap è uno scambio di valute che dà accesso a dollari. L'Fmi sblocca intanto circa 900 milioni di dollari dopo la revisione del programma.
 
-**Perché conta:** dopo che gli Usa hanno catturato Maduro in Venezuela a gennaio, Cuba ha perso il petrolio venezuelano e Washington continua a spingere L'Avana verso un'intesa.
+**Perché conta:** è un segnale politico forte, perché l'aiuto di Washington arriva dentro la campagna elettorale.
 
-**Da seguire:** eventuali negoziati diretti o nuove sanzioni.
-
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/trump-predicts-very-positive-change-for-cuba-in-next-two-years), [PBS](https://www.pbs.org/newshour/world/after-maduros-ouster-trump-warns-cuba-to-make-a-deal-before-its-too-late)*
-
-### Argentina: l'Fmi sblocca circa 900 milioni di dollari
-Il board del Fondo monetario ha approvato la revisione del programma e sbloccato circa 900 milioni di dollari. L'economia mostra segni di indebolimento in vista delle presidenziali dell'anno prossimo.
+**Da seguire:** lo spread argentino, le riserve della banca centrale e i sondaggi.
 
 *Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/imf-unlocks-about-900-million-for-argentina-in-program-review)*
 
-### Colombia: salario minimo a +10,1%
-Il salario minimo 2027 sale del 10,1%. Questo potrebbe spingere la banca centrale a tenere i tassi alti più a lungo.
+### Brasile: ondata di default agricoli
+Fallimenti e richieste di protezione dai creditori tra gli agricoltori spingono a rafforzare le garanzie legali per chi commercia materie prime. Le società che vendono sementi, fertilizzanti e prodotti ai coltivatori hanno bisogno di strumenti per recuperare i crediti, spiega Bloomberg.
 
-**Impatto sui mercati:** pesa sulle attese sui tassi e sul peso colombiano.
+**Per l'Europa e l'Italia:** il Brasile è un grande fornitore di soia, caffè e mais. Se la crisi si allarga, possono cambiare offerta e prezzi.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/colombia-raises-2027-minimum-wage-10-1-pressuring-central-bank)*
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/brazil-commodity-traders-get-new-tool-to-fend-off-farm-defaults)*
 
-### Messico e Canada senza risposte da Washington
-Sheinbaum e Carney sono andati a Miami sperando di sbloccare i negoziati commerciali. Trump era distratto, così i due hanno cercato un'intesa tra loro.
+### Lula e il Venezuela
+Lula ha criticato la cattura di Maduro da parte degli Usa a gennaio, definendola un limite inaccettabile. Bloomberg scrive che al G20 è uscito più forte dopo la vittoria elettorale. Il Brasile condivide un lungo confine con il Venezuela.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/frustrated-with-trump-canada-and-mexico-turn-to-each-other)*
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/newsletters/2026-12-16/reinvigorated-lula-leads-resistance-to-trump-at-g20)*
+
+Sources:
+- [Al Jazeera, Houthi/Saudi coalition](https://aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition)
+- [Al Jazeera, Lula at the G20](https://aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20)
+- [SCMP, Brazil and G20](https://scmp.com/news/china/article/3378064/brazil-echoes-china-dismissing-us-overcapacity-agenda-g20-mexico-avoids-clash)
 
 # Security, Technology & Space
 
 ## Defence & Security
 
-L'Europa si riarma mentre la guerra in Ucraina continua a muoversi su due piani. Da un lato i colloqui, dall'altro il fronte.
+La diplomazia sull'Ucraina va avanti, ma la pace resta lontana. Intanto gli Stati Uniti spendono sulle armi di nuova generazione.
 
-### Ucraina e Russia: al via il più grande scambio di prigionieri della guerra
-Martedì è iniziata in Bielorussia la prima parte di quello che viene presentato come il più grande scambio di prigionieri dall'inizio del conflitto. L'accordo era stato raggiunto nei colloqui di Abu Dhabi del mese scorso, con la mediazione di Washington. Per ora non ho dati verificati sui numeri complessivi.
+### Witkoff e Kushner in Bielorussia per lo scambio di prigionieri
+Gli inviati di Trump, Steve Witkoff e Jared Kushner, sono arrivati a Minsk per seguire lo scambio di prigionieri tra Ucraina e Russia. Secondo Bloomberg, lo scambio precede una serie di cessate il fuoco di breve durata. Una pace duratura, scrive l'agenzia, resta lontana. Lo scambio è la prima parte di quello che si annuncia come il più grande della guerra, di cui abbiamo già scritto.
 
-**Perché conta:** è l'unico risultato concreto della ripresa del dialogo tra Mosca e Kiev. Intanto Zelensky ha detto di essere pronto a lasciare l'incarico se la Russia fermasse la guerra, ma solo con garanzie di sicurezza sostenute dagli Stati Uniti. Al G20 in Florida Putin, collegato da remoto, ha messo in dubbio la legittimità della leadership ucraina. Trump ha poi risposto alle critiche degli europei dicendo che "ci vogliono due per ballare il tango".
+**Perché conta:** le tregue brevi sono l'unico risultato concreto di mesi di trattative. Nessuno ha ancora indicato le date o le regole di verifica.
 
-**Da seguire:** le fasi successive dello scambio e l'eventuale ripresa dei negoziati.
+**Da seguire:** date e durata dei cessate il fuoco e il secondo scaglione dello scambio.
 
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cm4gn138dl9wo), [Handelsblatt](https://www.handelsblatt.com/politik/international/ukraine-krieg-ukraine-krieg-groesster-gefangenenaustausch-gestartet/100278000.html), [Japan Times](https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/), [BBC](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko)*
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/us-envoys-arrive-in-belarus-for-ukraine-russia-prisoner-swap)*
 
-### Ordine NATO da 2,7 miliardi di dollari per i missili Patriot
-L'agenzia NATO per gli acquisti (NSPA) ha ordinato intercettori Patriot GEM-T alla joint venture COMLOG, formata da RTX e MBDA. Gli ordini sono per Germania, Paesi Bassi, Spagna e Svezia. I missili saranno prodotti nello stabilimento ampliato in Baviera. Defense News parla di 2,6 miliardi, Breaking Defense di 2,7.
+### Zelensky: «Mi dimetto se Putin chiude la guerra»
+Il presidente ucraino ha detto di essere pronto a farsi da parte e a non ricandidarsi, se questo servisse a chiudere la guerra. Ha accusato Putin di mandare «messaggi folli» sulla legittimità del suo governo per evitare i negoziati.
 
-**Per l'Europa e l'Italia:** è un passo concreto per ricostruire le scorte di difesa aerea, svuotate dalla guerra. L'accordo quadro dura cinque anni e serve ad accelerare gli acquisti.
+**Perché conta:** Mosca usa da tempo il tema della legittimità di Zelensky per rimandare i colloqui. Con questa mossa Kyiv toglie l'alibi al Cremlino.
 
-*Fonti: [Breaking Defense](https://breakingdefense.com/2026/12/nato-places-2-7-billion-order-for-patriot-interceptors-from-rtx-mbda-joint-venture/), [Defense News](https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/)*
+*Fonti: [Politico Europe](https://www.politico.eu/article/volodymyr-zelenskyy-step-down-vladimir-putin-ends-ukraine-war/), [Defense News](https://www.defensenews.com/global/europe/2026/12/16/zelensky-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/)*
 
-### Le agenzie europee: Mosca vuole il caos, non la guerra aperta
-Secondo i servizi di intelligence europei, la NATO si sente militarmente superiore alla Russia. Il Cremlino vorrebbe mettere alla prova l'Alleanza, non combatterla. L'Estonia è più cauta: il ministro Martin Herem parla di una minaccia "esistenziale". Il suo piano di difesa rinvia il programma sui missili balistici e definisce il futuro dei veicoli CV90.
+### Il Pentagono dà 921 milioni a Hermeus
+La Defense Innovation Unit, l'ufficio del Pentagono che compra tecnologia dalle start-up, ha aumentato di 921 milioni di dollari il contratto con Hermeus, azienda di aerei ad alta velocità. Il tetto complessivo sale a 1,15 miliardi. È il più alto mai assegnato dalla DIU, secondo l'azienda.
 
-*Fonti: [Japan Times](https://www.japantimes.co.jp/news/2026/12/16/world/politics/spies-europe-russia-chaos-war/), [Breaking Defense](https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future/)*
+**Da seguire:** i primi voli di prova e se il Congresso confermerà i fondi.
 
-### Altre notizie
-- **Etiopia:** immagini satellitari mostrano droni cinesi Wing Loong III nella principale base aerea. Sarebbe il primo utilizzatore noto oltre alla Cina.
-- **Stati Uniti:** il DIU (l'unità del Pentagono per l'innovazione) assegna a Hermeus 921 milioni di dollari per aerei ad alta velocità. Il tetto del contratto sale a 1,15 miliardi.
-- **Taiwan:** Bloomberg analizza come Pechino cerchi di isolare l'isola senza ricorrere alla guerra.
+*Fonti: [Breaking Defense](https://breakingdefense.com/2026/12/diu-awards-hermeus-921-million-for-high-speed-aircraft-work/)*
 
-*Fonti: [Defense News](https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/), [Breaking Defense](https://breakingdefense.com/2026/12/diu-awards-hermeus-921-million-for-high-speed-aircraft-work/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/how-china-is-trying-to-isolate-taiwan-without-going-to-war)*
+### Droni cinesi Wing Loong III in Etiopia
+Immagini satellitari mostrano droni da combattimento cinesi Wing Loong III nella principale base aerea etiope. L'Etiopia sarebbe così il primo utilizzatore noto oltre alla Cina.
+
+**Perché conta:** Pechino allarga l'export di droni armati in Africa orientale, dove le tensioni regionali restano alte.
+
+*Fonti: [Defense News](https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/)*
 
 ## Cyber & Information Warfare
 
-### Australia sotto attacco: la crisi di Woolworths entra nella seconda settimana
-Nuovi attacchi hanno colpito Origin Energy e un servizio web dell'assicuratore NIB. La catena di supermercati Woolworths è paralizzata da oltre una settimana. Stampa locale e agenzie riferiscono di una lunga serie di aziende colpite. Secondo i media australiani, a Woolworths sarebbero stati violati i dati di circa 14 milioni di clienti del programma fedeltà. Questi dati non sono confermati da fonti di primo livello.
+### Repubblica Ceca: l'attacco al ministero dell'Interno
+Il premier Andrej Babiš parla di «fallimento sistemico». L'attacco ha bloccato i servizi per passaporti, carte d'identità e patenti. Il ministero ha staccato la rete da internet. Quasi tutti i servizi pubblici sono tornati attivi, ma il recupero completo potrebbe richiedere mesi.
 
-**Perché conta:** per ora nessuna attribuzione ufficiale. Il premier avrebbe detto che non ci sono indicazioni di un coinvolgimento statale straniero. Il coordinamento tra gli attacchi non è però escluso.
+Secondo The Record, gli hacker sono entrati da un'applicazione di un sindacato di polizia, usando un account la cui password non veniva cambiata dal 2014. Il ministero conserva i log, cioè le tracce dei sistemi, solo per tre mesi. Per questo non può ricostruire cosa sia successo. L'attribuzione è sconosciuta. Il ministro Lubomír Metnar non ha escluso né confermato un coinvolgimento straniero. Babiš e l'opposizione si accusano a vicenda.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/fresh-hacks-hit-australia-as-woolworths-crisis-enters-week-two)*
+**Per l'Europa e l'Italia:** il caso mostra quanto pesino le basi dell'igiene informatica, come le password e i registri di sistema.
 
-### Assicurazioni e sanità nel mirino, con l'AI come arma
-- **Allstate** è stata colpita il mese scorso da attacchi sospettati di essere guidati dall'intelligenza artificiale.
-- **RadNet**, gigante dell'imaging medico, ha segnalato alla SEC (l'autorità di Borsa Usa) tre intrusioni tra ottobre e dicembre. Almeno due hanno quasi certamente esposto dati di pazienti. L'azienda parla di "aumento di tentativi di intrusione guidati dall'AI". Questo dato viene dalla società e non è verificato in modo indipendente.
-- **MetLife** ha confermato un attacco ai portali dei benefit per i dipendenti. Alcuni sistemi sono rimasti offline per qualche ora e ora sono "operativi e stabili".
+*Fonti: [The Record](https://therecord.media/czech-republic-cyberattack-babis)*
 
-**Impatto sui mercati:** il Financial Times lega i rischi cyber al calo del 22% dei titoli bancari Usa dal picco di agosto. Pesano però soprattutto i tassi alti.
+### Le istituzioni Ue temono attacchi con l'AI durante le feste
+Politico riferisce l'allarme dell'unità cyber europea: nel periodo natalizio il personale è ridotto e i rischi legati all'AI aumentano. In ottobre la Commissione europea aveva confermato di aver subito un attacco condotto con strumenti di AI.
 
-### Il Canada consiglia di tenere contanti
-Il governatore della Bank of Canada, Tiff Macklem, invita a tenere un po' di contante in caso di attacco informatico.
+*Fonti: [Politico Europe](https://www.politico.eu/article/eu-institutions-may-get-slammed-by-ai-cyberattacks-over-holidays-cyber-unit-warns/)*
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month), [The Record](https://therecord.media/radnet-radiology-company-reports-cyberattacks), [The Record](https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals), [FT](https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/bank-of-canada-chief-urges-cash-holdings-amid-cyber-attack-risks)*
+### Altre notizie
+- **Giappone:** il capo di Park24 lascerà a gennaio dopo l'attacco a Times Car di settembre. Sono stati violati oltre 6,6 milioni di account e 1,46 milioni di foto di patenti. [Japan Times](https://www.japantimes.co.jp/business/2026/12/16/companies/times-car-president-resigns-cyberattacks/)
+- **Australia:** i siti di Woolworths resteranno fuori uso fino all'anno prossimo. [BBC](https://www.bbc.co.uk/news/articles/c804w0xqr0dqo)
+- **Cina:** secondo il FT, rivenditori non ufficiali vendono accesso a Claude di Anthropic, vietato nel Paese. [FT](https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53)
 
 ## Fact Check
 
-Nelle ultime 24 ore non ho trovato smentite recenti di fact-checker affidabili su notizie di rilievo. Non ne riporto nessuna di cui non ho potuto verificare data ed esito.
+### «Zelensky non è un presidente legittimo e per questo non si può trattare»
+La tesi circola da tempo nella propaganda russa. Putin l'ha rilanciata di nuovo, secondo Zelensky per evitare i negoziati.
 
-Resta il consiglio di cautela. Dopo lo scambio di prigionieri in Bielorussia e il G20 in Florida, circolano di solito video e foto ricondivisi fuori contesto o generati con l'AI. In passato sono circolati falsi sulla morte o sulle dimissioni di Zelensky. Conviene aspettare le verifiche di Reuters Fact Check, AFP, BBC Verify o EUvsDisinfo prima di condividere.
+**Verdetto:** Manca il contesto.
+
+**Cosa è vero:** il mandato di Zelensky è scaduto nel 2024, ma in Ucraina vige la legge marziale. Questa vieta per legge elezioni e cambio di governo. Kyiv ha detto di essere pronta a votare quando la legge marziale finirà. Oggi Zelensky ha ribadito che si farebbe da parte se la guerra finisse.
+
+**Perché conta:** a spingere la tesi è il Cremlino, che così ha un pretesto per non firmare un accordo.
+
+*Fonti: [Politico Europe](https://www.politico.eu/article/volodymyr-zelenskyy-step-down-vladimir-putin-ends-ukraine-war/), [Japan Times](https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/)*
+
+### «Trump e Xi hanno concordato di cooperare sui chip»
+La notizia viene dai media di Stato cinesi dopo la cena di Miami.
+
+**Verdetto:** Non verificato.
+
+**Cosa è vero:** la fonte è Xinhua, quindi una versione ufficiale cinese. Nelle fonti che abbiamo, Washington non ha pubblicato un testo. Nel frattempo il Congresso spinge per controlli più duri sull'export di chip verso la Cina.
+
+**Perché conta:** Pechino ha interesse a mostrare un'apertura Usa. Il mercato ha reagito subito con un rimbalzo dei titoli tecnologici.
+
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner), [FT](https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536)*
 
 ## Technology & AI
 
-### Nvidia dimezzata dai massimi, tra inchieste e rischio politico
-Il titolo ha perso il 50% dal record. Secondo ANSA la capitalizzazione ha bruciato circa 2.900 miliardi di dollari, e martedì è scesa di oltre il 3% a Wall Street. Pesa il caso Huang: il Senato lo ha ascoltato il 3 dicembre, dopo le sue dimissioni e il successivo reintegro. Sotto esame sono i chip finiti illegalmente in Cina. Nvidia concede inoltre pagamenti dilazionati ad Amazon e Meta, secondo il Financial Times.
+### Cinque Stati Usa fanno causa a nove aziende di AI
+Una coalizione bipartisan guidata dal procuratore generale del New Mexico, con Rhode Island, Kentucky, New Hampshire e Louisiana, ha fatto causa a OpenAI, Anthropic, Google, Meta e SpaceX. Tra gli accusati ci sono anche le cinesi Alibaba, DeepSeek, Moonshot AI e Z.ai. Secondo un documento visto dal New York Times, gli Stati paragonano l'AI alle armi nucleari. Sostengono che sviluppare modelli senza controlli affidabili sia un'attività «ultra-pericolosa». Non risultano cifre di risarcimento.
 
-**Perché conta:** Nvidia è il simbolo dei grandi investimenti in AI. Wall Street ha chiuso in calo e il Dow Jones ha cancellato tutto il guadagno dell'anno.
+**Perché conta:** in assenza di una legge federale, sono gli Stati ad agire. Handelsblatt lega la causa agli attacchi informatici condotti in autonomia da software di AI.
 
-**Impatto sui mercati:** Oracle ha guadagnato circa il 10% con ricavi in crescita del 38%, ma anche con debiti molto più alti.
+**Da seguire:** la risposta delle aziende e il tribunale competente, che le fonti non indicano.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/15/nvidia-dimezza-la-capitalizzazione-dai-massimi-storici-e-brucia-2.900-miliardi_a7c4e1a9-1ab7-4b55-bad8-41116b7d0435.html), [FT](https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d), [Handelsblatt](https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-minus-dow-jones-gibt-gesamten-jahresgewinn-ab/100277990.html)*
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/16/stati-usa-fanno-causa-ad-aziende-americane-e-cinesi-ia-come-le-armi-nucleari_9cfe3597-0397-4b06-86a7-67c615ab0fc2.html), [Handelsblatt](https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenza-us-bundesstaaten-klagen-gegen-grosse-ki-labore/100278361.html)*
 
-### Export di chip: nuove strette Usa e rischio per il Giappone
-Washington valuta regole più dure sulla Cina. Bloomberg avverte che i produttori giapponesi di macchinari per chip, molto esposti al mercato cinese, rischiano di perdere la ripresa iniziata. Le esportazioni Usa di server verso il Sud-Est asiatico sono cresciute molto quest'anno, fino alle ultime restrizioni. A metà novembre il Dipartimento del Commercio ha chiesto licenze per i chip avanzati destinati ai data center esteri al servizio di aziende cinesi.
+### Chip e Cina: giovedì l'audizione di Lutnick
+Il segretario al Commercio Howard Lutnick sarà sentito dalla commissione Bancaria del Senato sullo scandalo Nvidia. Il senatore repubblicano Thom Tillis dice che il divario tra i repubblicani al Congresso e la Casa Bianca sui controlli all'export verso la Cina «si sta allargando». Intanto la Camera ha inserito il Match Act nella legge sulla difesa. La norma punta ad allineare i controlli degli alleati a quelli Usa e preoccupa i produttori giapponesi.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/china-exposed-japan-chip-gear-stocks-at-risk-on-us-trade-curbs), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/us-computer-exports-to-southeast-asia-surged-before-latest-curbs), [Al Jazeera](https://www.aljazeera.com/news/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal)*
+**Impatto sui mercati:** Nvidia ha perso circa 2.900 miliardi di dollari dal massimo di ottobre. Oggi i titoli tecnologici Usa rimbalzano dopo la notizia di Xinhua, ma pesa il timore di nuovi rialzi dei tassi.
 
-### TSMC sceglie il sito in Texas
-TSMC ha scelto il sito per un impianto da 22,6 miliardi di dollari in Texas. È una nuova tappa dell'espansione produttiva negli Stati Uniti.
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-16/lutnick-avoiding-responsibility-for-anything-tillis-video), [Japan Times](https://www.japantimes.co.jp/business/2026/12/16/companies/japan-chip-stocks-threat/), [FT](https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867)*
+
+### Oracle restituisce 13,3 miliardi ai clienti
+Il FT riferisce che Oracle restituirà «alcuni pagamenti anticipati» per 13,3 miliardi di dollari. Le intese sono state abbandonate dopo la stretta Usa sulle esportazioni di chip per l'AI. Secondo Reuters, il portafoglio ordini è sceso perché alcuni contratti sono stati tolti per la nuova regola sull'accesso remoto ai chip.
+
+*Fonti: [FT](https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01)*
 
 ### Altre notizie
-- **Trump e Xi** discuteranno possibili "guardrail" (limiti di sicurezza) sull'AI al G20. Xi si è detto pronto a cooperare su AI ed energia.
-- **Copilot di Microsoft** supera 80 milioni di utenti commerciali settimanali, più del doppio di un anno fa.
-- **Mettle Capital** ha raccolto 335 milioni di dollari per le startup AI indiane.
-
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas), [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-businessweek-daily-12-15-2026-video), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/mettle-closes-335-million-debut-fund-to-back-india-ai-startups)*
+- **Apple e Micron:** accordo da 8,5 miliardi di dollari su memorie per i modem 5G. [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory)
+- **AppLovin e Criteo:** offerta da 1,5 miliardi di dollari per l'azienda francese. [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/applovin-agrees-to-buy-french-ad-firm-criteo-for-1-5-billion)
+- **G20:** Xi invita i Paesi a unirsi a un organismo cinese per l'AI. [Japan Times](https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/china-xi-us-allies-ai-rules/)
 
 ## Space
 
-### L'Europa vota per i propri astronauti, senza Nasa e SpaceX
-I ministri dell'ESA, l'agenzia spaziale europea, hanno votato per sviluppare un programma regionale per portare astronauti nello spazio senza l'aiuto di Nasa e SpaceX. Handelsblatt parla anche della possibilità di una stazione spaziale europea.
+Giornata povera di notizie spaziali di rilievo. Restano sullo sfondo la scelta europea di avere astronauti propri, di cui abbiamo già scritto, e la corsa dei lanciatori privati.
 
-**Perché conta:** oggi l'Europa dipende dai passaggi americani. Prima della riunione l'ipotesi circolata era una spesa di circa 10 miliardi di euro in dieci anni. I dettagli finanziari della decisione non sono ancora confermati. Il direttore dell'ESA, Aschbacher, aveva detto che dicembre non sarebbe stato il momento dei soldi.
+### Lanci offshore: accordo Seagate Space e LEAP
+Le due società hanno firmato un memorandum d'intesa per sviluppare lanci da piattaforme in mare. L'idea è ampliare le località da cui partire e la flessibilità operativa. È solo un'intesa preliminare, senza cifre né date.
 
-**Per l'Europa e l'Italia:** l'Italia è tra i maggiori contributori dell'ESA. La scelta riguarda anche la sua industria.
+*Fonti: [SpaceNews](https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/)*
 
-**Da seguire:** i fondi, che arriveranno in una fase successiva.
+### La Nasa osserva gli incendi agricoli del Punjab
+Il vecchio satellite Aqua ha cambiato orbita e ora passa nel tardo pomeriggio. Per questo ha ripreso in modo insolito i roghi dei campi nel nord dell'India.
 
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go), [Handelsblatt](https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-von-europa-alleine-ins-all-esa-setzt-neue-ziele/100277781.html)*
+**Perché conta:** la deriva orbitale mostra l'invecchiamento della flotta di osservazione della Terra, che serve anche al monitoraggio climatico.
 
-### Spazio militare Usa e Starlink
-Il generale Stephen Whiting, capo dello US Space Command, andrà in pensione a gennaio. Dice di cercare alleati per colmare i "buchi" nelle capacità spaziali. Sta già testando i nuovi satelliti della Space Force per tracciare bersagli aerei. Secondo Bloomberg, Elon Musk punta anche a diventare operatore di telefonia mobile.
+*Fonti: [NASA](https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/)*
 
-*Fonti: [Breaking Defense](https://breakingdefense.com/2026/12/spacecom-looking-to-allies-to-fill-gaps-in-space-capabilities-whiting/), [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-15/elon-musk-wants-to-be-your-phone-carrier-video)*
+### Il legame con la causa sull'AI
+SpaceX compare tra le nove aziende citate nella causa degli Stati Usa sull'AI. Tra le imprese spaziali, è la più esposta a questo fronte legale.
+
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/16/stati-usa-fanno-causa-ad-aziende-americane-e-cinesi-ia-come-le-armi-nucleari_9cfe3597-0397-4b06-86a7-67c615ab0fc2.html)*
 
 # Economy, Markets & Energy
 
 ## Global Economy & Central Banks
 
-La giornata mondiale dei tassi è dominata da un fatto: le grandi banche centrali stanno ancora alzando i tassi, non tagliandoli. La Bce, la Banca d'Inghilterra e la Banca del Giappone decidono tra giovedì 17 e venerdì 18 dicembre.
+Tre banche centrali decidono tra giovedì e venerdì, e tutte e tre dovrebbero alzare i tassi. È un'ondata sincronizzata, innescata dal rincaro dell'energia dopo la crisi di Hormuz.
 
-### Bce: il voto di giovedì arriva con una presidente in uscita
-Giovedì 17 dicembre la Bce decide sui tassi. Secondo i resoconti di stampa, i mercati scommettono con oltre il 95% di probabilità su un rialzo di 0,25 punti, da 2,50% a 2,75% sui depositi. Christine Lagarde lascerà l'incarico il 7 febbraio 2027, nove mesi prima della scadenza. Il 15 dicembre il Parlamento europeo ha dato un ampio appoggio a Pablo Hernández de Cos come successore.
+### Italia: l'inflazione di novembre è rivista a +5,4%
+L'Istat ha rivisto al ribasso la stima preliminare (+5,5%) e ha fissato l'inflazione di novembre al +5,4% su base annua. Su base mensile i prezzi scendono dello 0,4%, contro il -0,3% stimato in precedenza. Il "carrello della spesa", cioè cibo e beni di uso quotidiano, rallenta al +2,2% annuo.
 
-**Perché conta:** Bloomberg Economics osserva che i funzionari potrebbero esitare a promettere altri rialzi prima del passaggio di consegne. La prima riunione di De Cos sarebbe il 18 marzo.
+**Perché conta:** il dato resta tra i più alti dal 2023 ed è trainato dall'energia. Il carrello, che pesa molto sui redditi bassi, invece frena.
 
-**Per l'Europa e l'Italia:** lo spread Btp-Bund è a circa 101 punti. Il Btp decennale rende il 4,12% e il Bund il 3,09%. Tassi più alti pesano su mutui variabili e sul costo del debito pubblico italiano.
+**Per l'Europa e l'Italia:** il dato arriva il giorno prima della riunione della Bce. Per le famiglie italiane l'inflazione supera il rendimento del Btp decennale (4,12%).
 
-**Da seguire:** il comunicato Bce di giovedì e le parole sui tassi del 2027.
+**Da seguire:** la Bce decide giovedì 17 dicembre. I mercati scommettono con oltre il 95% di probabilità su un rialzo di 0,25 punti, da 2,50% a 2,75% sul tasso sui depositi. Sarà una delle ultime riunioni di Christine Lagarde, che lascia il 7 febbraio 2027.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/newsletters/2026-12-15/lagarde-s-early-exit-clouds-the-ecb-s-rate-outlook), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/de-cos-backed-by-european-parliament-to-become-ecb-president), [Euronews](https://euronews.com/2026/10/29/i-cannot-remain-neutral-lagarde-finally-explains-her-early-ecb-exit), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/15/lo-spread-tra-btp-e-bund-chiude-in-calo-a-101-punti_4f87f17a-b370-4e2d-bfb8-4e49c215ead6.html)*
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/16/istat-inflazione-novembre-a-54-stime-riviste-al-ribasso_9354568d-7daa-420a-b1d2-1734f818dde3.html)*
 
-### Fed, Boe e Boj: rialzi già fatti o attesi
-La Fed ha alzato i tassi di 0,25 punti il 9 dicembre, a 4,00-4,25%. Secondo la stampa, ha anche indicato altre strette nel 2027. Giovedì la Banca d'Inghilterra potrebbe portare il tasso da 4,00% a 4,25%. Un sondaggio Bloomberg dà 30 economisti su 47 per il rialzo, gli altri per una pausa. Venerdì la Banca del Giappone è attesa a 1,50% da 1,25%.
+### Bank of England e Bank of Japan: due rialzi attesi
+Secondo le previsioni raccolte da agenzie e analisti, la Bank of England dovrebbe alzare giovedì il tasso da 4,00% a 4,25%. La Bank of Japan dovrebbe muoversi venerdì 18 dicembre, da 1,25% a 1,50%. Sono attese, non ancora decise.
 
-**Impatto sui mercati:** il rendimento Usa a 10 anni è al 4,84%, quello a 2 anni al 4,82%. Bloomberg segnala scommesse su un rally dei Treasury a fine anno, dopo che in estate i rendimenti avevano superato il 5%.
+**Perché conta:** la Federal Reserve ha già alzato i tassi il 9 dicembre, con un voto 12-0, a 4,00-4,25%. Le sue proiezioni indicano almeno altri due rialzi nel 2027. Il presidente Kevin Warsh ha anche lasciato intendere che il "dot plot", il grafico con le previsioni dei singoli membri, potrebbe sparire.
 
-*Fonti: [Axios](https://axios.com/2026/12/08/fed-rate-hike-policy-preview), [investingLive](https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/bond-traders-bet-big-on-december-rally-slashing-10-year-yields)*
+**Impatto sui mercati:** il dollaro si rafforza (indice DXY a 106,39, +0,64%). L'euro scende a 1,07 e lo yen è a 162 per dollaro. Il rendimento dei Treasury decennali Usa è al 4,88%.
 
-### Cina in rallentamento, Australia in affanno
-A novembre le vendite al dettaglio cinesi sono cresciute solo dello 0,5% e la produzione industriale del 4,6%, sotto le attese. Il Financial Times scrive che gli investimenti sono diretti verso il calo annuale più forte mai registrato. I rendimenti decennali cinesi sono scesi all'1,5%, un minimo storico, perché gli investitori scommettono sulla deflazione. In Australia l'indice dell'attività privata è ai minimi dal maggio 2020, dopo cinque rialzi della banca centrale.
+*Fonti: [The Star](https://www.thestar.com.my/business/business-news/2026/12/14/g7-central-banks-set-for-synchronised-rate-hikes), [Chase](https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points)*
 
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/15/consumi-ancora-deboli-in-cina-vendite-al-dettaglio-crescono-dello-05-a-novembre_130e3ef2-faf9-4923-b561-f86d7293ab50.html), [FT](https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df?syn-25a6b1a6=1), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/australia-s-private-sector-records-sharpest-drop-since-may-2020)*
+### Giappone: deficit commerciale più ampio
+A novembre le importazioni giapponesi sono salite del 27,5% su base annua, spinte dalla bolletta energetica. Le esportazioni sono cresciute dell'11,5%, meno delle attese. Il deficit si allarga.
 
-### Fmi: 1,6 miliardi all'Ucraina, 900 milioni all'Argentina
-L'Fmi ha raccolto garanzie sufficienti dai partner di Kiev per approvare nuovi prestiti da 1,6 miliardi di dollari. Ha anche sbloccato circa 900 milioni di dollari per l'Argentina, la cui economia dà segni di debolezza prima del voto presidenziale del 2027. In Colombia il salario minimo salirà del 10,1%, e questo può spingere la banca centrale a tenere i tassi alti più a lungo.
+**Da seguire:** i dati sull'inflazione giapponese, in uscita poco prima della decisione della BoJ.
 
-*Fonti: [FT](https://www.ft.com/content/3282de62-6bba-4295-81b0-ea9ff4e54ca6?syn-25a6b1a6=1), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/imf-unlocks-about-900-million-for-argentina-in-program-review), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/colombia-raises-2027-minimum-wage-10-1-pressuring-central-bank)*
+*Fonti: [Japan Times](https://www.japantimes.co.jp/business/2026/12/16/economy/trade-deficit-november/)*
 
 ## Markets & Finance
 
-Il 15 dicembre è stata una giornata di vendite. Pesano i dubbi sull'intelligenza artificiale e l'attesa delle banche centrali.
+Le Borse restano deboli per i dubbi sull'AI e per l'attesa delle banche centrali. Oggi Wall Street prova a rimbalzare.
 
-### Wall Street in affanno, Nvidia sotto pressione
-Secondo le quotazioni di riferimento, l'S&P 500 ha perso l'1,3% in un giorno e il 5% in una settimana. Il Nasdaq 100 ha perso lo 0,9% e il Vix, l'indice della paura, è salito a 25,4. ANSA riporta che Nvidia ha dimezzato la capitalizzazione dai massimi storici, con 2.900 miliardi di dollari bruciati, e che ha ceduto oltre il 3% in giornata. Oracle ha invece guadagnato circa il 10% grazie alla crescita del cloud. Il Financial Times scrive che l'indice delle banche Usa è sceso del 22% dal picco di agosto.
+### Europa in calo, Milano piatta
+Nell'ultima chiusura completa l'Euro Stoxx 50 ha perso lo 0,83%, il Ftse Mib lo 0,63% e il Dax l'1,16%. In settimana l'Euro Stoxx 50 cede circa il 4%. Questa mattina Milano era intorno a -0,5%, con Stm in rialzo del 4%. Lunedì avevano brillato Leonardo e Nexi, mentre avevano pesato le banche e Brunello Cucinelli. Il Vix, l'indice della paura a Wall Street, è a 24,7.
 
-**Perché conta:** la corsa all'Ia sta passando dall'entusiasmo alla selezione. Anche Bloomberg segnala che i produttori giapponesi di macchinari per chip, molto esposti alla Cina, rischiano per le possibili nuove restrizioni Usa.
+**Perché conta:** sono ribassi ampi e coordinati, legati a due fattori. Il primo è la paura di una bolla sull'AI. Il secondo è l'idea che i tassi restino alti più a lungo.
 
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/15/nvidia-dimezza-la-capitalizzazione-dai-massimi-storici-e-brucia-2.900-miliardi_a7c4e1a9-1ab7-4b55-bad8-41116b7d0435.html), [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-15/oracle-surges-on-ai-cloud-growth-closing-bell-video), [FT](https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/china-exposed-japan-chip-gear-stocks-at-risk-on-us-trade-curbs)*
+**Impatto sui mercati:** lo spread Btp-Bund è stabile a 101 punti e il rendimento del decennale italiano è al 4,12%. Il dollaro sale e l'euro è debole. Questi sono fatti di mercato. Le attese sulla Bce sono già incorporate nei prezzi.
 
-### Europa e Milano in calo, difesa in controtendenza
-Le Borse europee hanno chiuso in ribasso: Londra -1,42%, Parigi -1,12%, Francoforte -0,85%. A Milano hanno pesato banche ed Eni, mentre Leonardo e Fincantieri sono andate bene. Lo spread Btp-Bund ha chiuso a 101 punti. In Asia il Nikkei ha perso il 2,65% e il Kospi coreano il 4,62%.
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-leuropa-in-calo-attende-la-bce-milano-05_27ac0eb4-af71-42bf-9f14-9d9ed9aa61c7.html), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-leuropa-chiude-in-calo-tra-timori-per-lia-e-banche-centrali_edb196dd-6514-4813-acb0-3289ba6b60ae.html)*
 
-### Altri mercati
-- **Valute:** euro/dollaro a 1,08, dollaro/yen a 161,8.
-- **Materie prime:** il Brent è a circa 82 dollari, in calo del 3,6% in un giorno e del 9,9% in una settimana. Oro a 3.717 dollari l'oncia, argento +2,6%. Il grano è salito del 6,4% in un giorno.
-- **Crypto:** il bitcoin è a circa 44.455 dollari (-2,7%).
+### Nvidia dimezzata, ma i tecnologici recuperano
+Il titolo Nvidia vale la metà del massimo di ottobre e ha perso circa 2.900 miliardi di dollari di capitalizzazione. I timori riguardano l'hardware per l'AI e la rivalità con la Cina. Oggi i tecnologici salgono a Wall Street, dopo che l'agenzia cinese Xinhua ha riferito di un accordo Trump-Xi a "cooperare" sui chip. Si tratta della versione di uno Stato, senza testi pubblicati. Apple e Micron hanno annunciato una partnership da 8,5 miliardi di dollari sulle memorie.
 
-**Aspettative (non fatti):** i trader scommettono su un rally dei titoli di Stato a fine anno e su un rialzo della Bce giovedì.
+**Da seguire:** la testimonianza al Senato del segretario al Commercio Howard Lutnick sullo scandalo Nvidia.
+
+*Fonti: [FT](https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1), [Handelsblatt](https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-erholen-sich-kiaktien-im-plus/100278287.html)*
+
+### Materie prime e cripto
+L'oro perde il 2,25% (3.654 dollari l'oncia) e l'argento il 2,06%. Il bitcoin cede il 3,37% a circa 42.700 dollari, quasi il 9% in una settimana. Bloomberg segnala che 17Capital, sostenuta da Oaktree, cerca 6,5 miliardi di dollari per finanziare i fondi di private equity con prestiti garantiti dal valore dei loro portafogli.
+
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/oaktree-backed-17capital-seeks-6-5-billion-for-nav-finance-fund)*
 
 ## Trade, Tariffs & Sanctions
 
-### Al G20 firmati accordi commerciali Usa con Vietnam e India
-Secondo la Bbc, a margine del G20 gli Stati Uniti hanno firmato accordi con Vietnam e India. Trump dice che abbassano i dazi sull'export americano e aiutano agricoltura, difesa e aerospazio. Prima del vertice, il rappresentante al Commercio Jamieson Greer aveva detto che Hanoi avrebbe azzerato i dazi sui beni industriali Usa e su quasi tutti i prodotti agricoli.
+### Ue e India firmano l'accordo di libero scambio
+A Bruxelles Ue e India hanno firmato l'accordo, concluso politicamente a gennaio. Dà luogo all'eliminazione o alla riduzione dei dazi sul 96,6% dell'export europeo di beni verso l'India. Secondo le stime citate dall'ANSA, l'export europeo potrebbe crescere del 54% entro il 2037 e le imprese risparmierebbero circa 4 miliardi di euro l'anno in dazi.
 
-**Perché conta:** Washington sta chiudendo accordi bilaterali uno per uno, dopo che i dazi originari sono stati bloccati dalla Corte Suprema. Alcuni testi non erano ancora pubblici al momento della verifica.
+**Perché conta:** è il primo grande accordo dell'Ue con una grande economia in crescita da molti anni. Arriva mentre Trump firma intese bilaterali con altri Paesi. Secondo Handelsblatt restano ostacoli per auto e farmaceutica.
 
-**Da seguire:** i dettagli dei testi e l'incontro Trump-Xi, con la tregua commerciale Usa-Cina.
+**Per l'Europa e l'Italia:** dovrebbero guadagnarci macchinari, moda, agroalimentare e auto di fascia alta. Restano le tappe di ratifica prima dell'entrata in vigore.
 
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss), [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video)*
+*Fonti: [Il Sole 24 Ore](https://www.ilsole24ore.com/art/ue-e-india-firmano-accordo-libero-scambio-AJKTz1nC), [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/16/ue-e-india-firmano-laccordo-di-libero-scambio_93efdd22-1617-480c-94c6-b02fd57c40da.html)*
 
-### Chip: Washington stringe, l'export verso il Sud-Est asiatico era esploso
-Bloomberg riferisce che gli Usa starebbero preparando controlli più duri sull'export di tecnologia verso la Cina. Le esportazioni Usa di computer verso il Sud-Est asiatico, categoria che include i server con chip Nvidia, sono cresciute molto quest'anno prima delle ultime restrizioni. Il timore di Washington è che questi chip vengano rimandati verso la Cina.
+### Usa-India: un'intesa da 500 miliardi, ma senza dettagli
+La Bbc spiega che l'accordo tra Usa e India, annunciato come un patto da 500 miliardi di dollari, non chiarisce ancora dazi, accesso al mercato e benefici concreti.
 
-**Impatto sui mercati:** i titoli giapponesi dei macchinari per chip sono sotto pressione.
+*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss)*
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/us-computer-exports-to-southeast-asia-surged-before-latest-curbs)*
+### Chip: il Match Act preoccupa il Giappone
+Il Match Act, inserito nella legge sulla difesa Usa, vorrebbe allineare i controlli all'export degli alleati a quelli americani. Il Japan Times segnala il rischio per i produttori giapponesi esposti alla Cina. Intanto, secondo la Cina, Trump e Xi hanno concordato di "cooperare" sui chip, con la tregua commerciale in scadenza il 10 gennaio.
 
-### Il Giappone teme le difese commerciali dell'Ue
-La premier Sanae Takaichi ha espresso timori sulle misure Ue per proteggere i produttori europei dai prodotti cinesi a basso costo. Tokyo teme che colpiscano anche le sue esportazioni.
+*Fonti: [Japan Times](https://www.japantimes.co.jp/business/2026/12/16/companies/japan-chip-stocks-threat/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner)*
 
-### Sanzioni Ue e sport russo
-Le sanzioni Ue contro gli atleti russi mettono in difficoltà le federazioni. Centinaia di qualificazioni per Los Angeles 2028 si terranno in Europa nei prossimi 18 mesi.
+### Acciaio Ue-Regno Unito e sanzioni sul Ruanda
+Il commissario Maroš Šefčovič ha detto che Bruxelles e Londra sono vicine a un'intesa sui dazi all'acciaio. L'Ue ha sanzionato il nuovo ministro delle Miniere del Ruanda. Il presidente Kagame ha risposto che è un atto di "disprezzo".
 
-*Fonti: [Japan Times](https://www.japantimes.co.jp/business/2026/12/15/economy/japan-takaichi-concerns-eu-industrial-policies/), [Japan Times](https://www.japantimes.co.jp/sports/2026/12/15/more-sports/eu-sanctions-olympics-russia/)*
+*Fonti: [FT](https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1), [BBC](https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss)*
 
 ## Energy & Critical Minerals
 
-### Il petrolio scende sui timori di eccesso di offerta
-Il Brent è a circa 82 dollari, in calo del 3,6% in un giorno e del 9,9% in una settimana. Secondo la Cnbc, i prezzi sono ai minimi da inizio agosto perché gli analisti prevedono scorte in aumento nel 2027. Il calo arriva nonostante gli incidenti alle petroliere nello Stretto di Hormuz, che l'Iran attribuisce a mine navali, e nonostante il taglio di produzione saudita di oltre il 10% a novembre, secondo l'Opec. Le cifre di chiusura variano a seconda delle fonti, circa 83 dollari.
+### Il gas scende, ma resta caro
+Il gas Ttf, il prezzo di riferimento europeo, cala del 6,86% a 66,76 euro al megawattora, e del 12% in una settimana. Martedì era a 71,25 euro. Il Brent è a 83,78 dollari al barile, in calo del 6,6% su sette giorni, mentre il Wti sale a 77,76 dollari.
 
-**Perché conta:** i mercati aspettano prove concrete di interruzioni delle forniture prima di rivedere i prezzi in modo duraturo.
+**Perché conta:** i prezzi scendono dai picchi, ma restano molto sopra i livelli di prima della crisi di Hormuz. Dal Golfo continuano gli attacchi alle petroliere.
 
-**Per l'Europa e l'Italia:** un greggio più basso allenta un po' i prezzi dei carburanti e dei costi industriali.
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-leuropa-in-calo-attende-la-bce-milano-05_27ac0eb4-af71-42bf-9f14-9d9ed9aa61c7.html), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/15/il-prezzo-del-gas-sale-a-7125-euro-al-megawattora_01e380b9-63a0-43ac-b2b1-910d28887404.html)*
 
-**Da seguire:** i prossimi report di Iea e Opec e gli sviluppi a Hormuz.
+### Italia: bolletta energetica a 68,3 miliardi (+31%)
+Secondo i dati presentati dal presidente dell'associazione di settore, Gianni Murano, nel 2026 la bolletta energetica italiana sale a 68,3 miliardi di euro, il 31% in più. L'Italia limita l'esposizione diretta allo Stretto di Hormuz al 3,6% e rafforza l'export di prodotti raffinati.
 
-*Fonti: [CNBC](https://www.cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html)*
+**Per l'Europa e l'Italia:** la diversificazione delle forniture e la raffinazione attenuano il colpo, ma costi e inflazione restano alti. Il petrolio pesa anche sui bilanci di imprese e famiglie.
 
-### Gas ancora alto: 71 euro al megawattora
-Il Ttf, il prezzo di riferimento europeo, ha chiuso a 71,25 euro al megawattora (+1,22%), ma resta oltre il 10% sotto una settimana fa. Gli stoccaggi europei sono ridotti e l'export di gas del Qatar è limitato, secondo fonti di novembre. Il prezzo resta quindi alto per l'inverno.
+*Fonti: [Il Sole 24 Ore](https://www.ilsole24ore.com/art/energia-bolletta-683-miliardi-31percento-ma-l-italia-tiene-grazie-diversificazione-e-raffinerie-AJN1i6mC)*
 
-**Per l'Italia:** a Brescia la bolletta energetica delle imprese sale a 2 miliardi (+53%), secondo Il Sole 24 Ore. In Sardegna, Confindustria e sindacati chiedono un incontro al governo e alla Regione per il gas all'industria. Il Financial Times si chiede se la solidarietà elettrica europea reggerà alla prova.
+### Mercato del carbonio: lite tra Francia e Italia
+I ministri dell'Ambiente Ue non hanno trovato un accordo sulla riforma del sistema ETS (il mercato europeo delle quote di CO2) nella notte del 12 dicembre. Il governo Meloni dice di aver guidato una minoranza di blocco, perché il testo non tutelava abbastanza la competitività. Ora, secondo il Financial Times, Parigi attacca Roma per aver fatto saltare l'intesa. Il voto del Parlamento europeo slitta a gennaio o febbraio.
 
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/15/il-prezzo-del-gas-sale-a-7125-euro-al-megawattora_01e380b9-63a0-43ac-b2b1-910d28887404.html), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/per-imprese-brescia-sale-due-miliardi-53percento-bolletta-dell-energia-AJOIV0lC), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/gas-le-industrie-sardegna-pressing-confindustria-e-sindacati-governo-e-regione-incontro-AJIvbGnC), [FT](https://www.ft.com/content/14e73304-ea6a-46d6-b638-52a7d205f52f?syn-25a6b1a6=1)*
+**Perché conta:** il prezzo della CO2 incide sui costi di acciaio, cemento, chimica ed elettricità. La proposta della Commissione estende il sistema a edifici e trasporti stradali dal 2028.
+
+*Fonti: [FT](https://www.ft.com/content/2c10b243-8a6e-48ac-978a-173e7d61d0ee?syn-25a6b1a6=1), [FT](https://www.ft.com/content/0d5c0a8a-1569-4ab6-9ca7-12d0cd4ae388?syn-25a6b1a6=1)*
 
 ### Metalli
-Il rame è a 5,30 dollari la libbra (+1,3% in un giorno, -3,6% in una settimana). Non ci sono notizie specifiche su terre rare o litio nella finestra.
+Il rame sale dell'1,25% a 5,31 dollari alla libbra, ma in settimana perde il 4,8%.
 
 # Outlook
 
@@ -588,103 +650,102 @@ Il rame è a 5,30 dollari la libbra (+1,3% in un giorno, -3,6% in una settimana)
 
 | Asset o settore | Pressione probabile | Driver | Già prezzato? |
 |---|---|---|---|
-| Banche europee e italiane | Mista | Tassi più alti aiutano i margini, ma pesano i timori sulla crescita | In parte: ieri in calo |
-| Difesa (Leonardo, Fincantieri) | Su | Ordini Patriot, riarmo europeo | Parzialmente: hanno tenuto ieri |
-| Energia (Eni) | Giù | Brent ai minimi da quattro mesi | In buona parte |
-| Auto | Giù | Incertezza Ue sul pacchetto auto, VW-IG Metall, Cina debole | Poco |
-| Lusso | Giù | Domanda cinese debole, Cucinelli in forte calo | Parzialmente |
-| Utilities | Mista | Gas alto contro rendimenti più alti | Poco |
-| Spread Btp-Bund (101) | Stabile | Rialzo Bce atteso, tono su Lagarde e de Cos | Il rialzo sì, il tono no |
-| Euro/dollaro (1,08) | Mista | Decisioni Bce e Fed, tensione sui dazi | Il rialzo Bce sì |
-| Petrolio | Giù | Offerta abbondante nel 2027 | In buona parte |
-| Gas Ttf (71,25) | Su | Stoccaggi bassi, inverno | Parzialmente |
-| Oro (3.717 dollari) | Su | Incertezza sulla crescita e sull'AI | Parzialmente |
-| Tecnologia e AI | Giù | Nvidia dimezzata, possibili strette Usa sull'export di chip | Solo in parte |
-| Emergenti | Mista | Cina in deflazione, accordi commerciali Usa | Poco |
+| Borse europee (Euro Stoxx, Ftse Mib) | Giù / misto | Timori sulla bolla AI, tassi alti più a lungo | In parte: già -4% in una settimana |
+| Banche italiane | Misto | Più margini sugli interessi, ma titoli in calo con la Borsa | Parzialmente |
+| Difesa (Leonardo) | Misto | Ordini in crescita, ma rischio tregue e vincoli di bilancio | In parte, dopo anni di rialzi |
+| Energia e utility | Misto | Gas in calo, ma prezzi ancora alti | In parte |
+| Auto e lusso | Giù | Dazi, domanda debole, tensione Turchia/«Made in Europe» | Poco |
+| Spread Btp-Bund | Stabile | Rialzo Bce atteso, spread a 101 punti | Sì |
+| Rendimenti | Su | Quattro banche centrali in rialzo | Sì per la Bce, meno per il 2027 |
+| EUR/USD | Giù | Dollaro forte (DXY 106,39), euro a 1,07 | In parte |
+| Petrolio (Brent) | Misto | Brent a 83,78 dollari, -6,6% in sette giorni, rischio Golfo | In parte |
+| Oro e cripto | Giù | Oro -2,25% a 3.654 dollari, bitcoin -3,4% | Già in corso |
+| Tecnologia e AI | Misto | Nvidia dimezzata, rimbalzo dopo Xinhua, controlli sull'export | In parte |
+| Emergenti | Giù | Dollaro forte, tassi Usa al 4,88% sul decennale | Parzialmente |
 
-Ieri i mercati hanno già venduto: l'S&P 500 ha perso l'1,3% e il Nikkei il 2,65%. Il tema è il passaggio dall'entusiasmo sull'AI alla selezione, mentre le banche centrali alzano ancora i tassi. Giovedì Bce e Banca d'Inghilterra, venerdì Banca del Giappone possono muovere i rendimenti.
+Il tema dominante è la stretta monetaria sincronizzata. Il mercato ha già incorporato il rialzo Bce di domani. Contano di più il tono di Lagarde e le attese per marzo.
 
-Il quadro cambierebbe con una Bce meno decisa sul 2027, perché i titoli di Stato salirebbero. Cambierebbe anche con un'estensione della tregua Usa-Cina, o con un attacco serio a Hormuz che rilanci il petrolio. Questi sono scenari, non fatti già avvenuti.
+Il secondo tema è l'AI. Il rimbalzo di oggi poggia su una versione cinese non confermata, e può svanire dopo Lutnick o con un testo duro dell'NDAA (la legge Usa sulla difesa).
+
+Cambierebbero il quadro un Brent in forte rialzo per il Golfo, o un linguaggio meno aggressivo delle banche centrali.
 
 ## Market Opportunities & Risks
 
-Contenuto educativo, non una raccomandazione.
+Questa sezione è solo educativa: non sono consigli personali né inviti a comprare o vendere. A ogni opportunità corrisponde un rischio.
+
+### Obbligazioni e Btp con tassi in rialzo
+**Cosa succede:** con Fed, Bce, BoE e BoJ in rialzo, i rendimenti sono più alti. Il Btp decennale rende il 4,12%, con spread a 101 punti. **Esposti:** titoli di Stato, fondi obbligazionari, Etf sulle scadenze brevi. **Rischi:** se i tassi salgono ancora, i prezzi dei titoli già in circolazione scendono. Un rendimento inferiore all'inflazione (5,4%) erode il potere d'acquisto. **Orizzonte:** medio periodo. **Prezzato?** I rialzi Bce sono già attesi; conta il tono di Lagarde.
 
 ### Intelligenza artificiale dopo la correzione
-Nvidia ha perso circa metà del valore dal massimo (ANSA), mentre Oracle ha fatto +10% su cloud e Ia. Sono esposti i chip, i data center e il software. I rischi sono nuove restrizioni all'export, tassi alti e ricavi che non giustifichino gli investimenti. L'orizzonte è di lungo periodo, con volatilità alta. Il tema è meno affollato di prima, ma i prezzi restano volatili.
-
-### Titoli di Stato e Btp
-Il Btp decennale rende il 4,12% e lo spread è a 101 punti. L'opportunità è un rendimento più alto di anni fa. I rischi sono rialzi dei tassi più forti del previsto, che fanno scendere i prezzi dei titoli già in circolazione, e il rischio politico in Francia. Se le banche centrali smettessero di alzare, i prezzi salirebbero. Una parte del rally di fine anno è già scommessa dai trader.
+**Cosa succede:** Nvidia ha dimezzato il valore massimo di ottobre. Oracle e i fornitori di memorie, come Micron, mostrano che il giudizio varia da titolo a titolo. **Esposti:** semiconduttori, cloud, Etf tecnologici globali. **Rischi:** nuovi controlli all'export, indagini, valutazioni ancora alte e rendimenti alti che pesano sui titoli di crescita. **Orizzonte:** lungo, con forte volatilità. **Prezzato?** In parte: la correzione è forte, ma resta un settore affollato.
 
 ### Difesa
-Leonardo e Fincantieri hanno guadagnato mentre il resto del mercato scendeva. Gli esposti sono i produttori di armi e i cantieri, via singoli titoli o Etf settoriali. I rischi: un cessate il fuoco in Ucraina, tagli di bilancio e valutazioni già alte dopo anni di rialzi. Orizzonte medio-lungo, tema già molto affollato.
+**Cosa succede:** gli ordini europei crescono, come i missili Patriot per 2,7 miliardi di dollari. Leonardo ha chiuso in rialzo lunedì. **Esposti:** Etf europei della difesa, aziende come Leonardo. **Rischi:** una tregua in Ucraina, bilanci pubblici sotto pressione, rialzi già avvenuti. **Orizzonte:** lungo. **Prezzato?** In parte, dopo anni di corsa.
 
-### Banche italiane e Usa
-Le banche hanno pesato su Milano il 15 dicembre. Tassi alti aiutano i margini, ma l'indice delle banche Usa ha perso il 22% da agosto per timori su economia e rischi cyber. Il rischio principale è un rallentamento che faccia salire i crediti deteriorati.
+### Banche italiane
+**Cosa succede:** tassi più alti aumentano i ricavi da interessi, ma i titoli sono calati insieme alla Borsa. **Rischi:** rallentamento dell'economia, crediti deteriorati, mutui più cari per i clienti, pressione sui titoli di Stato in portafoglio. **Orizzonte:** medio. **Prezzato?** Dipende dal ciclo dei tassi.
 
-### Investing basics: la duration
-La duration misura quanto il prezzo di un'obbligazione reagisce a una variazione dei tassi. Un titolo con duration 7 perde circa il 7% se i tassi salgono di un punto, e guadagna altrettanto se scendono. Per questo i titoli a lunga scadenza sono più sensibili degli altri. Quando le banche centrali alzano i tassi, come oggi, i titoli lunghi soffrono di più. Conviene conoscere la duration prima di scegliere un Etf obbligazionario. Secondo la Consob, solo il 37% degli italiani investe in almeno un prodotto finanziario e il 21% in obbligazioni.
-
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/15/consob-solo-37-degli-italiani-investe-in-almeno-un-prodotto-finanziario_5819ba5b-ac73-4a24-8983-863d0116db80.html), [FT](https://www.ft.com/content/fb4051ac-8f6f-4e57-bcc3-42f17c1594b7?syn-25a6b1a6=1), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-milano-debole-1-con-leuropa-dopo-lavvio-di-wall-street_3e9a2ada-5f6b-43c8-b522-b56ed84425c5.html)*
+### Investing basics: rendimento reale
+Il rendimento nominale è quello scritto sul titolo. Quello reale è il nominale meno l'inflazione. Un Btp al 4,12% con inflazione al 5,4% ha un rendimento reale negativo, cioè compra meno beni di prima. Ma l'inflazione di oggi non è quella dei prossimi anni: se scende, il calcolo cambia. Per questo contano l'orizzonte e la composizione del portafoglio.
 
 ## Scenarios
 
-### Bce e fine dell'era Lagarde
-- **Caso base (probabile):** la Bce alza di 0,25 punti, a 2,75%, e resta vaga sul 2027. Lo spread resta vicino a 100.
-- **Scenario favorevole (possibile):** il tono suggerisce che il rialzo sia l'ultimo. I rendimenti scendono e i mutui variabili si stabilizzano.
-- **Scenario sfavorevole (meno probabile):** la Bce promette altri rialzi, o la transizione crea incertezza. Lo spread e i rendimenti salgono.
-- **Segnali:** il comunicato, le parole di Lagarde in conferenza stampa, la nomina formale di de Cos.
+### Bce e rialzi sincronizzati
+- **Caso base (probabile):** la Bce alza di 0,25 punti e lascia aperte altre mosse, la Bank of England segue e la Bank of Japan alza venerdì. Spread e mercati restano calmi.
+- **Al rialzo (meno probabile):** Lagarde segnala una pausa e l'inflazione scende col gas. Rendimenti e dollaro calano.
+- **Al ribasso (possibile):** il tono è duro e si apre a un altro rialzo a marzo. Mutui, Btp e Borse ne soffrono.
+- **Segnali:** conferenza stampa Bce, voto del Comitato Bank of England, dati sull'inflazione a dicembre.
 
-### Il boom dell'AI e la correzione di Nvidia
-- **Caso base (probabile):** i mercati restano volatili ma senza crollo. Gli investitori distinguono tra chi guadagna davvero con l'AI, come Oracle, e chi no.
-- **Scenario favorevole (possibile):** la tregua con Pechino si estende e le regole sull'export di chip restano gestibili. I titoli si stabilizzano.
-- **Scenario sfavorevole (possibile):** Washington stringe l'export verso la Cina e il Sud-Est asiatico. Cadono i produttori di chip e di macchinari, soprattutto in Giappone.
-- **Segnali:** le decisioni sulle licenze per i chip, il Vix sopra 25, i prossimi conti trimestrali.
+### Ucraina: tregue brevi e scambi
+- **Caso base (probabile):** altri scambi e qualche cessate il fuoco temporaneo, ma nessun accordo su territori e garanzie.
+- **Al rialzo (improbabile):** le tregue diventano un negoziato strutturato.
+- **Al ribasso (possibile):** le tregue saltano, tra attacchi alle infrastrutture e allarmi su provocazioni russe nel Baltico.
+- **Segnali:** date e regole di verifica delle tregue, prossimi scaglioni dello scambio, vertice Ue di gennaio sul prestito da 45 miliardi.
 
-### Ucraina: scambio di prigionieri, ma niente pace
-- **Caso base (probabile):** lo scambio prosegue, mentre i negoziati restano fermi. Europa e Trump rimangono lontani sulle responsabilità.
-- **Scenario favorevole (poco probabile):** si riaprono i colloqui sulle garanzie di sicurezza sostenute dagli Usa.
-- **Scenario sfavorevole (possibile):** lo scambio si blocca e la Russia aumenta la pressione, anche con azioni ibride vicino ai Baltici.
-- **Segnali:** i prossimi passaggi dello scambio, gli esiti del vertice Ue, nuovi contatti Usa-Russia.
+### Chip e tregua Usa-Cina
+- **Caso base (probabile):** Lutnick resta sulla linea della Casa Bianca, il Congresso insiste. La tregua viene prorogata senza dettagli.
+- **Al rialzo (possibile):** un testo pubblico conferma la cooperazione e allenta i vincoli.
+- **Al ribasso (possibile):** il Match Act passa nell'NDAA e la tregua scade il 10 gennaio.
+- **Segnali:** il testo finale dell'NDAA entro il 3 gennaio, le parole di Tillis, un annuncio ufficiale Usa.
 
 ## What to Watch
 
 | Data | Evento | Perché conta |
 |---|---|---|
-| Mer 16 dic | Esame della manovra in commissione Bilancio alla Camera | Emendamenti del governo su bonus giovani, carta anziani e idroelettrico |
-| Gio 17 dic | Riunione Bce | Atteso rialzo a 2,75%; conta il tono sul 2027 |
-| Gio 17 dic | Banca d'Inghilterra | Atteso rialzo da 4,00% a 4,25%, con voti divisi |
-| Gio 17–ven 18 dic | Consiglio europeo a Bruxelles | Vertice dei leader; ordine del giorno da verificare. Ucraina e sostegno finanziario sono i temi probabili |
-| Ven 18 dic | Banca del Giappone | Attesa a 1,50% da 1,25% |
-| Prossimi giorni | Altre fasi dello scambio di prigionieri Russia-Ucraina | Unico risultato concreto dei contatti |
-| Entro il 31 dic | Pagamento della decima rata Pnrr (28,4 miliardi) e scadenza della pace sindacale in Volkswagen | Pagamento Ue atteso, ma non ancora confermato; possibili scioperi da gennaio |
-| 10 gen | Scadenza della tregua commerciale Usa-Cina | Trump: «La estenderemo» |
+| Gio 17 dic | Decisione Bce, con nuove proiezioni | Atteso +0,25 punti, al 2,75% sui depositi. Contano le indicazioni per marzo |
+| Gio 17 dic | Decisione Bank of England (ore 12 GMT) | Atteso rialzo da 4,00% a 4,25% |
+| Gio 17 dic | Audizione di Lutnick al Senato Usa | Formato incerto (pubblico o a porte chiuse). Controlli sui chip verso la Cina |
+| 17-18 dic | Consiglio europeo | Bilancio 2028-2034 e prestito Ucraina rinviati. Ucraina e allargamento restano all'ordine del giorno |
+| Ven 18 dic | Bank of Japan | Atteso rialzo a 1,5%, il livello più alto da 31 anni |
+| Ven 18 dic | Fiducia alla Camera sulla manovra (da confermare) | Via libera alle misure su pensioni e Quota 103 |
+| Entro 31 dic | Voto finale della manovra e pagamento della decima rata PNRR | Il rischio è l'esercizio provvisorio, e la rata è da 28,4 miliardi |
+| 3 gen / 10 gen | Riscrittura dell'NDAA / scadenza della tregua Usa-Cina | Controlli sui chip e dazi |
 
 ## Explained
 
-### Rialzo dei tassi Bce e trasmissione ai mutui
-La Bce fissa il tasso sui depositi, cioè quanto paga alle banche che le lasciano soldi. Quando lo alza, il denaro costa di più. Le banche ritoccano allora i tassi sui prestiti, e i mutui variabili seguono l'Euribor, il tasso a cui le banche si prestano denaro tra loro. Immaginate un rubinetto: chi regola il flusso a monte cambia tutto a valle. Oggi i mercati danno oltre il 95% di probabilità a un rialzo da 2,50% a 2,75%. Numero chiave: 0,25 punti.
+### Tasso sui depositi della Bce
+È il tasso che le banche ricevono lasciando soldi alla Bce, e orienta il costo del denaro. Se sale da 2,50% a 2,75%, i tassi di mercato (Euribor) si alzano e con loro mutui variabili e prestiti. Pensi a un rubinetto: chiuderlo un po' fa scendere la pressione dei prezzi, ma rallenta anche i consumi. Oggi conta perché l'inflazione italiana è al 5,4%. Numero da ricordare: 0,25 punti.
 
-### Spread Btp-Bund
-È la differenza di rendimento tra il decennale italiano (4,12%) e quello tedesco (3,09%). Misura quanto gli investitori chiedono in più per prestare soldi all'Italia. Se sale, il debito costa di più. È come il sovrapprezzo di un'assicurazione: più il rischio sembra alto, più si paga. Oggi è a 101 punti, ma può muoversi con la Bce e con la politica francese. Numero chiave: 101.
+### Ets, il mercato europeo della CO2
+Le imprese inquinanti comprano quote per emettere CO2. Meno quote circolano, più il prezzo sale. Funziona come una tassa a gettoni: più inquini, più ne compri. L'Italia guida una minoranza di blocco contro la riforma e teme costi alti per l'industria. L'Ets2, per edifici e trasporti, parte dal 2028.
 
-### Duration
-Misura quanto il prezzo di un'obbligazione cambia se i tassi si muovono. Con duration 7, un rialzo di un punto dei tassi fa perdere circa il 7%. È come un'altalena: più è lunga la scadenza, più oscilla. Conta ora perché le banche centrali alzano i tassi. Numero chiave: 7% per ogni punto di tasso, con duration 7.
+### Controlli sull'export dei chip e Match Act
+Gli Usa limitano la vendita all'estero dei chip avanzati. Il Match Act, nella legge sulla difesa (NDAA), vuole imporre agli alleati regole simili, anche ai produttori giapponesi. È come una dogana comune: se un Paese resta fuori, aggira le regole. Oggi pesa su Nvidia e sul rapporto con Pechino. Data chiave: 3 gennaio, il termine per riscrivere l'NDAA.
 
-### Controlli sull'export di chip
-Gli Usa richiedono licenze per vendere chip avanzati ad aziende e data center legati alla Cina. Il timore è che i server inviati nel Sud-Est asiatico finiscano poi a Pechino. È come una dogana che controlla anche le destinazioni intermedie. Pesa su Nvidia e sui produttori giapponesi di macchinari. Numero chiave: 22,6 miliardi di dollari, l'investimento di Tsmc in Texas.
+### Swap valutario
+È uno scambio di valute tra banche centrali o Tesori, che dà accesso a dollari. Funziona come un prestito di emergenza in contanti. Gli Usa hanno rinnovato con l'Argentina una linea da 20 miliardi di dollari. Aiuta Milei prima delle elezioni del prossimo anno.
 
 ## Glossary
 
-- **Bce:** la banca centrale dell'area euro, con sede a Francoforte. Fissa i tassi.
-- **Pablo Hernández de Cos:** ex governatore della banca centrale spagnola, candidato alla presidenza Bce.
-- **Spread:** differenza di rendimento tra due titoli di Stato, qui Btp e Bund.
-- **Btp:** titolo di Stato italiano.
-- **Bund:** titolo di Stato tedesco, il riferimento per l'Europa.
-- **Ttf:** il mercato di Amsterdam che fissa il prezzo di riferimento del gas in Europa.
-- **Pnrr:** il piano europeo di ripresa. L'Italia aspetta la decima rata da 28,4 miliardi.
-- **G20:** il gruppo delle maggiori economie; il vertice è stato a Miami il 14-15 dicembre.
-- **Patriot:** sistema di difesa aerea con missili intercettori.
-- **Vix:** indice che misura la paura sui mercati azionari Usa.
-- **Exit tax:** tassa su chi sposta la residenza fiscale all'estero.
-- **Nvidia:** azienda Usa dei chip per l'AI.
+- **Tasso sui depositi:** il tasso principale della Bce, che guida il costo del denaro.
+- **Spread Btp-Bund:** la differenza di rendimento tra Btp e Bund tedeschi a 10 anni. Oggi è a 101 punti base.
+- **Punto base:** un centesimo di punto percentuale.
+- **NDAA:** la legge annuale Usa sulla difesa.
+- **Subpoena:** citazione che obbliga una persona a presentarsi davanti al Congresso.
+- **Ets:** il sistema Ue di scambio delle quote di emissione di CO2.
+- **Minoranza di blocco:** gruppo di Paesi che, con i loro voti, può impedire una decisione in Consiglio Ue.
+- **Quota 103:** pensione anticipata con requisiti combinati di età e contributi.
+- **PNRR:** il piano europeo di ripresa. La decima rata è l'ultima.
+- **Dot plot:** grafico con le previsioni sui tassi dei singoli membri della Fed.
+- **Falsa bandiera:** operazione che attribuisce ad altri la responsabilità di un attacco.
+- **Hormuz:** lo stretto del Golfo da cui passa gran parte del petrolio mondiale.

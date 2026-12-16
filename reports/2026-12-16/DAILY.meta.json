@@ -1,63 +1,63 @@
 {
   "edition": "DAILY",
-  "generated_at": "2026-12-16T00:48:49.973881+00:00",
+  "generated_at": "2026-12-16T15:40:50.091886+00:00",
   "mode": "ai",
   "desks": {
     "europe": {
       "mode": "ai",
       "model": "claude-sonnet-5-5",
       "web_tool_calls": 0,
-      "turns": 16,
+      "turns": 14,
       "usage": {
-        "input_tokens": 10,
-        "output_tokens": 11818,
-        "cache_read_input_tokens": 97202,
-        "cache_creation_input_tokens": 35438
+        "input_tokens": 12,
+        "output_tokens": 10809,
+        "cache_read_input_tokens": 135626,
+        "cache_creation_input_tokens": 34815
       },
       "session_ids": [
-        "65d5cc69-0d81-40eb-99a5-bb0acd2706ea"
+        "37f9dae1-8086-4ed9-ab47-f5010e6f971e"
       ],
       "repair": null,
       "missing": [],
-      "words": 1947,
+      "words": 1874,
       "feed_items": 45
     },
     "powers": {
       "mode": "ai",
       "model": "claude-sonnet-5-5",
       "web_tool_calls": 0,
-      "turns": 13,
+      "turns": 12,
       "usage": {
         "input_tokens": 10,
-        "output_tokens": 7113,
-        "cache_read_input_tokens": 83422,
-        "cache_creation_input_tokens": 27325
+        "output_tokens": 7013,
+        "cache_read_input_tokens": 91410,
+        "cache_creation_input_tokens": 31183
       },
       "session_ids": [
-        "fa7b5fea-8cd3-4b92-988e-e78269aa7cc4"
+        "f318b77c-0ed5-467a-b303-e55764c4e6c9"
       ],
       "repair": null,
       "missing": [],
-      "words": 1487,
+      "words": 1458,
       "feed_items": 45
     },
     "world": {
       "mode": "ai",
       "model": "claude-sonnet-5-5",
       "web_tool_calls": 0,
-      "turns": 14,
+      "turns": 15,
       "usage": {
         "input_tokens": 8,
-        "output_tokens": 7929,
-        "cache_read_input_tokens": 61550,
-        "cache_creation_input_tokens": 31213
+        "output_tokens": 9812,
+        "cache_read_input_tokens": 73636,
+        "cache_creation_input_tokens": 33806
       },
       "session_ids": [
-        "efeaf172-c43d-459c-a5cc-56ed7340ee1f"
+        "5167c4e7-8b67-473d-a894-4c1bd4cfc188"
       ],
       "repair": null,
       "missing": [],
-      "words": 1692,
+      "words": 1924,
       "feed_items": 45
     },
     "sectech": {
@@ -67,75 +67,75 @@
       "turns": 14,
       "usage": {
         "input_tokens": 8,
-        "output_tokens": 8839,
-        "cache_read_input_tokens": 60644,
-        "cache_creation_input_tokens": 27615
+        "output_tokens": 9730,
+        "cache_read_input_tokens": 69689,
+        "cache_creation_input_tokens": 29049
       },
       "session_ids": [
-        "01462d5a-45ab-4e3b-9543-91b2f51a18e5"
+        "68147ca6-2726-4530-8a28-07e7a59857ce"
       ],
       "repair": null,
       "missing": [],
-      "words": 1860,
+      "words": 1780,
       "feed_items": 45
     },
     "economy": {
       "mode": "ai",
       "model": "claude-sonnet-5-5",
       "web_tool_calls": 0,
-      "turns": 11,
+      "turns": 10,
       "usage": {
         "input_tokens": 8,
-        "output_tokens": 10740,
-        "cache_read_input_tokens": 67780,
-        "cache_creation_input_tokens": 30020
+        "output_tokens": 8813,
+        "cache_read_input_tokens": 77520,
+        "cache_creation_input_tokens": 29997
       },
       "session_ids": [
-        "7a43bd67-8751-46b6-999b-aaa310d873b0"
+        "66226cf9-63e5-4e41-8234-f67114c20e41"
       ],
       "repair": null,
       "missing": [],
-      "words": 2336,
+      "words": 2117,
       "feed_items": 45
     },
     "editor": {
       "mode": "ai",
       "model": "claude-sonnet-5-5",
       "web_tool_calls": 0,
-      "turns": 3,
+      "turns": 6,
       "usage": {
-        "input_tokens": 4,
-        "output_tokens": 5918,
-        "cache_read_input_tokens": 36180,
-        "cache_creation_input_tokens": 32562
+        "input_tokens": 6,
+        "output_tokens": 6769,
+        "cache_read_input_tokens": 73977,
+        "cache_creation_input_tokens": 38113
       },
       "session_ids": [
-        "f7d4c8ad-11d8-40ad-a9f7-0c5e98a9649a"
+        "1508c63f-b2f6-43d9-9977-d8a22f5c6fb5"
       ],
       "repair": null,
       "missing": [],
-      "words": 1767
+      "words": 1732
     }
   },
   "usage_total": {
-    "input_tokens": 48,
-    "output_tokens": 52357,
-    "cache_read_input_tokens": 406778,
-    "cache_creation_input_tokens": 184173
+    "input_tokens": 52,
+    "output_tokens": 52946,
+    "cache_read_input_tokens": 521858,
+    "cache_creation_input_tokens": 196963
   },
   "fallback_sections": [],
-  "words": 11442,
-  "pages": 26,
-  "phone_pages": 38,
-  "feed_items": 426,
+  "words": 11238,
+  "pages": 27,
+  "phone_pages": 40,
+  "feed_items": 424,
   "feed_status": {
-    "BBC World": "ok (29)",
-    "BBC Europe": "ok (27)",
+    "BBC World": "ok (30)",
+    "BBC Europe": "ok (26)",
     "BBC Middle East": "ok (27)",
-    "BBC Africa": "ok (33)",
+    "BBC Africa": "ok (32)",
     "BBC Latin America": "ok (17)",
     "BBC Asia": "ok (17)",
-    "BBC US & Canada": "ok (23)",
+    "BBC US & Canada": "ok (22)",
     "BBC Technology": "ok (21)",
     "The Economist Europe": "ok (300)",
     "The Economist Middle East & Africa": "ok (300)",
@@ -146,11 +146,11 @@
     "The Economist Science & Technology": "ok (300)",
     "Politico Europe": "ok (10)",
     "ANSA Top News": "ok (10)",
-    "ANSA Economia": "ok (66)",
-    "ANSA Politica": "ok (18)",
+    "ANSA Economia": "ok (58)",
+    "ANSA Politica": "ok (16)",
     "Il Sole 24 Ore Italia": "ok (12)",
     "Il Sole 24 Ore Economia": "ok (12)",
-    "Il Sole 24 Ore Mondo": "ok (10)",
+    "Il Sole 24 Ore Mondo": "ok (11)",
     "Bloomberg Markets": "ok (20)",
     "Bloomberg Politics": "ok (20)",
     "Bloomberg Technology": "ok (20)",
@@ -175,7 +175,7 @@
     "Nikkei Asia": "ok (0)",
     "Japan Times": "ok (30)",
     "Handelsblatt": "ok (50)",
-    "Defense One": "ok (23)",
+    "Defense One": "ok (24)",
     "Defense News": "ok (10)",
     "Breaking Defense": "ok (15)",
     "War on the Rocks": "ok (100)",
@@ -191,10 +191,10 @@
     {
       "chat": "8878562919",
       "message_ids": [
-        40,
-        41
+        44,
+        45
       ],
-      "at": "2026-12-16T00:52:36.791429+00:00"
+      "at": "2026-12-16T15:44:51.601106+00:00"
     }
   ]
 }
