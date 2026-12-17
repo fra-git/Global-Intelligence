@@ -1,183 +1,168 @@
 # Evening Update
-*Thursday 17 December 2026 — 02:07 Italy time*
+*Friday 18 December 2026 — 00:07 Italy time*
 
 # Evening Update
 
 ## What Changed Today
 
-- **Il vertice Ue si chiude su Ucraina e India:** a Bruxelles i 27 hanno approvato all'unanimità le conclusioni sull'Ucraina e confermato gli aiuti militari. Il bilancio 2028-2034 è rimasto fuori dal tavolo. Resta da chiarire il prestito da 45 miliardi di euro a Kiev: il nodo è il meccanismo, e se ne riparla verso metà gennaio.
-- **Pablo Hernández de Cos sarà il presidente della Bce:** i leader Ue hanno dato il via libera finale. Succederà a Christine Lagarde dall'8 febbraio 2027, secondo *Il Sole 24 Ore*.
-- **Zelensky accusa Trump di stare «con Mosca»:** dopo il G20 di Miami, Trump ha ripetuto che Putin vuole un accordo e Kiev no. Ha anche invitato Zelensky a dimettersi. Il presidente del Consiglio europeo Costa dice che al G20 «nessuno ha difeso la Russia».
-- **Iran intensifica gli attacchi alle petroliere:** secondo il *Financial Times* è una delle settimane peggiori per le navi da quando è iniziata la guerra. I Pasdaran (le Guardie della Rivoluzione) parlano di mine, ma il Comando centrale Usa smentisce. Il Brent chiude a 84,81 dollari (+1,97%).
-- **Caso Nvidia al Senato:** il ministro del Commercio Lutnick testimonia giovedì sull'export di chip verso la Cina. Il senatore democratico Welch ne chiede le dimissioni. Il senatore Warner vuole indagare altre società legate a Megaspeed.
-- **Borse europee giù, Nasdaq su:** l'Euro Stoxx 50 cede l'1,10% prima delle banche centrali. Il Nasdaq 100 guadagna il 2,04% con i chip: Micron sale dell'8% grazie all'accordo con Apple da 8,5 miliardi di dollari.
-- **Gas ai minimi da agosto:** il TTF di Amsterdam chiude a 66,96 euro/MWh (-6,58%).
-- **Australia sotto attacco informatico:** in poco più di una settimana gli hacker hanno rubato i dati di oltre 14 milioni di persone. Woolworths dice che servono settimane per ripristinare i servizi online.
+- **La Bce alza i tassi al 2,75%:** è il terzo rialzo dell'anno. Il tasso sui depositi sale di un quarto di punto. Le nuove stime dicono che l'inflazione tornerà al 2% solo nel 2029, per gli effetti della guerra in Iran. Fonti di Bloomberg dicono che i funzionari non escludono altre strette.
+- **Wall Street in forte rialzo:** il Dow Jones sale del 2,05%, l'S&P 500 del 3,01% e il Nasdaq del 3,93%. Hanno pesato il rimbalzo dei titoli tecnologici e le attese di maggiori esportazioni di chip Usa verso la Cina.
+- **Lutnick al Senato sui chip Nvidia:** il ministro del Commercio Usa respinge ogni colpa e parla di «fake news». Dice che Nvidia rischia multe pesanti se i controlli sui clienti sono stati carenti. Secondo lui merita un'indagine anche la relazione di Jensen Huang con un'ex dirigente di un'azienda sospettata di aver dirottato chip in Cina.
+- **La Bank of England lascia il tasso al 4%:** la decisione passa per 5 voti a 4. Quattro membri volevano alzarlo al 4,25%. Molti economisti attendevano un rialzo.
+- **Rottura tra Kiev e Casa Bianca:** Zelensky definisce «sciocchezze» le parole di Trump, che al G20 di Miami ha detto che l'Ucraina non vuole la pace. Secondo Politico, Zelensky ha smesso di contare su Trump e gli alleati europei sono preoccupati.
+- **Il Congresso supera il veto di Trump sull'Epstein bill:** la legge obbliga il Dipartimento di Giustizia a rendere pubblici più documenti sul caso Epstein. Il titolo di Bloomberg parla di veto superato.
+- **Il gas sale ancora:** il Ttf di Amsterdam arriva a circa 70 euro/MWh, con i contratti di gennaio in rialzo del 4,48% a metà pomeriggio.
+- **Petroliera in fiamme al largo di Gibuti:** sette persone risultano disperse. Gibuti non ne conosce la causa, l'India parla di attacco.
 
 ## Europe & Italy
 
-Il vertice Ue è stato più corto del previsto. Si è aperto con la firma dell'accordo con l'India e ha poi affrontato l'Ucraina, senza toccare le questioni di bilancio.
+La giornata è stata dominata dalla Bce. Dopo il rialzo dei tassi, le Borse europee hanno chiuso in rialzo e lo spread si è ridotto.
 
-### Vertice Ue: sostegno a Kiev, ma il prestito resta in sospeso
-I 27 hanno approvato all'unanimità le conclusioni sull'Ucraina, secondo *ANSA*. Rinnovano l'impegno militare e invitano i Paesi a aumentare gli aiuti bilaterali. Zelensky ha detto che nel 2027 all'Ucraina servono circa 70 miliardi di euro in più. Il prestito da 45 miliardi proposto dalla Commissione è accettato nella sostanza. La discussione riguarda il meccanismo: la Germania vuole legarlo al bilancio Ue e passare al voto a maggioranza qualificata, mentre Roma non è d'accordo.
+### Bce: tassi al 2,75%, inflazione sopra il 2% fino al 2029
+La Bce ha portato il tasso sui depositi dal 2,50% al 2,75%. Le stime degli economisti dell'istituto vedono il Pil dell'area euro a +1,1% nel 2026 e l'inflazione al 3,1%. Il ritorno al 2% è previsto solo nel 2029. Lagarde ha detto che la crescita continua, sostenuta dall'AI e dalla spesa per la difesa, e che l'Europa è «sotto una cappa di incertezza».
 
-**Perché conta:** senza il prestito, Kiev resta senza una parte dei fondi del 2027, mentre gli Usa si allontanano.
+**Perché conta:** è il terzo rialzo del 2026. Secondo Bloomberg, i funzionari lasciano aperta la porta a nuove strette. Il comunicato non dà impegni sulle prossime mosse.
 
-**Per l'Europa e l'Italia:** l'Italia è tra i Paesi che frenano sul meccanismo. Il progetto *Freyja*, guidato dalla Danimarca, punta a dare all'Ucraina intercettori contro i missili balistici russi. I primi test chiave sono previsti all'inizio del 2027.
+**Per l'Europa e l'Italia:** per chi ha un mutuo a tasso variabile le rate restano sotto pressione. Il Btp decennale rende il 4,2% e lo spread con il Bund è sceso a 100,8 punti, dai 102-103 del mattino.
 
-**Da seguire:** una chiarezza sul prestito attesa verso metà gennaio.
+**Da seguire:** la prossima riunione della Bce, nei primi mesi del 2027, e i dati sull'inflazione di dicembre.
 
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/17/zelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_bf89c2d8-6c96-40e1-a820-91298814bcba.html), [Politico Europe](https://www.politico.eu/article/eu-leaders-summit-india-ukraine-swerve-tough-budget-questions/)*
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-il-pil-dellarea-euro-all11-per-il-2026-inflazione-al-31_4367fe92-15e6-415d-85f5-7ec753791de2.html), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-17/ecb-hikes-for-third-time-to-combat-iran-war-boost-to-inflation), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/la-bce-alza-tassi-un-quarto-punto-275percento-AJHgwzoC)*
 
-### De Cos alla guida della Bce
-Il Consiglio europeo ha nominato lo spagnolo Pablo Hernández de Cos, ex governatore della Banca di Spagna. Prenderà il posto di Lagarde l'8 febbraio 2027.
+### Manovra: intesa con l'Ue su forze dell'ordine e idroelettrico
+Il governo ha raggiunto un'intesa con Bruxelles su due capitoli della legge di bilancio: le forze dell'ordine e l'idroelettrico. Gli emendamenti del governo erano attesi in giornata. La fiducia alla Camera è attesa venerdì, ma la data non è confermata.
 
-**Perché conta:** guiderà la banca centrale in una fase di rialzi dei tassi e inflazione alta. La prima riunione sotto la sua presidenza dovrebbe essere a marzo.
+**Da seguire:** il voto di fiducia e il passaggio al Senato prima di Natale.
 
-**Da seguire:** oggi la Bce decide sui tassi. Il rialzo da 2,50% a 2,75% è atteso dai mercati.
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/17/manovra-forze-dellordine-e-idroelettrico-raggiunta-lintesa-con-lue_651dc4cd-e32a-41f9-9bdf-da18c9c0b88a.html)*
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/de-cos-gets-eu-leaders-green-light-to-succeed-lagarde-at-ecb), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/consiglio-ue-notturno-ucraina-slitta-discussione-bilancio-congelato-prestito-45-miliardi-kiev-AJgfUQoC)*
+### Berlino spende 20,7 miliardi per le armi
+Il Bundestag ha approvato appalti militari per 20,7 miliardi di euro. Comprendono il nuovo missile Taurus e altri carri armati Leopard. Nel 2026 i grandi progetti d'arma approvati sono 93, per circa 65 miliardi di dollari. Separatamente, l'israeliana Elbit e la tedesca Diehl creeranno una linea produttiva di missili nell'ambito di un accordo da 5 miliardi di dollari. Il ministero della Difesa israeliano lo definisce uno dei più grandi export della sua storia.
 
-### Italia: Borsa, spread, Armani e nucleare
-Piazza Affari ha chiuso in calo dell'1,16%, con Stellantis e Cucinelli tra i titoli più deboli. Hanno fatto bene Stm e Unipol. Lo spread tra Btp e Bund è a 103 punti e il rendimento del decennale italiano al 4,13%.
+**Perché conta:** la Germania è il motore del riarmo europeo. Questo favorisce l'industria della difesa, compresa quella italiana, ma aumenta anche il debito di Berlino.
 
-Il 15% di Armani passa a L'Oréal, Essilux e agli eredi. Per il gruppo francese c'è un posto nel consiglio di amministrazione. Al centro Enea del Brasimone, sull'Appennino bolognese, è partito il dimostratore di un reattore nucleare raffreddato al piombo, di quarta generazione.
+*Fonti: [Defense News](https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/), [Breaking Defense](https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal/)*
 
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/nucleare-brasimone-avviato-dimostratore-reattore-raffreddato-piombo-AJf7dFoC)*
+### Serbia: l'Ue darà 60 milioni dopo l'esplosione
+L'esplosione in un quartiere serbo ha causato 14 morti e oltre 1.700 feriti. Una zona è quasi distrutta. La presidente della Commissione von der Leyen ha visitato il luogo e ha annunciato 60 milioni di euro di aiuti.
 
-### Altre notizie europee
-- **Germania:** la presidenza dell'SPD ha proposto Hubertus Heil come co-presidente con Manuela Schwesig. Il congresso voterà a gennaio.
-- **Lettonia:** una guardia giurata, Igors Andrejevs, è stata condannata a otto anni per spionaggio a favore della Russia.
-- **Serbia:** secondo *Il Sole 24 Ore*, la fabbrica Prva Iskra di Barič avrebbe dovuto consegnare lunedì 16 tonnellate di esplosivi a un'industria destinata a rifornire Kiev, due giorni dopo la grave esplosione.
-- **Danimarca:** vede crescere la minaccia russa nel Baltico.
+*Fonti: [Handelsblatt](https://www.handelsblatt.com/politik/international/explosion-eu-will-nach-explosion-in-serbien-60-millionen-euro-geben/100278753.html)*
+
+### Altre notizie
+- **Regno Unito:** la Bank of England ha tenuto il tasso al 4% con un voto di 5 a 4, e segnala che un aumento a febbraio è possibile. La sterlina e i titoli di Stato britannici sono da seguire nei prossimi giorni.
+- **Nautica:** il 54% dei superyacht nel portafoglio ordini mondiale è made in Italy, il 2% in più dell'anno scorso, secondo Confindustria nautica.
+- **Ucraina:** l'esercito tedesco rafforza la cooperazione con quello ucraino con «gemellaggi» tra unità. Esclude però la partecipazione a combattimenti.
 
 ## World
 
-### Stati Uniti: Lutnick, i chip e la Cina
-Giovedì il ministro del Commercio Howard Lutnick risponde alle domande della commissione Bilancio e Banche del Senato. Si parla di come i chip Nvidia siano arrivati in Cina. Welch (Partito democratico) chiede le sue dimissioni. Warner, futuro presidente della commissione Intelligence, vuole indagare su altre società legate a Megaspeed International, al centro del caso. Pechino dice che a cena Trump ha promesso a Xi di «cooperare» sui chip. È una versione cinese, e il Congresso intanto vuole controlli più severi.
+### Stati Uniti: scontro sui chip e sulla Fed
+Nell'audizione al Senato, Lutnick ha dichiarato che Nvidia rischia multe importanti se i controlli sui clienti sono stati insufficienti. Un senatore repubblicano gli ha detto: «Sta danneggiando il suo Paese». Trump ha di nuovo criticato la Fed, giudicandola «altamente politicizzata». La Fed ha alzato i tassi dello 0,25% la settimana scorsa, per la seconda volta nel 2026. Il Congresso ha poi superato il veto di Trump sulla legge che riguarda i fascicoli Epstein. Un gruppo di senatori democratici ha chiesto a Lutnick spiegazioni su presunti favori a SpaceX nel programma da 42,5 miliardi di dollari per la banda larga.
 
-**Perché conta:** la tregua commerciale Usa-Cina scade il 10 gennaio.
+*Fonti: [BBC](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-nvidia-risks-penalties-huang-affair-merits-probe), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/trump-deluso-fed-e-altamente-politicizzata-AJW2qdpC)*
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video), [Japan Times](https://www.japantimes.co.jp/news/2026/12/17/world/politics/china-trump-chips-xi-dinner/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-may-have-been-broader-problem-warner-says)*
+### Russia e Ucraina: Kiev non crede più alla mediazione Usa
+Zelensky ha detto che le parole di Trump mostrano che sta «dalla parte della Russia». Il senatore repubblicano Thom Tillis ha criticato gli inviati Kushner e Witkoff, che si sono rifiutati di dire che la Russia ha invaso l'Ucraina. Politico scrive che i funzionari europei temono cosa succederà ora che i rapporti Kyiv-Washington sono bloccati.
 
-### Russia e Ucraina: Kiev si sente sola
-Zelensky dice che gli Usa stanno «con Mosca» e rifiuta di cedere il Donbas, che per lui sarebbe una capitolazione. Secondo la polizia ucraina, la Russia ha reclutato ragazze vulnerabili, anche minorenni, per avvelenare soldati ucraini: sarebbero circa 60 le vittime, secondo la *BBC*. Russia e Ucraina hanno concluso da poco uno scambio di oltre 2.000 prigionieri.
+**Per l'Europa e l'Italia:** a Roma il tema è politicamente delicato, perché la Lega chiede di fermare l'invio di armi a Kiev.
 
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/17/zelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_bf89c2d8-6c96-40e1-a820-91298814bcba.html), [BBC](https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss)*
+*Fonti: [BBC](https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss), [Politico Europe](https://www.politico.eu/article/zelenskyy-has-given-up-on-trump-and-ukraine-allies-are-worried/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication), [Defense News](https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/)*
 
-### Medio Oriente: più attacchi alle petroliere
-Secondo i Pasdaran, mercoledì quattro petroliere hanno preso fuoco nello Stretto di Hormuz e nel Golfo di Oman. Teheran parla di mine, ma il Comando centrale Usa dice che è falso. Un generale iraniano minaccia azioni «preventive» contro le navi Usa che applicano il blocco dei porti iraniani. I numeri precisi non sono verificabili in modo indipendente. Semafor riferisce che i flussi di petrolio dal Golfo restano vicini ai livelli prebellici. Il *FT* parla di una delle settimane peggiori per le navi dall'inizio della guerra.
+### Medio Oriente: petroliera in fiamme e nucleare saudita
+Una petroliera legata all'Arabia Saudita ha preso fuoco al largo di Gibuti. Sette persone sono disperse, tra cui due marinai indiani. Gibuti dice di non conoscere la causa, mentre l'India parla di attacco. Intanto Trump punta su un accordo nucleare con Riad per ottenere il riconoscimento di Israele, ma i sauditi tengono duro, scrive il Japan Times.
 
-*Fonti: [FT](https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1), [Semafor](https://www.semafor.com/article/12/16/2026/iran-broadens-strikes-on-tankers), [US News](https://www.usnews.com/news/world/articles/2026-12-14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines)*
+*Fonti: [BBC](https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss), [Japan Times](https://www.japantimes.co.jp/news/2026/12/17/world/saudi-nuclear-deal-trump/)*
 
-### Indo-Pacifico: India-Ue e bond cinesi
-Von der Leyen e Modi hanno firmato l'accordo Ue-India, quasi vent'anni dopo l'avvio dei negoziati. I rendimenti dei titoli di Stato cinesi a 10 anni sono scesi sotto l'1,5% per la prima volta, secondo Bloomberg. In Australia le attese d'inflazione sono scese al 4,8%, il minimo da luglio. Il governo ha convocato un gabinetto nazionale la prossima settimana sugli attacchi informatici.
+### Indo-Pacifico
+Il dollaro australiano ha avuto il rialzo più forte da luglio dopo dati sul lavoro migliori delle attese. Il Giappone attende la decisione della Boj di venerdì.
 
-*Fonti: [Politico Europe](https://www.politico.eu/article/eu-india-sign-landmark-trade-deal/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/chinese-bonds-set-to-smash-more-records-in-2027-with-easing-eyed)*
+### Africa
+La Nigeria ha avuto due crolli della rete elettrica in due giorni, con blackout in tutto il Paese. In Congo la violenza armata rende l'azione contro l'Ebola «quasi impossibile», dice l'Oms, che ha contato oltre 80 attacchi a strutture sanitarie in sei mesi. Il fondo Onu per perdite e danni climatici pagherà per la prima volta cinque Paesi: Armenia, Costa d'Avorio, Giamaica, Somalia e Vanuatu.
 
-### Africa e America Latina
-- **Colombia:** gli Usa eliminano il dazio del 12,5% su alcuni prodotti, con il presidente Abelardo de la Espriella.
-- **Argentina:** il Congresso cancella le primarie del 2027, a vantaggio di Milei. Il Paese è in recessione tecnica nel terzo trimestre.
-- **Città del Messico:** approvato un tetto agli affitti.
-- **Ghana:** un ex banchiere di Goldman Sachs è stato condannato a 10 anni di carcere negli Usa per corruzione di funzionari ghanesi.
-
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/us-lifts-tariffs-on-colombian-goods-as-ties-with-trump-deepen), [FT](https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1), [BBC](https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss)*
+### America Latina
+Moody's ha portato a negativo l'outlook della Colombia per i rischi sui conti pubblici. La banca centrale messicana ha lasciato il tasso al 6,25%. Samsung chiude la produzione di forni in Messico, dopo una sentenza fiscale sfavorevole. In Perù una frana nelle Ande ha ucciso almeno 13 persone.
 
 ## Markets Close
 
-Mercoledì le Borse europee hanno chiuso tutte in calo, in attesa delle banche centrali e dopo il rialzo della Fed. Pesano anche i dubbi sulla sostenibilità degli investimenti in AI. Euro Stoxx 50 a 6.008,30 (-1,10%), Dax -0,85%, Cac 40 -1,12%, Ftse 100 -1,42%, Ftse Mib a 48.686 (-1,16%).
+Le Borse europee hanno chiuso in rialzo dopo la Bce, e Wall Street ha avuto una seduta molto forte. I dati di chiusura sugli indici europei nel prospetto automatico non coincidono con quelli di ANSA, quindi qui si usano i dati ANSA.
 
-A Wall Street l'S&P 500 ha perso l'1,30%, secondo i dati disponibili. Il Nasdaq 100 è salito del 2,04% grazie ai chip, con Micron in rialzo dell'8% per il contratto con Apple. Il Vix, l'indice della volatilità, è a 23,77.
+- **Europa:** Parigi +0,77%, Londra +0,95%, Francoforte +1,42%, Madrid +0,96%. Milano ha chiuso a +2,04%, guidata da Technoprobe e STM. Stellantis è salita dell'1,98% e dice di non pianificare aumenti di capitale.
+- **Stati Uniti:** S&P 500 +3,0%, a circa 7.197 punti. Il Nasdaq 100 ha guadagnato circa il 4,4%, trainato da Nvidia e dai chip. Il Vix, l'indice della paura, è sceso a 20,4. Dopo la chiusura Micron ha dato una guida sui ricavi di circa 68 miliardi di dollari contro 67,3 attesi. Il titolo, triplicato nell'anno, non ha convinto gli investitori.
+- **Obbligazioni:** lo spread Btp-Bund si è chiuso a 100,8 punti, con il Btp al 4,2%. Il Treasury decennale Usa rende circa il 4,97%.
+- **Energia:** il Ttf è a circa 70 euro/MWh, in rialzo del 3-4% nella giornata. Il Brent è a circa 87,5 dollari al barile, in rialzo dell'1,5%.
+- **Metalli:** oro a 3.714 dollari l'oncia (+2,1%), rame +5,1%, argento +5,4%.
 
-I rendimenti sono ancora alti. Il Treasury decennale è a 4,89% e il biennale a 4,82%. Il Btp decennale rende il 4,13%, con spread a 103 punti. Il dollaro si rafforza: l'indice DXY sale dello 0,76% a 106,52 e l'euro scende a 1,07 (-0,76%).
+**Per domani:** la Boj e il rimbalzo del Nasdaq sono i temi in apertura. I settori più esposti sono i chip, la difesa e le banche. Tra le valute pesano lo yen e la sterlina. Tra le materie prime, il gas e il petrolio restano sensibili alle notizie su Hormuz e sul Mar Rosso.
 
-Il Brent sale a 84,81 dollari (+1,97%) e il Wti a 78,77 (+3,54%), con le petroliere sotto attacco. Il gas TTF cala invece del 6,58% a 66,96 euro/MWh, ai minimi da agosto. L'oro perde l'1,65% a 3.676 dollari.
-
-**Domani:** il primo test è la Bce, già scontata dai mercati. Contano il tono sul 2027 e le parole sui prossimi rialzi. Le banche e gli esportatori europei sono i più sensibili ai tassi e al cambio. Il petrolio resta legato a Hormuz, mentre i chip dipendono dalle parole di Lutnick sulla Cina.
-
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-leuropa-chiude-in-calo-tra-banche-centrali-e-timori-per-lia_a02d79ef-2828-4028-9d00-12fcfce7851c.html), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/16/il-prezzo-del-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_7b95897a-a3c6-45aa-9326-ebd85fe99442.html), [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-16/micron-jumps-on-8-5b-apple-deal-closing-bell-video)*
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-europa-positiva-in-chiusura-parigi-077-londra-095_130ebe35-6e06-46e5-81b9-e8737b9c39e4.html), [ANSA Wall Street](https://www.ansa.it/sito/notizie/economia/2026/12/17/rally-wall-street-dj-205-nasdaq-393_0ce9ba4a-a302-4a62-afac-d248fe7662d3.html), [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-17/micron-outlook-underwhelms-after-ai-fueled-rally-video), [Bank of England](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026)*
 
 ## Technology, Defence & Space
 
-### Anthropic cerca 17 miliardi per i chip Nvidia
-Anthropic è in trattative con i finanziatori per circa 17 miliardi di dollari, da usare per comprare chip Nvidia. Apollo, Blackstone e Goldman Sachs stanno discutendo l'operazione, secondo Bloomberg. È il primo accordo del partenariato da 500 miliardi annunciato da Nvidia. Intanto TeraWulf, partner di Anthropic nei data center, ha venduto 5 miliardi di debito con cedola del 10,25%. Anthropic coprirà i maggiori interessi con pagamenti aggiuntivi, scrive il *FT*.
+### Chip e AI: Micron, Google e Nvidia
+Micron, il maggiore produttore americano di memorie, prevede ricavi di circa 68 miliardi di dollari nel secondo trimestre fiscale. Gli analisti stimavano 67,3 miliardi. Google ha accettato di pagare 1 miliardo di dollari alla Federal Trade Commission, l'autorità Usa per la concorrenza e i consumatori. Non obbligherà più le scuole a usare la versione della ricerca con AI per i minori. MIT Technology Review ricorda che l'AI è usata anche per lanciare attacchi informatici su larga scala.
 
-**Perché conta:** il costo del debito per l'AI sale in un momento di dubbi sul settore.
-
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video), [FT](https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1)*
-
-### Google patteggia con la Ftc
-Google pagherà 1 miliardo di dollari e permetterà a scuole e genitori di disattivare gli strumenti di AI nella ricerca. Cinque Stati Usa hanno intanto fatto causa ad aziende di AI per fermare i nuovi modelli.
-
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal), [The Record](https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models)*
-
-### Cyber: Australia nel mirino
-Gli hacker hanno bucato Woolworths, il maggiore gruppo di supermercati. Il titolo ha perso circa 4 miliardi di dollari. Il premier australiano incolpa anche l'AI. Altri attacchi hanno colpito cliniche della fertilità, aziende elettriche e assicurazioni. Negli Usa la Cisa avverte che alcuni gruppi ransomware sfruttano la falla NemesIIS e installano il software malevolo in meno di un minuto. In Germania la fintech Kontist ha ancora i bonifici bloccati dopo un attacco.
-
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/australia-becomes-cautionary-tale-of-hackers-roiling-a-country), [The Record](https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS), [Handelsblatt](https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cyberangriff-kontist-bekommt-probleme-nicht-geloest-kunden-verlieren-geduld/100278073.html)*
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-17/micron-outlook-underwhelms-after-ai-fueled-rally-video), [The Record](https://therecord.media/google-ai-overview-ftc), [MIT Technology Review](https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/)*
 
 ### Difesa
-- **Sentinel:** il costo del nuovo missile balistico intercontinentale Usa sale fino a 185 miliardi di dollari. Washington punta a restare vicino a 155 miliardi.
-- **Turchia:** Erdogan dice di trattare con Indonesia e Russia per cedere gli S-400. Secondo lui Trump gli ha detto che i caccia che Ankara vuole comprare sono «pronti a partire».
-- **GE Aerospace:** investe quasi 350 milioni di dollari in Ohio per produrre motori militari.
+L'Ue prevede 1 miliardo di euro nel 2027 per il Fondo europeo per la difesa, anche per un cannone elettromagnetico (railgun), laser ad alta potenza e sciami di droni. Il Fondo finanzia la ricerca militare comune.
 
-*Fonti: [Breaking Defense](https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/), [Defense News](https://www.defensenews.com/pentagon/2026/12/16/erdogan-says-turkey-in-talks-with-indonesia-russia-over-offloading-s-400/), [Defense News](https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/)*
+*Fonti: [Defense News](https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/)*
+
+### Cyber
+Ricercatori dicono che Candiru, azienda israeliana di spyware, ha sviluppato un exploit «zero-click» (senza clic della vittima) contro gli utenti di WeChat. I log mostrano test su numeri in Israele, Finlandia, Cina e Yemen. Silver Fox, gruppo legato alla Cina, ha colpito un'organizzazione in Bielorussia usando Telegram. In Alberta, in Canada, dati personali dei residenti sono stati pubblicati dopo un attacco al governo provinciale.
+
+*Fonti: [The Record](https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat), [The Record](https://therecord.media/belarus-silver-fox-china-malware), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-17/cyberattackers-have-released-personal-information-alberta-says)*
 
 ### Spazio
-La Nasa mostrerà le prime immagini del telescopio spaziale Roman la prossima settimana. In Canada il premier Carney è stato multato di 100 dollari canadesi per non aver dichiarato l'amicizia con il capo di Telesat.
+Rocket Lab ha concluso l'acquisto di Iridium, con la sua costellazione di 66 satelliti. La Nasa ha aggiornato i documenti sull'architettura dell'esplorazione umana, per una presenza stabile sulla Luna. Breaking Defense riferisce che la Russia non registra più i satelliti militari presso l'Onu, un obbligo rispettato per 60 anni. Per Politico, l'Esa vorrebbe mandare europei in orbita su razzi europei, ma oggi dipende dagli Usa per i lanci.
 
-*Fonti: [NASA](https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-17/carney-fined-69-for-not-disclosing-friendship-with-telesat-ceo)*
+*Fonti: [Breaking Defense](https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/), [NASA](https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/), [Breaking Defense](https://breakingdefense.com/2026/12/russias-refusal-to-register-military-satellites-raises-concerns-over-space-law/), [Politico Europe](https://www.politico.eu/article/european-space-agency-esa-orbit-rockets/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)*
 
 ## Overnight & Tomorrow
 
-**Nella notte in Asia:** i mercati guardano a Wall Street, al dollaro forte e al Nikkei, vicino a 59.000 punti. Venerdì decide la Bank of Japan, con un rialzo atteso verso l'1,5%. Dall'Australia arrivano nuovi dati e nuove notizie sugli attacchi informatici.
-
-**Oggi, giovedì 17 dicembre:**
-- **Bce:** decisione sui tassi nel primo pomeriggio, seguita dalla conferenza stampa di Lagarde. Atteso un rialzo di 25 punti base, da 2,50% a 2,75%. Il resto della partita è sulle indicazioni per marzo.
-- **Bank of England:** decide lo stesso giorno. Un rialzo a 4,25% è più probabile che no, ma meno certo di quello della Bce.
-- **Washington:** audizione di Lutnick in Senato sull'export di chip e sul caso Nvidia.
-- **Hormuz:** nuovi attacchi alle petroliere e la reazione di Washington.
-
-**Prossimi giorni:** il governo punta alla fiducia alla Camera sulla manovra venerdì 18, data non confermata. Resta aperto il fronte del prestito Ue da 45 miliardi all'Ucraina. La tregua commerciale Usa-Cina scade il 10 gennaio.
+- **Giappone:** venerdì la Bank of Japan chiude la riunione. In un sondaggio Reuters, tutti i 70 economisti prevedevano un rialzo di un quarto di punto. Contano la conferenza stampa del governatore Ueda e le indicazioni sui prossimi rialzi. Un rialzo avrebbe effetto sullo yen.
+- **Italia:** voto di fiducia sulla manovra alla Camera, atteso venerdì ma non confermato. Segui le dichiarazioni della Lega sull'Ucraina.
+- **Usa-Cina:** la tregua commerciale scade il 10 gennaio. Segui le mosse sui chip Nvidia e le prossime audizioni.
+- **Ucraina:** si osservano le reazioni europee dopo lo scontro tra Zelensky e Trump. I negoziati di adesione all'Ue entrano nel vivo.
+- **Medio Oriente:** si cerca di capire cosa sia successo alla petroliera al largo di Gibuti. Se fosse confermato un attacco, i rischi per Mar Rosso e Hormuz tornerebbero in primo piano per petrolio e gas.
+- **Mercati:** dopo il +3% di Wall Street, la domanda è se il rimbalzo dei titoli tecnologici regge. Prossimo appuntamento della Bank of England: 4 febbraio 2027.
 
 ## Markets Dashboard
 
 | Instrument | Last | Day | Week |
 |---|---:|---:|---:|
-| Euro Stoxx 50 | 6,008.30 | -1.10% | -2.68% |
-| FTSE MIB (Italy) | 48,686.00 | -1.16% | -2.17% |
-| DAX (Germany) | 25,141.77 | -0.85% | -2.40% |
-| CAC 40 (France) | 8,124.02 | -1.12% | -2.24% |
-| IBEX 35 (Spain) | 18,878.30 | -0.74% | -2.69% |
-| FTSE 100 (UK) | 10,604.90 | -1.42% | -3.17% |
-| S&P 500 | 6,893.46 | -1.30% | -5.01% |
-| Nasdaq 100 | 26,252.68 | +2.04% | -2.23% |
-| VIX (US volatility) | 23.77 | -6.42% | +14.66% |
-| Bovespa (Brazil) | 163,610.00 | +0.70% | -2.68% |
-| Nikkei 225 (Japan) | 58,979.32 | +1.34% | -0.63% |
-| CSI 300 (China) | 3,995.20 | – | – |
-| Hang Seng (Hong Kong) | 22,126.36 | -0.92% | -1.89% |
-| KOSPI (South Korea) | 5,135.34 | +2.50% | -2.39% |
-| Taiex (Taiwan) | 36,102.06 | -2.50% | -7.38% |
-| Nifty 50 (India) | 25,900.60 | -0.12% | -0.13% |
-| US 10Y yield (%) | 4.8950 | +1.16% | -0.85% |
+| Euro Stoxx 50 | 5,948.72 | -0.99% | -4.21% |
+| FTSE MIB (Italy) | 48,261.00 | -0.87% | -4.34% |
+| DAX (Germany) | 24,823.37 | -1.27% | -4.43% |
+| CAC 40 (France) | 8,012.95 | -1.37% | -4.33% |
+| IBEX 35 (Spain) | 18,643.80 | -1.24% | -4.23% |
+| FTSE 100 (UK) | 10,596.25 | +0.95% | -2.58% |
+| S&P 500 | 7,196.60 | +3.19% | +2.13% |
+| Nasdaq 100 | 27,406.29 | +4.39% | +5.49% |
+| VIX (US volatility) | 20.38 | -14.26% | -22.30% |
+| Bovespa (Brazil) | 165,026.19 | +0.87% | -0.33% |
+| Nikkei 225 (Japan) | 58,033.11 | -0.28% | -2.23% |
+| CSI 300 (China) | 3,992.54 | – | – |
+| Hang Seng (Hong Kong) | 21,956.81 | -0.77% | -2.17% |
+| KOSPI (South Korea) | 5,039.69 | +0.59% | -4.20% |
+| Taiex (Taiwan) | 36,866.52 | +2.12% | -4.57% |
+| Nifty 50 (India) | 25,666.70 | -0.90% | -1.14% |
+| US 10Y yield (%) | 4.9710 | +1.55% | +0.85% |
 | US 2Y yield (%) | 4.8200 | – | – |
-| EUR/USD | 1.0678 | -0.76% | -1.96% |
-| EUR/GBP | 0.8365 | -0.17% | +0.23% |
-| EUR/CHF | 0.9314 | -0.27% | +0.21% |
-| EUR/CNY | 7.1675 | -0.58% | -1.39% |
-| US Dollar Index (DXY) | 106.52 | +0.76% | +1.79% |
-| USD/JPY | 162.12 | +0.20% | +0.64% |
-| USD/CNH | 6.7167 | – | – |
-| USD/RUB | 82.99 | -0.32% | +0.29% |
-| USD/INR | 92.01 | -0.19% | -0.58% |
-| USD/BRL | 5.7812 | +0.20% | +1.23% |
-| USD/TRY | 51.30 | +0.13% | +0.59% |
-| Bitcoin ($) | 44,679.55 | +1.01% | -4.80% |
-| Brent ($/bbl) | 84.81 | +1.97% | -5.45% |
-| WTI ($/bbl) | 78.77 | +3.54% | -3.95% |
-| Dutch TTF gas (EUR/MWh) | 66.96 | -6.58% | -11.83% |
-| Gold ($/oz) | 3,676.30 | -1.65% | -3.30% |
-| Silver ($/oz) | 42.62 | -0.74% | -6.26% |
-| Copper ($/lb) | 5.3440 | +1.92% | -4.20% |
-| Wheat (c/bu) | 546.25 | -2.93% | +1.25% |
+| EUR/USD | 1.0732 | -0.26% | -1.47% |
+| EUR/GBP | 0.8388 | +0.10% | +0.51% |
+| EUR/CHF | 0.9299 | -0.43% | +0.06% |
+| EUR/CNY | 7.1714 | -0.52% | -1.34% |
+| US Dollar Index (DXY) | 106.06 | -0.53% | +0.36% |
+| USD/JPY | 161.48 | -0.19% | +0.24% |
+| USD/RUB | 83.37 | +0.46% | +1.58% |
+| USD/INR | 92.28 | +0.30% | -0.23% |
+| USD/BRL | 5.6664 | -1.99% | -0.18% |
+| USD/TRY | 51.39 | +0.30% | +0.76% |
+| Bitcoin ($) | 45,435.55 | +3.29% | -4.55% |
+| Brent ($/bbl) | 87.46 | +1.49% | -3.02% |
+| WTI ($/bbl) | 80.64 | +2.94% | -1.55% |
+| Dutch TTF gas (EUR/MWh) | 69.30 | +3.43% | -11.31% |
+| Gold ($/oz) | 3,714.20 | +2.07% | -0.84% |
+| Silver ($/oz) | 43.61 | +5.39% | -0.67% |
+| Copper ($/lb) | 5.4870 | +5.06% | +0.22% |
+| Wheat (c/bu) | 551.25 | +0.92% | +1.89% |
