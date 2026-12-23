@@ -1,6 +1,6 @@
 {
   "edition": "EVENING",
-  "generated_at": "2026-12-22T01:54:04.964470+00:00",
+  "generated_at": "2026-12-22T23:58:49.321392+00:00",
   "mode": "ai",
   "desks": {
     "evening": {
@@ -10,38 +10,38 @@
       "turns": 13,
       "usage": {
         "input_tokens": 8,
-        "output_tokens": 17727,
-        "cache_read_input_tokens": 81786,
-        "cache_creation_input_tokens": 38040
+        "output_tokens": 14583,
+        "cache_read_input_tokens": 87246,
+        "cache_creation_input_tokens": 42303
       },
       "session_ids": [
-        "6c786ece-3705-4bc4-8073-96f50f308095"
+        "23531901-3e52-4ed8-935a-20de3c139fbe"
       ],
       "repair": null,
       "missing": [],
-      "words": 2636,
+      "words": 2508,
       "feed_items": 60
     }
   },
   "usage_total": {
     "input_tokens": 8,
-    "output_tokens": 17727,
-    "cache_read_input_tokens": 81786,
-    "cache_creation_input_tokens": 38040
+    "output_tokens": 14583,
+    "cache_read_input_tokens": 87246,
+    "cache_creation_input_tokens": 42303
   },
   "fallback_sections": [],
-  "words": 2975,
+  "words": 2847,
   "pages": 7,
   "phone_pages": 11,
-  "feed_items": 281,
+  "feed_items": 290,
   "feed_status": {
-    "BBC World": "ok (37)",
-    "BBC Europe": "ok (26)",
-    "BBC Middle East": "ok (31)",
+    "BBC World": "ok (30)",
+    "BBC Europe": "ok (23)",
+    "BBC Middle East": "ok (32)",
     "BBC Africa": "ok (31)",
     "BBC Latin America": "ok (17)",
     "BBC Asia": "ok (17)",
-    "BBC US & Canada": "ok (31)",
+    "BBC US & Canada": "ok (24)",
     "BBC Technology": "ok (21)",
     "The Economist Europe": "ok (300)",
     "The Economist Middle East & Africa": "ok (300)",
@@ -52,8 +52,8 @@
     "The Economist Science & Technology": "ok (300)",
     "Politico Europe": "ok (10)",
     "ANSA Top News": "ok (10)",
-    "ANSA Economia": "ok (46)",
-    "ANSA Politica": "ok (13)",
+    "ANSA Economia": "ok (56)",
+    "ANSA Politica": "ok (24)",
     "Il Sole 24 Ore Italia": "ok (12)",
     "Il Sole 24 Ore Economia": "ok (12)",
     "Il Sole 24 Ore Mondo": "ok (10)",
@@ -87,7 +87,7 @@
     "War on the Rocks": "ok (100)",
     "The Record (cyber)": "ok (5)",
     "MIT Technology Review": "ok (10)",
-    "SpaceNews": "ok (11)",
+    "SpaceNews": "ok (12)",
     "C4ISRNET": "ok (10)",
     "NASA News": "ok (10)",
     "ECB Press": "ok (15)",
@@ -97,10 +97,10 @@
     {
       "chat": "8878562919",
       "message_ids": [
-        60,
-        61
+        64,
+        65
       ],
-      "at": "2026-12-22T01:56:22.437911+00:00"
+      "at": "2026-12-23T00:00:48.046858+00:00"
     }
   ]
 }
