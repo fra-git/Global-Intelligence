@@ -1,0 +1,200 @@
+{
+  "edition": "DAILY",
+  "generated_at": "2026-12-28T13:44:34.012678+00:00",
+  "mode": "ai",
+  "desks": {
+    "europe": {
+      "mode": "ai",
+      "model": "claude-sonnet-5-6",
+      "web_tool_calls": 0,
+      "turns": 26,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 14568,
+        "cache_read_input_tokens": 105769,
+        "cache_creation_input_tokens": 38529
+      },
+      "session_ids": [
+        "e88e958c-aca9-43e3-bf25-9a2c4d3bfa5c"
+      ],
+      "repair": null,
+      "missing": [],
+      "words": 1905,
+      "feed_items": 45
+    },
+    "powers": {
+      "mode": "ai",
+      "model": "claude-sonnet-5-6",
+      "web_tool_calls": 0,
+      "turns": 19,
+      "usage": {
+        "input_tokens": 8,
+        "output_tokens": 11143,
+        "cache_read_input_tokens": 60503,
+        "cache_creation_input_tokens": 28572
+      },
+      "session_ids": [
+        "ffc3541e-9175-4d1a-ad95-aa0ace3b5a2d"
+      ],
+      "repair": null,
+      "missing": [],
+      "words": 1374,
+      "feed_items": 45
+    },
+    "world": {
+      "mode": "ai",
+      "model": "claude-sonnet-5-6",
+      "web_tool_calls": 0,
+      "turns": 13,
+      "usage": {
+        "input_tokens": 8,
+        "output_tokens": 12065,
+        "cache_read_input_tokens": 59786,
+        "cache_creation_input_tokens": 26775
+      },
+      "session_ids": [
+        "445d90c2-4de0-425c-8d48-05ad077c3c96"
+      ],
+      "repair": null,
+      "missing": [],
+      "words": 1692,
+      "feed_items": 45
+    },
+    "sectech": {
+      "mode": "ai",
+      "model": "claude-sonnet-5-6",
+      "web_tool_calls": 0,
+      "turns": 29,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 15637,
+        "cache_read_input_tokens": 104887,
+        "cache_creation_input_tokens": 33735
+      },
+      "session_ids": [
+        "997d7a82-f33e-495a-859d-81e5a11a13c2"
+      ],
+      "repair": null,
+      "missing": [],
+      "words": 1885,
+      "feed_items": 45
+    },
+    "economy": {
+      "mode": "ai",
+      "model": "claude-sonnet-5-6",
+      "web_tool_calls": 0,
+      "turns": 32,
+      "usage": {
+        "input_tokens": 16,
+        "output_tokens": 18384,
+        "cache_read_input_tokens": 224513,
+        "cache_creation_input_tokens": 37887
+      },
+      "session_ids": [
+        "7f7b3fc2-7388-4664-88cf-cf1f1bf96ab3"
+      ],
+      "repair": null,
+      "missing": [],
+      "words": 2043,
+      "feed_items": 45
+    },
+    "editor": {
+      "mode": "ai",
+      "model": "claude-sonnet-5-6",
+      "web_tool_calls": 0,
+      "turns": 7,
+      "usage": {
+        "input_tokens": 6,
+        "output_tokens": 12874,
+        "cache_read_input_tokens": 75205,
+        "cache_creation_input_tokens": 39745
+      },
+      "session_ids": [
+        "8ab97b1a-9abc-4e7d-94cf-929a62776840"
+      ],
+      "repair": null,
+      "missing": [],
+      "words": 1516
+    }
+  },
+  "usage_total": {
+    "input_tokens": 58,
+    "output_tokens": 84671,
+    "cache_read_input_tokens": 630663,
+    "cache_creation_input_tokens": 205243
+  },
+  "fallback_sections": [],
+  "words": 10768,
+  "pages": 26,
+  "phone_pages": 38,
+  "feed_items": 261,
+  "feed_status": {
+    "BBC World": "ok (23)",
+    "BBC Europe": "ok (23)",
+    "BBC Middle East": "ok (29)",
+    "BBC Africa": "ok (31)",
+    "BBC Latin America": "ok (16)",
+    "BBC Asia": "ok (17)",
+    "BBC US & Canada": "ok (28)",
+    "BBC Technology": "ok (21)",
+    "The Economist Europe": "ok (300)",
+    "The Economist Middle East & Africa": "ok (300)",
+    "The Economist The Americas": "ok (300)",
+    "The Economist Asia": "ok (300)",
+    "The Economist China": "ok (300)",
+    "The Economist Finance": "ok (300)",
+    "The Economist Science & Technology": "ok (300)",
+    "Politico Europe": "error: HTTPError",
+    "ANSA Top News": "ok (10)",
+    "ANSA Economia": "ok (36)",
+    "ANSA Politica": "ok (6)",
+    "Il Sole 24 Ore Italia": "ok (12)",
+    "Il Sole 24 Ore Economia": "ok (12)",
+    "Il Sole 24 Ore Mondo": "ok (8)",
+    "Bloomberg Markets": "ok (20)",
+    "Bloomberg Politics": "ok (20)",
+    "Bloomberg Technology": "ok (11)",
+    "Bloomberg Economics": "ok (9)",
+    "FT World": "ok (25)",
+    "FT Markets": "ok (25)",
+    "FT Technology": "ok (25)",
+    "FT US": "ok (25)",
+    "FT China": "ok (25)",
+    "FT Russia": "ok (25)",
+    "FT Emerging Markets": "ok (25)",
+    "FT India": "ok (25)",
+    "FT Middle East": "ok (25)",
+    "FT Africa": "ok (25)",
+    "FT Americas": "ok (25)",
+    "FT Asia-Pacific": "ok (25)",
+    "FT Italy": "ok (25)",
+    "FT Energy": "ok (25)",
+    "WSJ World": "ok (20)",
+    "WSJ Markets": "ok (20)",
+    "WSJ Business": "ok (20)",
+    "Nikkei Asia": "ok (0)",
+    "Japan Times": "ok (30)",
+    "Handelsblatt": "ok (50)",
+    "Defense One": "ok (23)",
+    "Defense News": "ok (10)",
+    "Breaking Defense": "ok (15)",
+    "War on the Rocks": "ok (100)",
+    "The Record (cyber)": "ok (5)",
+    "MIT Technology Review": "ok (10)",
+    "SpaceNews": "ok (10)",
+    "C4ISRNET": "ok (10)",
+    "NASA News": "ok (10)",
+    "ECB Press": "ok (15)",
+    "BIS Central Bank Speeches": "ok (50)"
+  },
+  "sent_to": [
+    {
+      "chat": "8878562919",
+      "message_ids": [
+        78,
+        79
+      ],
+      "at": "2026-12-28T13:50:26.620643+00:00"
+    }
+  ]
+}
