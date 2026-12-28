@@ -203,16 +203,6 @@ def render_html(spec: EditionSpec, now: datetime, bodies: dict[str, str], quotes
     glance = first.sections[0]
     out.append(f'<div class="glance">{section_html(glance)}</div>')
 
-    toc = ['<div class="toc"><h2>Indice</h2><ol>']
-    for s in first.sections[1:]:
-        toc.append(f'<li class="sec"><a href="#{_slug(s.heading)}">{html.escape(t(s.heading))}</a></li>')
-    for i, part in enumerate(rest):
-        toc.append(f'<li class="part">{_ROMAN[i]}. {html.escape(t(part.title))}</li>')
-        for s in part.sections:
-            toc.append(f'<li class="sec"><a href="#{_slug(s.heading)}">'
-                       f"{html.escape(t(s.heading))}</a></li>")
-    toc.append("</ol></div>")
-    out += toc
     out += [section_html(s) for s in first.sections[1:]]
 
     for i, part in enumerate(rest):

@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 def test_schedule_command_runs(capsys):
     assert main(["schedule"]) == 0
     out = capsys.readouterr().out
-    assert "05:50 Europe/Rome" in out and "~35 min read" in out and "~60 min read" in out
+    assert "05:50 Europe/Rome" in out and "~20 min read" in out and "~40 min read" in out
 
 
 def test_module_entry_point_starts():

@@ -37,6 +37,8 @@ IT: dict[str, str] = {
     "Indo-Pacific": "Indo-Pacifico",
     "BRICS+ & Global South": "BRICS+ e Sud globale",
     "Latin America": "America Latina",
+    "Rest of the World": "Resto del mondo",
+    "Investment Ideas": "Idee di investimento",
     "Defence & Security": "Difesa e sicurezza",
     "Cyber & Information Warfare": "Cyber e guerra dell'informazione",
     "Fact Check": "Fact check: notizie false o fuorvianti",

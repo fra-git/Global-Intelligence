@@ -73,8 +73,8 @@ def test_daily_runs_every_desk_then_editor_and_delivers_pdf(tmp_path):
     assert len(w.calls) == len(spec.desks) + 1 and "Editor-in-chief" in w.calls[-1]["user"]
     assert "## Russia & Ukraine" in w.calls[-1]["user"]  # editor sees the desk reports
     assert r.meta["mode"] == "ai" and r.meta["fallback_sections"] == []
-    assert r.pdf.startswith(b"%PDF") and r.pages > 5
-    assert r.phone_pdf.startswith(b"%PDF") and r.phone_pages > r.pages
+    assert r.pdf.startswith(b"%PDF") and r.pages > 3
+    assert r.phone_pdf.startswith(b"%PDF") and r.phone_pages >= r.pages
     (chat, msg), = tg.messages
     assert msg.startswith("**RAPPORTO QUOTIDIANO**") and "At a Glance story" in msg
     assert "*Giovedì 8 ottobre 2026*" in msg and "pagine" in msg
@@ -82,7 +82,7 @@ def test_daily_runs_every_desk_then_editor_and_delivers_pdf(tmp_path):
     (_, name, data, caption, mime), = tg.documents
     assert name == "Global-Intelligence_Daily_2026-10-08.pdf" and data == r.phone_pdf
     day = tmp_path / "archive" / "2026-10-08"
-    assert (day / "DAILY.pdf").exists() and (day / "DAILY-phone.pdf").exists() and "## Latin America" in (day / "DAILY.md").read_text()
+    assert (day / "DAILY.pdf").exists() and (day / "DAILY-phone.pdf").exists() and "## Rest of the World" in (day / "DAILY.md").read_text()
 
 
 def test_failed_desk_becomes_headline_digest_rest_still_written(tmp_path, monkeypatch):
@@ -93,20 +93,21 @@ def test_failed_desk_becomes_headline_digest_rest_still_written(tmp_path, monkey
     opts = RunOptions(send=True, web=True, markets=False, feeds=True)
     r = run_edition(Edition.DAILY, NOW, _settings(tmp_path), opts, writer=w, telegram=tg)
     assert r.meta["mode"] == "partial" and r.meta["desks"]["world"]["mode"] == "digest"
-    assert "Africa" in r.meta["fallback_sections"] and "Italy" not in r.meta["fallback_sections"]
-    africa = r.markdown.split("## Africa", 1)[1].split("\n## ", 1)[0]
+    assert "Rest of the World" in r.meta["fallback_sections"]
+    assert "Italy" not in r.meta["fallback_sections"]
+    africa = r.markdown.split("## Rest of the World", 1)[1].split("\n## ", 1)[0]
     assert "Solo titoli automatici" in africa and t in africa
     assert w.calls[0]["domains"]  # web research enabled
     assert tg.documents
 
 
 def test_missing_section_triggers_one_repair_pass(tmp_path):
-    w = FakeWriter(drop="Space")
+    w = FakeWriter(drop="Technology & AI")
     r = run_edition(Edition.DAILY, NOW, _settings(tmp_path), OPTS, writer=w, telegram=FakeTelegram())
     repairs = [c for c in w.calls if c["user"].startswith("The draft below is missing")]
     assert len(repairs) == 1 and repairs[0]["effort"] == "medium"
-    assert r.meta["desks"]["sectech"]["repair"] == ["Space"]
-    assert "Space" in r.meta["fallback_sections"]  # the fake drops it again on repair
+    assert r.meta["desks"]["sectech"]["repair"] == ["Technology & AI"]
+    assert "Technology & AI" in r.meta["fallback_sections"]  # the fake drops it again on repair
 
 
 def test_second_trigger_for_same_session_is_skipped(tmp_path):
@@ -150,7 +151,7 @@ def test_report_html_neutralises_raw_html_and_unsafe_links():
     assert "<script>" not in out and 'href="#"' in out and 'href="https://ft.com/ok"' in out
     assert '<p class="sources">' in out
     page = render_html(SPECS[Edition.EVENING], NOW, {"What Changed Today": "- **x:** y"}, [])
-    assert "Aggiornamento serale" in page and "Dati di mercato non disponibili" in page
+    assert "Aggiornamento serale" in page and "Cruscotto" not in page
 
 
 def test_morning_podcast_written_from_report_and_sent_before_pdf(tmp_path, monkeypatch):
@@ -208,8 +209,9 @@ def test_broken_telegram_token_stops_before_any_claude_usage(tmp_path):
 
 def test_pdf_labels_are_italian():
     page = render_html(SPECS[Edition.DAILY], NOW, {"At a Glance": "- **x:** y"}, [])
-    assert all(x in page for x in ("Rapporto quotidiano", "In breve", "Indice", "Grandi potenze",
+    assert all(x in page for x in ("Rapporto quotidiano", "In breve", "Grandi potenze",
                                    "Giovedì 8 ottobre 2026", 'lang="it"'))
+    assert "Indice" not in page and "Cruscotto" not in page
 
 
 def test_wrong_chat_id_stops_before_any_claude_usage(tmp_path):
