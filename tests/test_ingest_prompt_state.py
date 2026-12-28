@@ -100,7 +100,7 @@ def test_desk_message_lists_sections_items_and_prior():
 def test_market_implications_in_every_long_edition():
     daily = [s.heading for s in SPECS[Edition.DAILY].sections]
     assert {"Market Implications", "Fact Check", "How Others See It", "Explained",
-            "What It Means for You in Italy", "Market Opportunities & Risks",
+            "What It Means for You in Italy", "Investment Ideas",
             "Country of the Day", "Italy in the EU & PNRR"} <= set(daily)
     assert "How Others See It" in [s.heading for s in SPECS[Edition.WEEKLY].sections]
     assert "Market Implications of the Week" in [s.heading for s in SPECS[Edition.WEEKLY].sections]
@@ -142,11 +142,15 @@ def test_reading_time_budgets():
 
     tuesday, saturday, sunday = (dt(2026, 11, d, 5, 0, tzinfo=timezone.utc) for d in (3, 7, 8))
     weekday = spec_for(Edition.DAILY, tuesday)
-    assert 30 <= minutes(weekday) <= 38
-    assert 55 <= minutes(spec_for(Edition.DAILY, saturday)) <= 62
-    assert 55 <= minutes(spec_for(Edition.WEEKLY, sunday)) <= 62
+    assert 18 <= minutes(weekday) <= 22
+    assert 37 <= minutes(spec_for(Edition.DAILY, saturday)) <= 43
+    assert 37 <= minutes(spec_for(Edition.WEEKLY, sunday)) <= 43
     heads = [s.heading for s in weekday.sections]
     assert "Country of the Day" not in heads and "How Others See It" not in heads
+    assert "Rest of the World" in heads and "Africa" not in heads and "Investment Ideas" in heads
+    assert len(heads) <= 16 and "Markets Dashboard" not in heads
+    sat_heads = [s.heading for s in spec_for(Edition.DAILY, saturday).sections]
+    assert "Africa" in sat_heads and "Rest of the World" not in sat_heads
     sat = {s.heading: s for s in spec_for(Edition.DAILY, saturday).sections}
     assert "TWO different countries" in sat["Country of the Day"].guidance
     assert "### Country name" in sat["Country of the Day"].guidance

@@ -39,6 +39,8 @@ class Section:
     tags: tuple[str, ...] = ()
     # Left out of the shorter Monday-Friday daily report; kept on weekends.
     weekend_only: bool = False
+    # Only in the Monday-Friday daily report (a short stand-in for weekend sections).
+    weekday_only: bool = False
     # Keeps its length whatever the reading-time budget (e.g. the front-page summary).
     fixed: bool = False
 
@@ -109,6 +111,21 @@ _EXPLAINED = Section(
     "by step, a simple analogy, why it matters right now with the example from today's "
     "news, and the key number to remember. Go deeper than the glossary.", 700)
 
+_INVESTMENT_IDEAS = (
+    "Investment ideas to research, built from today's news. 3-5 '### Idea: short title' items, "
+    "each starting from a specific story in the news (for example a thaw between the US and "
+    "Cuba, a new defence budget, a central bank surprise). For each idea use these Italian "
+    "labels: '**La notizia:**' one line; '**Chi ci guadagna, chi ci perde:**' countries, "
+    "sectors and companies; '**Dove si può puntare:**' the concrete places to express the idea "
+    "— sector or country ETFs, listed companies (name and exchange), government bonds, "
+    "commodities, currencies — and whether the bet is on a rise or a fall; '**Orizzonte:**' "
+    "days, months or years; '**Rischio:**' basso / medio / alto / speculativo, and what would "
+    "make it go wrong; '**Già nel prezzo?**' whether markets have already moved. Include at "
+    "least one speculative, higher-risk idea, clearly labelled. These are ideas to study, not "
+    "personal advice: never tell the reader to buy or sell, no price targets, always state "
+    "the risk and that they can lose money."
+)
+
 _GLANCE = Section(
     "At a Glance", EDITOR,
     "The 8-10 most important developments across the whole report, most consequential first. "
@@ -116,12 +133,21 @@ _GLANCE = Section(
     "matters.' Cover a mix of regions and topics, not only Europe.", 350, fixed=True)
 
 
+# Desk sections left out of the 20-minute Monday-Friday report (kept on weekends).
+_WEEKEND_ONLY_DESK_SECTIONS = frozenset({
+    "Italy in the EU & PNRR", "Across Europe", "Indo-Pacific", "BRICS+ & Global South",
+    "Africa", "Latin America", "Cyber & Information Warfare", "Fact Check", "Space",
+    "Markets & Finance", "Trade, Tariffs & Sanctions",
+})
+
+
 def _daily_parts(scale: float = 1.0, weekly: bool = False) -> tuple[Part, ...]:
     def s(heading: str, desk: str, guidance: str, words: int, tags: tuple[str, ...]) -> Section:
         if weekly:
             guidance = ("Cover the WHOLE WEEK: the main developments, how each story evolved day by "
                         "day, and where it stands now. " + guidance)
-        return Section(heading, desk, guidance, int(words * scale), tags)
+        return Section(heading, desk, guidance, int(words * scale), tags,
+                       weekend_only=heading in _WEEKEND_ONLY_DESK_SECTIONS)
 
     return (
         Part("Europe & Italy", (
@@ -165,6 +191,13 @@ def _daily_parts(scale: float = 1.0, weekly: bool = False) -> tuple[Part, ...]:
             s("Middle East & Gulf", "world",
               "Israel, Gaza, the West Bank and Lebanon; Iran; Syria and Iraq; Saudi Arabia, the "
               "UAE and Qatar; Turkey; Yemen and Red Sea shipping; oil politics.", 600, ("me",)),
+            *(() if weekly else (Section(
+                "Rest of the World", "world",
+                "A quick roundup, one short '### Region: headline' item for each region with "
+                "real news: Indo-Pacific (Japan, Korea, Taiwan, India, Southeast Asia), "
+                "BRICS+ and the Global South, Africa, Latin America. Two or three sentences "
+                "each: what happened and why it matters. Skip regions with nothing notable.",
+                int(600 * scale), ("ip", "brics", "af", "la"), weekday_only=True),)),
             s("Indo-Pacific", "world",
               "Japan, South Korea, North Korea, Taiwan, India and South Asia, Southeast Asia and "
               "Australia: politics, security, chips and supply chains.", 600, ("ip",)),
@@ -229,19 +262,8 @@ _DAILY_OUTLOOK = Part("Outlook", (
             "tech/AI and emerging markets. Then 2-3 short paragraphs on the main market "
             "themes and what would change the picture. Separate what markets already did "
             "from what could happen next. Describe effects; never give buy or sell advice.",
-            450),
-    Section("Market Opportunities & Risks", "economy",
-            "Help a non-professional understand where the opportunities and the risks are. "
-            "3-5 '### Theme' items (for example defence spending, AI infrastructure, rate cuts "
-            "and bonds, energy transition, emerging markets, Italian banks): what is driving it "
-            "now, which sectors, asset classes and types of instruments are exposed (sector "
-            "ETFs, government bonds and BTPs, commodities, example listed companies), the main "
-            "risks and what would make it go wrong, the time horizon (short or long term), and "
-            "whether it already looks crowded or priced in. Then '### Investing basics': one "
-            "concept relevant today explained simply (diversification, duration, valuation, "
-            "currency risk, inflation and real returns...). Educational only: no personal "
-            "recommendations, no buy or sell calls, no price targets, and always pair an "
-            "opportunity with its risks.", 650),
+            450, weekend_only=True),
+    Section("Investment Ideas", "economy", _INVESTMENT_IDEAS, 700),
     Section("Country of the Day", EDITOR,
             "A profile of one country, chosen for its relevance to today's news and different "
             "from those profiled recently (listed below); rotate across all continents. "
@@ -262,15 +284,16 @@ _DAILY_OUTLOOK = Part("Outlook", (
             "Pick the 3 stories with the biggest consequences. For each: '### Story', then a "
             "base case, an upside and a downside scenario (1-2 sentences each, with rough "
             "likelihood words like 'likely'/'unlikely', not invented percentages) and the "
-            "signposts that would show which way it is going.", 600),
+            "signposts that would show which way it is going.", 600, weekend_only=True),
     Section("What to Watch", EDITOR,
             "The next 7 days: a markdown table with columns Date | Event | Why it matters. "
             "Central bank meetings, data releases, summits, elections, votes, deadlines, "
             "launches, earnings. Verify dates.", 350),
-    _EXPLAINED,
+    replace(_EXPLAINED, weekend_only=True),
     Section("Glossary", EDITOR,
             "8-12 terms, acronyms, institutions or people used in today's report that a "
-            "non-specialist may not know: '- **Term:** plain-language explanation.'", 300),
+            "non-specialist may not know: '- **Term:** plain-language explanation.'", 300,
+            weekend_only=True),
 ))
 
 _DAILY_DESKS = (_EUROPE, _POWERS, _WORLD, _SECTECH, _ECONOMY)
@@ -280,7 +303,7 @@ SPECS: dict[Edition, EditionSpec] = {
         Edition.DAILY,
         "Daily Intelligence Report",
         lookback_hours=24,
-        parts=(Part("Front Page", (_GLANCE, _FOR_YOU, Section("Markets Dashboard", MARKETS, ""))),
+        parts=(Part("Front Page", (_GLANCE, _FOR_YOU)),
                *_daily_parts(), _DAILY_OUTLOOK),
         desks=_DAILY_DESKS,
         editor_searches=8,
@@ -309,7 +332,6 @@ SPECS: dict[Edition, EditionSpec] = {
             Section("Overnight & Tomorrow", "evening",
                     "What to watch overnight in Asia and tomorrow: data, meetings, deadlines, "
                     "risks.", 200),
-            Section("Markets Dashboard", MARKETS, ""),
         )),),
         desks=(Desk("evening", "Evening Desk", _ALL_TAGS, searches=10, wants_markets=True),),
         editor_searches=0,
@@ -329,7 +351,6 @@ SPECS: dict[Edition, EditionSpec] = {
                         "happened and why it matters.'", 500, fixed=True),
                 Section("What It Means for You in Italy", EDITOR,
                         _FOR_YOU.guidance.replace("today's news", "this week's news"), 500),
-                Section("Markets Dashboard", MARKETS, ""),
             )),
             *_daily_parts(scale=1.4, weekly=True),
             Part("Analysis & Outlook", (
@@ -353,13 +374,9 @@ SPECS: dict[Edition, EditionSpec] = {
                         "sector | Pressure (up / down / mixed) | Driver | Already priced in?, "
                         "then the 3-4 market themes to follow next week. Describe effects; "
                         "never give buy or sell advice.", 600),
-                Section("Market Opportunities & Risks", "economy",
-                        "The week's market themes for a non-professional: 4-6 '### Theme' "
-                        "items with what drives them, which sectors, asset classes and "
-                        "instruments are exposed, the main risks, time horizon and whether "
-                        "they look priced in; then '### Investing basics' with one concept "
-                        "explained simply. Educational only: no personal recommendations, no "
-                        "buy or sell calls, no price targets.", 800),
+                Section("Investment Ideas", "economy",
+                        _INVESTMENT_IDEAS.replace("today's news", "this week's news")
+                        .replace("3-5", "4-6"), 900),
                 Section("Scenario Scorecard", EDITOR,
                         "Review the scenarios from this week's daily reports (given below): "
                         "which played out, which did not, and what we learned. Then updated "
@@ -385,7 +402,7 @@ SPECS: dict[Edition, EditionSpec] = {
 
 # Reading-time budget for the morning reports. Section lengths above are relative
 # weights; each run scales them so the whole report fits the budget.
-READING_MINUTES = {"weekday": 35, "saturday": 60, "sunday": 60}
+READING_MINUTES = {"weekday": 20, "saturday": 40, "sunday": 40}
 READING_WPM = 230
 WRITING_OVERSHOOT = 1.15  # Claude tends to write ~15% more than the lengths asked for
 
@@ -414,9 +431,10 @@ def spec_for(edition: Edition, now: datetime) -> EditionSpec:
     kind = day_kind(edition, now)
     if kind is None:
         return spec
-    parts = tuple(Part(p.title, tuple(s for s in p.sections
-                                      if kind != "weekday" or not s.weekend_only))
-                  for p in spec.parts)
+    def keep(s: Section) -> bool:
+        return not s.weekend_only if kind == "weekday" else not s.weekday_only
+
+    parts = tuple(Part(p.title, tuple(s for s in p.sections if keep(s))) for p in spec.parts)
     if kind == "saturday":
         parts = tuple(Part(p.title, tuple(_two_countries(s) if s.heading == "Country of the Day"
                                           else s for s in p.sections)) for p in parts)
