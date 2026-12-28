@@ -1,776 +1,715 @@
 # Daily Intelligence Report
-*Monday 28 December 2026 — 14:44 Italy time*
+*Monday 28 December 2026 — 22:41 Italy time*
 
 # Front Page
 
 ## At a Glance
 
-- **Gli Stati Uniti bombardano Cuba:** caccia F-35 hanno colpito un cantiere navale militare all'Avana, e Trump minaccia un attacco «molto più potente» in caso di ritorsione. Cina e Brasile condannano, Italia, Francia e Germania chiedono moderazione.
-- **Chip, scontro tra Washington e Pechino:** Trump non firmerà la stretta sulle vendite di tecnologia alla Cina, ma la lascerà diventare legge il 1° gennaio. Pechino ha promesso contromisure e la tregua commerciale è a rischio.
-- **Ucraina, finita la pausa di Natale:** la Russia torna a colpire la rete elettrica e Zelensky teme un attacco massiccio in settimana. Droni e un missile arrivati in Moldavia, Polonia e Finlandia mostrano il rischio di sconfinamenti.
-- **Iran, niente colloqui:** Teheran vuole prima la fine di sanzioni e blocco navale. Lo stretto di Hormuz resta un'incognita per l'energia, e il gas europeo oggi sale di circa il 3%.
-- **Denaro più caro:** a dicembre Fed, BCE e Banca del Giappone hanno alzato i tassi. Mercoledì i verbali della Fed daranno indicazioni sui prossimi rialzi.
-- **PNRR, incassato tutto:** con l'ultima rata da 28,4 miliardi l'Italia ha ricevuto i 194,4 miliardi assegnati. Restano da completare i progetti aperti.
-- **Manovra al traguardo:** il Senato dovrebbe approvarla domani. Il termine ultimo è il 31 dicembre.
-- **Serbia, svolta politica:** il professore sostenuto dagli studenti vince le presidenziali con l'84,7%, ma vota solo un elettore su tre circa. Vučić perde il controllo delle principali istituzioni.
-- **Libano sotto tensione:** Israele ha ucciso il capo militare di Hezbollah. Il 31 dicembre scade il mandato di UNIFIL, la missione ONU a cui partecipa l'Italia.
-- **Corno d'Africa:** il Sudan richiama l'ambasciatore dall'Etiopia, che accusa di sostenere i paramilitari suoi nemici. Addis Abeba nega, ma il rischio è una guerra tra Stati.
+- **Gli Stati Uniti bombardano Cuba:** L'Avana parla di almeno un ferito e rompe le relazioni con Washington, Trump avverte che «non abbiamo finito». Domani si riunisce il Consiglio di Sicurezza dell'ONU; l'Europa chiede moderazione, l'Italia non condanna il raid.
+- **Chip, nuovo scontro tra Washington e Pechino:** una legge che limita chip per l'AI e macchinari entrerà in vigore senza la firma di Trump. La Cina promette ritorsioni: a rischio soia, cereali e forse terre rare.
+- **Putin ammette il missile sulla Finlandia:** al presidente Stubb ha detto che il missile abbattuto il 23 dicembre era russo, parlando di guasto. È un caso serio per la difesa aerea della NATO.
+- **Gli Houthi colpiscono Gedda:** la milizia yemenita ha danneggiato una sottostazione elettrica saudita. Si allarga il rischio per il Mar Rosso, rotta essenziale per i porti italiani.
+- **Gas sopra i 66 euro:** arriva il freddo e le scorte europee sono al 54,8%, contro una media di circa il 73%. Un rincaro duraturo peserebbe sulle bollette.
+- **Manovra al voto finale:** il governo ha posto la fiducia in Senato. Domani il via libera, in tempo per evitare limiti alla spesa da gennaio.
+- **Il denaro resta caro:** il titolo di Stato americano a dieci anni rende il 5,04%. È un riferimento che pesa sul costo del credito in tutto il mondo.
+- **Serbia, vince il candidato degli studenti:** Radomir Saičić ottiene l'83,7% secondo dati preliminari. È una svolta nel Paese guidato finora da Aleksandar Vučić.
+- **Gaza, la tregua non ferma le violenze:** il ministero della Sanità controllato da Hamas conta 75.000 morti dall'inizio della guerra. Due ospedali hanno i generatori fermi.
+- **L'Italia nello spazio:** un razzo Vega C ha portato in orbita sei satelliti radar della costellazione IRIDE, utili contro frane e alluvioni.
 
 ## What It Means for You in Italy
 
-- **Viaggi a Cuba:** la Farnesina [consiglia di rimandare tutte le partenze](https://www.today.it/attualita/attacco-usa-cuba-avviso-farnesina-italiani-viaggi-.html). L'agenzia europea per la sicurezza aerea sconsiglia di volare nello spazio aereo cubano [almeno fino al 4 gennaio](https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10), salvo revisioni. Controllate il volo e il sito Viaggiare Sicuri.
-- **Bollette:** il gas sale oggi di circa il 3%, ma resta circa l'8% sotto il livello di una settimana fa. L'effetto sulle bollette dipenderà da quanto durano i rialzi.
-- **Carburanti:** per ora si muovono poco. La benzina self è a 1,865 euro al litro.
-- **Mutui e prestiti:** con il tasso BCE al 2,75%, i mutui variabili e il credito alle imprese restano sotto pressione.
-- **Prezzi:** le merci cinesi importate nell'eurozona rincarano di circa il 10% annuo. La BCE vede l'inflazione di nuovo al 2% solo nel 2029.
-- **Risparmi:** il BTP decennale rende il 4,33%. Chi vende prima della scadenza può però perdere, se i tassi salgono.
-- **Conti pubblici:** la manovra va approvata entro giovedì. Le rate del PNRR sono finite, quindi i nuovi investimenti avranno una fonte straordinaria in meno.
+- **Bollette:** il gas all'ingrosso è salito. L'effetto sulle famiglie è incerto e dipende dalla durata del rialzo, dal freddo e dal contratto.
+- **Mutui e prestiti:** il 17 dicembre la BCE ha alzato il [tasso sui depositi al 2,75%](https://www.bancaditalia.it/media/bce-comunicati/documenti/2026/ecb-mp261217-it.pdf). Le rate variabili tendono a salire; quelle fisse già in corso non cambiano.
+- **Prezzi:** la BCE prevede per l'area euro un'inflazione del 3,1% anche nel 2027.
+- **Risparmi:** il BTP decennale rende il 4,31%. Chi compra oggi ottiene di più, ma se i tassi salgono ancora il prezzo del titolo scende.
+- **Pensioni:** dal 1° gennaio è prevista una [rivalutazione provvisoria del 3,2%](https://www.ilpoliticoweb.it/1-gennaio-2027-bollo-multe-bollette-pedaggi/), cioè circa 32 euro lordi in più ogni 1.000.
+- **Auto:** un decreto [esenta per un anno dal bollo](https://www.ilsussidiario.net/news/bollette-pedaggi-fisco-multe-cosa-cambia-dal-1-gennaio-2027-tutte-le-novita-per-i-conti-familiari/3034839/) un veicolo fino a 80 kW per persona fisica.
+- **Manovra:** domani diventa definitiva. Controllate le decorrenze delle singole misure.
+- **Viaggi:** chi ha prenotato per Cuba dovrebbe sentire l'agenzia e consultare il sito Viaggiare Sicuri della Farnesina.
 
 ## Markets Dashboard
 
 | Instrument | Last | Day | Week |
 |---|---:|---:|---:|
-| Euro Stoxx 50 | 6,258.55 | +0.27% | +3.43% |
-| FTSE MIB (Italy) | 51,325.89 | +0.26% | +4.23% |
-| DAX (Germany) | 26,372.96 | +0.26% | +4.76% |
-| CAC 40 (France) | 8,394.00 | +0.14% | +2.94% |
-| IBEX 35 (Spain) | 19,514.10 | -0.09% | +2.69% |
+| Euro Stoxx 50 | 6,290.64 | +0.79% | +3.96% |
+| FTSE MIB (Italy) | 51,396.54 | +0.40% | +4.37% |
+| DAX (Germany) | 26,454.58 | +0.57% | +5.08% |
+| CAC 40 (France) | 8,401.16 | +0.23% | +3.03% |
+| IBEX 35 (Spain) | 19,537.60 | +0.03% | +2.81% |
 | FTSE 100 (UK) | 10,938.00 | +0.28% | +3.22% |
-| S&P 500 | 7,430.93 | +0.71% | +3.26% |
-| Nasdaq 100 | 28,003.51 | +0.50% | +2.18% |
-| VIX (US volatility) | 17.06 | +15.11% | -1.90% |
-| Bovespa (Brazil) | 165,243.98 | -1.04% | +0.13% |
-| Nikkei 225 (Japan) | 59,947.27 | -0.49% | -2.43% |
+| S&P 500 | 7,418.97 | -0.16% | +1.61% |
+| Nasdaq 100 | 27,924.63 | -0.28% | +0.35% |
+| VIX (US volatility) | 15.43 | +4.12% | -11.27% |
+| Bovespa (Brazil) | 166,996.88 | +0.01% | +1.19% |
+| Nikkei 225 (Japan) | 60,245.04 | -0.61% | -0.39% |
 | CSI 300 (China) | 3,899.96 | – | – |
-| Hang Seng (Hong Kong) | 22,383.55 | -1.38% | +1.71% |
-| KOSPI (South Korea) | 5,139.09 | -2.05% | -0.22% |
-| Taiex (Taiwan) | 37,870.34 | -0.45% | -1.48% |
-| Nifty 50 (India) | 25,390.65 | +0.44% | -1.31% |
-| US 10Y yield (%) | 5.0240 | -0.08% | +0.90% |
+| Hang Seng (Hong Kong) | 22,697.41 | +0.46% | +3.77% |
+| KOSPI (South Korea) | 5,246.43 | +0.44% | +1.80% |
+| Taiex (Taiwan) | 38,040.02 | +2.06% | -0.59% |
+| Nifty 50 (India) | 25,280.40 | -0.96% | -1.48% |
+| US 10Y yield (%) | 5.0360 | +0.16% | +1.14% |
 | US 2Y yield (%) | 4.8200 | – | – |
-| EUR/USD | 1.0678 | +0.03% | -0.49% |
-| EUR/GBP | 0.8354 | -0.19% | -0.41% |
-| EUR/CHF | 0.9230 | -0.07% | -0.77% |
-| EUR/CNY | 7.1102 | -0.65% | -1.18% |
-| US Dollar Index (DXY) | 106.38 | +0.30% | +0.09% |
-| USD/JPY | 162.66 | +0.53% | +0.72% |
-| USD/CNH | 6.6826 | – | – |
-| USD/RUB | 82.26 | -0.74% | -1.48% |
-| USD/INR | 93.50 | +0.70% | +1.30% |
-| USD/BRL | 5.6722 | +0.48% | +0.15% |
-| USD/TRY | 51.65 | +0.06% | +0.47% |
-| Bitcoin ($) | 48,826.60 | -0.83% | +3.89% |
-| Brent ($/bbl) | 88.57 | -2.46% | -1.61% |
-| WTI ($/bbl) | 80.95 | +0.02% | -0.37% |
+| EUR/USD | 1.0671 | -0.03% | -0.55% |
+| EUR/GBP | 0.8351 | -0.23% | -0.44% |
+| EUR/CHF | 0.9229 | -0.08% | -0.77% |
+| EUR/CNY | 7.1311 | -0.36% | -0.89% |
+| US Dollar Index (DXY) | 106.42 | +0.34% | +0.12% |
+| USD/JPY | 162.73 | +0.57% | +0.76% |
+| USD/CNH | 6.6816 | – | – |
+| USD/RUB | 82.49 | -0.47% | -1.21% |
+| USD/INR | 93.48 | +0.68% | +1.28% |
+| USD/BRL | 5.6805 | +0.63% | +0.29% |
+| USD/TRY | 51.64 | +0.05% | +0.46% |
+| Bitcoin ($) | 48,711.52 | -1.07% | +3.64% |
+| Brent ($/bbl) | 88.12 | -2.95% | -2.11% |
+| WTI ($/bbl) | 80.16 | -0.95% | -1.34% |
 | Dutch TTF gas (EUR/MWh) | 65.95 | +3.31% | -8.01% |
-| Gold ($/oz) | 3,597.10 | -1.36% | -2.20% |
-| Silver ($/oz) | 41.84 | -1.38% | -2.12% |
-| Copper ($/lb) | 5.4640 | +0.16% | +1.50% |
-| Wheat (c/bu) | 543.50 | -1.23% | -1.27% |
+| Gold ($/oz) | 3,606.50 | -1.10% | -1.94% |
+| Silver ($/oz) | 42.03 | -0.92% | -1.66% |
+| Copper ($/lb) | 5.4750 | +0.37% | +1.71% |
+| Wheat (c/bu) | 537.50 | -2.32% | -2.36% |
 
 # Europe & Italy
 
 ## Italy
 
-Giornata di chiusura per i conti di fine anno: la legge di bilancio è all'ultimo passaggio e la Commissione europea ha versato l'ultima rata del PNRR (se ne parla più sotto). Sullo sfondo c'è l'attacco degli Stati Uniti a Cuba.
+Tre i temi di giornata: la manovra all'ultimo passaggio, la crisi di Cuba che divide maggioranza e opposizione, il gas di nuovo in rialzo.
 
-### Manovra in Senato, domani il voto finale
-La legge di bilancio per il 2027 è attesa in aula al Senato oggi alle 15, con l'approvazione definitiva prevista domani, martedì 29. Il governo dovrebbe porre la fiducia, cioè legare la propria sopravvivenza al voto, e le circa 1.200 proposte di modifica delle opposizioni non saranno esaminate. Il PD la chiama «manovra della resa», Angelo Bonelli di AVS «rapina sociale»; per il M5S non risponde ai bisogni degli italiani.
+### Manovra, il governo pone la fiducia: domani il voto finale
+Il governo ha posto la fiducia sulla legge di bilancio in Senato. Martedì 29 le dichiarazioni di voto cominciano alle 11, in diretta tv, e dalle 12.30 circa i senatori voteranno per appello nominale. La Camera ha già approvato il testo il 22 dicembre, e il Senato non lo modifica.
 
-**Perché conta:** il testo deve passare senza modifiche entro il 31 dicembre. Altrimenti scatterebbe l'esercizio provvisorio, un regime che limita la spesa mese per mese.
+La maggioranza rivendica le misure per il ceto medio e le famiglie. Il centrosinistra ha ripresentato 18 proposte di modifica comuni, su pensioni, scuola e sanità, e contesta la fiducia: per il PD serve a coprire le divisioni nel centrodestra.
 
-**Da seguire:** il voto di domani e gli ordini del giorno della maggioranza (impegni politici non vincolanti) sui temi rimasti aperti, come l'idroelettrico.
+**Perché conta:** la fiducia lega la sorte del governo al testo e fa decadere gli emendamenti. La legge va approvata entro il 31 dicembre, altrimenti scatta l'esercizio provvisorio, cioè si può spendere solo con forti limiti. Il ministero dell'Economia indica l'inflazione come il principale rischio di breve periodo.
 
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/28/ripartono-i-lavori-in-commissione-al-senato-la-manovra-in-aula-alle-15_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html)*
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html)*
 
-### Cuba, Tajani chiede agli Stati Uniti di fermare l'escalation
-Il ministro degli Esteri Antonio Tajani ha invitato Washington a non aggravare la crisi, dicendo che non serve un'altra guerra dopo quelle in Medio Oriente e in Ucraina. Ha anche chiesto a Cuba di liberare i prigionieri politici.
+### Cuba, il governo chiede di fermarsi ma non condanna Washington
+Palazzo Chigi chiede di evitare «ulteriori azioni militari» e una pericolosa escalation. Aggiunge che l'Italia sostiene l'aspirazione dei cubani alla libertà e a una transizione democratica. Il ministro degli Esteri Antonio Tajani ha detto che non ci sono notizie preoccupanti sui circa 600 italiani sull'isola.
 
-**Perché conta:** l'Italia si muove in linea con Germania e Francia nel chiedere moderazione a un alleato.
+PD, M5S e Alleanza Verdi e Sinistra chiedono a Giorgia Meloni una condanna esplicita degli Stati Uniti. Ci sono state anche mobilitazioni in diverse città.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/italy-s-tajani-says-he-hopes-there-won-t-be-a-cuba-escalation), [Al Jazeera](https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba)*
+**Perché conta:** il governo deve tenere insieme il rapporto con Donald Trump e il richiamo al diritto internazionale.
 
-### Spread a 107 punti, Milano in lieve rialzo
-A metà seduta lo spread, la differenza di rendimento tra titoli di Stato decennali italiani e tedeschi, era a 107,1 punti, dopo un'apertura a 105,6. Il BTP rendeva il 4,33%, contro il 4,72% del titolo francese. Piazza Affari saliva dello 0,3%, in una giornata di pochi scambi.
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-per-cuba-si-rispetti-il-diritto-internazionale-evitare-lescalation_c7652dba-7837-4c32-802e-f72513026926.html), [AGI](https://www.agi.it/politica/news/2026-12-28/cuba-opposizioni-meloni-condanna-trump-40703971/), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/attacco-cuba-mobilitazioni-tutta-italia-difesa-dell-isola-AJ7icEzC)*
 
-**Perché conta:** oggi i mercati chiedono all'Italia un interesse più basso di quello che chiedono alla Francia.
+### Spread stabile, ma il gas torna a salire
+Lo spread, cioè la differenza di rendimento tra i titoli di Stato decennali italiani e tedeschi, ha chiuso a 105,8 punti. Il rendimento del BTP è sceso al 4,31%. In Borsa il Ftse Mib ha guadagnato lo 0,40%, a 51.396 punti, con Leonardo in testa (+1,71%).
 
-**Impatto sui mercati:** bene Stellantis (+1,4%), Leonardo (+1,35%) ed Eni (+0,95%). Prysmian ha annunciato l'acquisto delle attività nella fibra ottica dell'olandese TKH, per un valore d'impresa di 225 milioni.
+**Impatto sui mercati:** il gas sul mercato di Amsterdam, riferimento europeo, ha superato i 66 euro al megawattora (+4,3%), tra la crisi di Cuba e le previsioni di freddo. Se il rialzo durasse, peserebbe su bollette e inflazione.
 
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-europa-cauta-con-londra-chiusa-e-future-in-rosso-milano-03_7b6ea9b4-0315-4da3-b5a5-e22eb31d2a23.html), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/28/prysmian-rileva-la-fibra-ottica-di-tkh-valore-dimpresa-225-milioni_1bfb5615-3328-48cd-94f3-1eb0f56f9d89.html)*
-
-### Migranti e reati, il bilancio del Viminale
-Secondo il ministro dell'Interno Matteo Piantedosi, nel 2026 gli sbarchi sono calati del 53% rispetto al 2025 (80% da quando si è insediato il governo) e i reati del 6,3%. I rimpatri di persone considerate pericolose sarebbero stati oltre 9mila. Sono dati presentati dal governo.
-
-*Fonti: [Il Sole 24 Ore](https://www.ilsole24ore.com/art/piantedosi-con-governo-meloni-sbarchi-crollati-dell-80percento-AJNOpDyC)*
+*Fonti: [ANSA, spread](https://www.ansa.it/sito/notizie/economia/2026/12/28/lo-spread-tra-btp-e-bund-chiude-stabile-a-1058-punti-base_efac50a6-0fe8-478a-801a-885819d58750.html), [ANSA, Borsa](https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-milano-chiude-a-040-con-leonardo-in-testa_84ff878a-1004-4493-be7c-759dfb1dfbdb.html), [ANSA, gas](https://www.ansa.it/sito/notizie/topnews/2026/12/28/il-prezzo-del-gas-conferma-corsa-sopra-i-66-euro-al-megawattora_ba1ec811-3a8e-462b-a7d0-ffd0c239ca54.html)*
 
 ## European Union
 
-### Attacco a Cuba: capitali critiche o caute, istituzioni UE in silenzio
-Oggi gli Stati Uniti hanno colpito una struttura militare e un cantiere navale all'Avana, sostenendo di aver distrutto siti di droni e missili che li minacciavano. Per il presidente francese Emmanuel Macron l'attacco viola il diritto internazionale. Il governo tedesco dice di non aver visto prove sufficienti a giustificarlo. Nelle notizie disponibili non risulta ancora una posizione ufficiale delle istituzioni europee, e la capogruppo dei socialisti al Parlamento europeo, Iratxe García Pérez, chiede una condanna netta.
+### Cuba, ora le istituzioni europee parlano
+Dopo il silenzio delle prime ore, i vertici dell'Unione hanno preso posizione. La presidente della Commissione Ursula von der Leyen chiede «massima moderazione» e rispetto del diritto internazionale e della Carta dell'ONU. Il presidente del Consiglio europeo António Costa invita a fermare l'escalation.
 
-**Perché conta:** l'attacco arriva dopo mesi di pressioni americane, compreso un blocco delle forniture di carburante. Mette l'UE davanti a una scelta scomoda tra difesa del diritto internazionale e rapporto con Washington.
+La più netta è Kaja Kallas, che guida la politica estera dell'Unione: l'uso della forza solleva «seri interrogativi» sulla sua base legale. Ha chiesto anche la liberazione dei prigionieri politici cubani.
 
-**Impatto sui mercati:** a metà giornata il gas ad Amsterdam, riferimento europeo, saliva del 3% a 65,75 euro al megawattora. Il dollaro guadagnava lo 0,3% sull'euro.
+Le capitali usano toni diversi. Il Belgio definisce i raid contrari al diritto internazionale. Il presidente francese Emmanuel Macron dice che un intervento militare non porta mai il cambiamento che solo i popoli possono ottenere. La Germania si aspetta spiegazioni da Washington.
 
-*Fonti: [Al Jazeera](https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba), [Euronews](https://www.euronews.com/2026/12/28/international-condemnation-of-trumps-attack-on-cuba-grows-as-eu-stays-silent), [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-europa-cauta-con-londra-chiusa-e-future-in-rosso-milano-03_7b6ea9b4-0315-4da3-b5a5-e22eb31d2a23.html)*
+**Perché conta:** l'Europa difende in Ucraina il principio che i confini e la sovranità non si violano con la forza. Criticare un alleato su questo terreno è delicato, ma tacere esporrebbe l'Unione all'accusa di usare due pesi e due misure.
 
-### Fico da Putin contro lo stop al gas russo
-Il premier slovacco Robert Fico ha incontrato oggi Vladimir Putin a Mosca. Ha definito sbagliata la decisione europea di chiudere le importazioni di gas russo, che la Slovacchia contesta in tribunale, e ha criticato le sanzioni. Non sono stati annunciati nuovi accordi di fornitura.
+**Da seguire:** la riunione del Consiglio di Sicurezza dell'ONU chiesta da Russia e Cina.
 
-**Perché conta:** le visite di leader dell'UE al Cremlino sono rare dall'invasione dell'Ucraina. Secondo l'opposizione slovacca, per Fico è il quinto incontro con Putin da allora.
+*Fonti: [Al Jazeera](https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba), [Handelsblatt](https://www.handelsblatt.com/politik/international/kuba-krise-un-sicherheitsrat-setzt-sondersitzung-zu-kuba-an/100280528.html)*
 
-**Da seguire:** il ricorso slovacco e la scadenza del 2027 per lo stop al gas.
+### Da venerdì la Lituania guida il Consiglio UE
+Il 1° gennaio la Lituania assume la presidenza di turno del Consiglio dell'Unione, l'istituzione che riunisce i ministri dei 27 governi. L'incarico dura sei mesi.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/putin-and-slovakia-s-fico-meet-in-moscow-in-rare-eu-leader-visit), [Euronews](https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow)*
-
-### Le merci cinesi non sono più così a buon mercato
-Secondo il Financial Times, i prezzi delle merci che l'eurozona importa dalla Cina crescono da quattro mesi a un ritmo annuo di circa il 10%.
-
-**Perché conta:** per anni i prodotti cinesi economici hanno aiutato a contenere l'inflazione. Se questo effetto si esaurisce, il lavoro della Banca centrale europea (BCE) diventa più difficile e le famiglie pagano di più.
-
-*Fonti: [FT](https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54?syn-25a6b1a6=1)*
+**Perché conta:** chi presiede organizza le riunioni, decide in buona parte quali dossier far avanzare e cerca i compromessi. La Lituania confina con la Bielorussia e con l'exclave russa di Kaliningrad: è probabile che sicurezza e Ucraina abbiano molto spazio.
 
 ## Italy in the EU & PNRR
 
-Il fatto del giorno è la chiusura dei pagamenti del PNRR, il piano italiano finanziato dal fondo europeo per la ripresa dopo la pandemia. Non sono emerse oggi nuove decisioni europee sui conti pubblici italiani o sulle procedure di infrazione.
+### Conti pubblici, resta aperto il capitolo deficit
+Chiusi gli incassi del PNRR, il dossier più delicato tra Roma e Bruxelles è la procedura per disavanzo eccessivo, aperta nel 2024. Scatta quando il deficit, cioè la differenza annua tra spese ed entrate dello Stato, supera il 3% del PIL. Nel 2025 l'Italia si è fermata al 3,1%.
 
-### Arrivata l'ultima rata: l'Italia ha incassato tutto
-La Commissione ha versato 28,4 miliardi di euro, decima e ultima rata. L'Italia ha così ricevuto il 100% dei 194,4 miliardi assegnati. Il vicepresidente della Commissione Raffaele Fitto parla di «un percorso importante per il Paese», il ministro Tommaso Foti di «risultato storico».
+**Per l'Europa e l'Italia:** l'uscita dalla procedura darebbe al governo più margini, per esempio sulle spese per la difesa.
 
-**Perché conta:** finisce la principale fonte straordinaria di finanziamento degli investimenti degli ultimi anni. Ora bisogna completare i progetti ancora in corso e far funzionare opere e riforme senza nuove rate europee.
+**Da seguire:** i dati definitivi sul 2026, in primavera, su cui la Commissione potrà fare la sua valutazione.
 
-**Per l'Europa e l'Italia:** oggi Bruxelles ha pagato in tutto 33 miliardi a Italia, Romania e Slovacchia. A livello europeo risultano erogati 567,6 miliardi su 573, oltre il 99%.
-
-*Fonti: [Il Sole 24 Ore](https://www.ilsole24ore.com/art/all-italia-l-ultima-rata-pnrr-fitto-un-percorso-importante-il-paese-foti-risultato-storico-AJKjbmyC)*
+Su Cuba, intanto, Roma si colloca tra le capitali prudenti: chiede di fermare le azioni militari, senza definirle illegali come fa il Belgio.
 
 ### PNRR tracker
+La Commissione ha versato i 28,4 miliardi della decima e ultima rata: l'Italia ha ricevuto tutti i 194,4 miliardi assegnati. Nella stessa giornata Bruxelles ha pagato 33 miliardi a Italia, Romania e Slovacchia. In tutta l'UE è stato erogato oltre il 99% dei fondi (567,6 miliardi su 573).
 
 | Voce | Stato | Prossimo passo |
 |---|---|---|
-| Decima rata (28,4 miliardi) | Pagata il 28 dicembre | Nessuno: è l'ultima |
-| Totale ricevuto | 194,4 miliardi, il 100% | Rendere conto dell'uso dei fondi |
-| Obiettivi dell'ultima rata (156) | Riconosciuti raggiunti | Consolidare gli investimenti e le riforme |
-| Progetti ancora in corso | Da completare, secondo Foti | Monitorare tempi e spesa |
+| Decima rata (28,4 miliardi) | Pagata | Nessuno |
+| Totale Italia (194,4 miliardi) | Incassato al 100% | Far rendere gli investimenti |
+| Opere non ancora concluse | In corso | Completamento |
+| Risparmi sulla spesa | In fase di accertamento | Quantificazione |
+
+*Fonti: [Il Sole 24 Ore](https://www.ilsole24ore.com/art/all-italia-l-ultima-rata-pnrr-fitto-un-percorso-importante-il-paese-foti-risultato-storico-AJKjbmyC), [FASI](https://fasi.eu/it/articoli/novita/24079-pagamento-pnrr-rata.html)*
 
 ## Across Europe
 
-### Germania
-Al 3 dicembre il governo aveva autorizzato esportazioni di armi per 20,71 miliardi di euro nel 2026, un record: il precedente, nel 2024, era di 13,4 miliardi. Il primo destinatario è l'Ucraina (6,23 miliardi). Critiche arrivano anche dalla SPD, che è al governo. Intanto ricercatori di sicurezza hanno mostrato come si potrebbero rubare identità attraverso d-you, il portafoglio digitale pubblico che il ministro Wildberger vuole comunque lanciare il 2 gennaio.
+### Finlandia: Putin ammette che il missile era russo
+In una telefonata con il presidente finlandese Alexander Stubb, Vladimir Putin ha riconosciuto che il missile da crociera abbattuto in Finlandia il 23 dicembre era russo. Secondo Putin era diretto in Ucraina e ha deviato per un guasto tecnico: è la versione di Mosca.
 
-*Fonti: [Handelsblatt](https://www.handelsblatt.com/politik/deutschland/waffenlieferungen-sprunghafter-anstieg-der-ruestungsexporte-auf-rekordhoehe/100280498.html), [Handelsblatt](https://www.handelsblatt.com/politik/deutschland/d-you-it-experten-stehlen-digitale-identitaeten-ueber-bundes-wallet/100272069.html)*
+**Perché conta:** il missile è penetrato a fondo nello spazio aereo di un Paese della NATO. L'*Economist* lo legge, insieme a un'esplosione in Serbia, come parte di una possibile ritorsione russa nella «zona grigia», cioè con azioni ostili sotto la soglia della guerra aperta. È un'interpretazione, non un fatto accertato.
 
-### Francia
-Il bilancio 2027 è stato approvato il 18 dicembre, dopo il ricorso all'articolo 49.3, che permette di far passare un testo senza voto se il governo non viene sfiduciato. L'obiettivo è un deficit al 5% del PIL, ma la Commissione europea prevede il 5,4%. I mercati restano cauti: il decennale francese rende oggi il 4,72%. Sul fronte informatico, Mistral, la principale startup francese di AI, ha reso noto un attacco subìto a novembre.
+*Fonti: [Financial Times](https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault), [The Economist](https://www.economist.com/europe/2026/12/28/as-russia-gets-desperate-the-grey-zone-gets-nastier)*
 
-*Fonti: [EU Insider](https://euinsider.eu/news/france-adopts-2027-budget-lecornu-deficit-2026), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says)*
+### Serbia: il nuovo presidente e il nodo dell'esplosione
+Radomir Saičić, sostenuto dal movimento studentesco, ha vinto le presidenziali con l'83,7% secondo i dati preliminari dell'istituto CRTA. Von der Leyen si è congratulata. L'affluenza è stata più bassa del 2022, e il partito del presidente uscente Aleksandar Vučić non aveva presentato né appoggiato candidati.
 
-### Spagna
-L'attacco a Cuba divide la politica nel passaggio di governo dopo le elezioni vinte dalla destra. L'esecutivo uscente parla di grave violazione del diritto internazionale, mentre il leader di Vox, Santiago Abascal, approva i raid.
+**Da seguire:** l'indagine sull'esplosione del 12 dicembre in un sito di munizioni a Barič, con almeno 20 morti. Saičić ha detto che è troppo presto per accusare la Russia.
+
+*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cw2447qzr0vro), [Euronews](https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al), [US News/Reuters](https://www.usnews.com/news/world/articles/2026-12-25/exclusive-serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-to-blame-russia)*
+
+### Spagna: la destra prepara il governo
+Dopo la vittoria elettorale della destra, il nuovo Parlamento si è insediato il 23 dicembre. Il Partito Popolare e Vox, di estrema destra, si sono accordati per guidare le due camere, ma restano distanze su immigrazione e rapporti con l'UE.
+
+**Da seguire:** le consultazioni del re, attese in questi giorni, prima di indicare un candidato premier.
+
+*Fonti: [Euronews](https://www.euronews.com/2026/12/23/spains-new-parliament-opens-amid-talks-on-right-wing-coalition)*
+
+### Germania: sussidi congelati fino al 2028
+Le associazioni sociali attaccano il disegno di legge, approvato dal governo prima di Natale, che blocca fino al 30 giugno 2028 gli importi della *Grundsicherung*, il sostegno ai redditi più bassi. Per un adulto solo restano 563 euro al mese.
+
+**Perché conta:** con prezzi in aumento, un importo fermo significa meno potere d'acquisto. Secondo i critici crescerà la povertà.
+
+*Fonti: [Handelsblatt](https://www.handelsblatt.com/politik/deutschland/hilfen-fuer-arme-sozialverbaende-kritisieren-nullrunden-bei-der-grundsicherung/100280645.html)*
+
+### Regno Unito e Norvegia: distanze da Washington
+Londra precisa di non aver partecipato all'operazione a Cuba e richiama il rispetto del diritto internazionale. La Norvegia va oltre: per il ministro degli Esteri Espen Barth Eide l'attacco non è conforme al diritto internazionale.
 
 *Fonti: [Al Jazeera](https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba)*
-
-### Polonia e Moldova
-Un attacco informatico del 23-24 dicembre blocca ancora molti servizi del comune di Cracovia, tra cui certificati, pagamenti e app per parcheggi e trasporti. Non c'è un responsabile identificato e si indaga su un possibile furto di dati. Polonia e Moldova hanno anche segnalato la caduta di droni sul proprio territorio.
-
-*Fonti: [The Record](https://therecord.media/krakow-poland-cyberattack-outages), [FT](https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1)*
-
-### Finlandia
-La polizia ha confermato che l'oggetto abbattuto il 23 dicembre era un missile da crociera russo Kh-101. Il presidente Alexander Stubb giudica l'episodio molto grave, ma non vede motivi per pensare a un attacco deliberato contro la Finlandia. Helsinki ha convocato l'ambasciatore russo.
-
-**Perché conta:** mostra che la guerra in Ucraina può sconfinare anche in un Paese della NATO lontano dal fronte.
-
-*Fonti: [Kyiv Independent](https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/)*
-
-### Serbia
-Radomir Saičić, professore di chimica di 65 anni sostenuto dal movimento degli studenti, ha vinto le presidenziali con l'84,7% secondo i dati quasi definitivi. L'affluenza è stata però intorno al 33%, anche perché il partito di Aleksandar Vučić non ha presentato candidati. Vučić si è congratulato, ma mette in dubbio la legittimità del voto.
-
-**Perché conta:** dopo la vittoria degli studenti alle parlamentari di ottobre (140 seggi su 250), si chiude il lungo dominio di Vučić sulle principali istituzioni. Per l'Italia è un passaggio da seguire nei Balcani, dove la candidatura serba all'UE è ferma da anni.
-
-> **Contesto — Da dove nasce il movimento:** le proteste sono cominciate nel 2024, dopo il crollo di una pensilina ferroviaria che uccise 16 persone. Da richiesta di giustizia contro la corruzione sono diventate una forza politica.
-
-*Fonti: [Al Jazeera](https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president), [RTÉ](https://www.rte.ie/news/world/2026/1228/1604147-serbian-presidential-election/), [TRT World](https://www.trtworld.com/article/e54ecfdac2a9)*
 
 # Great Powers
 
 ## United States
 
-La giornata è dominata dall'attacco americano contro Cuba. Sul fronte economico il contesto resta il rialzo dei tassi deciso il 9 dicembre dalla Federal Reserve (Fed), la banca centrale: ora sono al 4-4,25%, con un voto di 12 a 0 e un'inflazione definita ancora elevata.
+Gli sviluppi della giornata riguardano le reazioni all'attacco contro Cuba, in Congresso, all'ONU e sui mercati.
 
-### Gli Stati Uniti bombardano un cantiere navale all'Avana
-Lunedì caccia F-35 hanno colpito una struttura militare e un cantiere navale nel porto dell'Avana. Secondo l'amministrazione, lì si costruivano e testavano droni d'attacco. Trump ha minacciato un'azione «molto più potente» se Cuba reagirà. L'Avana parla di un attacco «limitato ma del tutto ingiustificato».
+### Cuba, l'attacco diventa un caso al Congresso e all'ONU
+Trump dice che l'obiettivo militare «è stato raggiunto» e avverte L'Avana di non reagire. I leader democratici di Camera e Senato, Hakeem Jeffries e Chuck Schumer, annunciano risoluzioni per limitare l'uso della forza, e anche il deputato repubblicano Thomas Massie ricorda che il Congresso non ha autorizzato l'operazione. Domani alle 16 italiane si riunisce il Consiglio di Sicurezza dell'ONU, chiesto da Cuba, Russia e Cina.
 
-**Perché conta:** è una forte escalation della campagna per indebolire, e forse rovesciare, il governo comunista. I democratici contestano la legalità del raid, deciso senza il voto del Congresso, e dal 3 gennaio controlleranno entrambe le camere. Cina, Brasile e Sudafrica hanno condannato l'attacco. Il Sudafrica chiede una riunione all'ONU.
+**Perché conta:** restano contestati due punti. Il direttore dell'intelligence nazionale sostiene che il programma cubano di droni fosse stato segnalato prima dell'attacco, mentre l'ex generale Wesley Clark non vede una «minaccia imminente». Trump afferma inoltre di aver parlato con il governo cubano poche ore prima, ma l'ambasciatore di Cuba all'ONU smentisce.
 
-**Per l'Europa e l'Italia:** il governo tedesco chiede diplomazia e de-escalation.
+**Per l'Europa e l'Italia:** la riunione costringerà i Paesi europei a esporsi di più, dopo i primi inviti alla moderazione.
 
-**Impatto sui mercati:** prima dell'apertura di Wall Street i future sull'indice S&P 500 perdevano lo 0,6%, anche per la nuova stretta sui chip verso la Cina. Il dollaro sale e calano le attività dei Paesi emergenti.
+**Impatto sui mercati:** Wall Street ha chiuso in calo, per Cuba e per la stretta sui chip. Sono scesi molto anche i futures (contratti a consegna futura) su soia e cereali, per il timore di ritorsioni commerciali.
 
-**Da seguire:** la risposta cubana e l'audizione al Senato del segretario alla Difesa Pete Hegseth, attesa a gennaio.
+**Da seguire:** il dibattito all'ONU e i voti sulle risoluzioni.
 
-*Fonti: [Breaking Defense](https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes/), [FT](https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower), [Handelsblatt](https://www.handelsblatt.com/politik/international/usa-kubas-praesident-haelt-us-angriff-fuer-voellig-ungerechtfertigt/29669594.html)*
+*Fonti: [France 24](https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces), [Yahoo News](https://www.yahoo.com/news/politics/articles/trumps-strikes-cuba-draw-reproach-141310026.html), [Defense One](https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/cuba-s-un-ambassador-denies-trump-s-claim-of-pre-strike-talks), [Handelsblatt](https://www.handelsblatt.com/politik/international/kuba-krise-un-sicherheitsrat-setzt-sondersitzung-zu-kuba-an/100280528.html)*
 
-> **Contesto — Perché Cuba:** l'isola è sotto embargo americano dagli anni Sessanta, e negli ultimi mesi Washington ha intensificato le sanzioni. Trump aveva più volte indicato Cuba come prossimo obiettivo dopo l'Iran, bombardato insieme a Israele a fine febbraio.
-
-### Trump vuole vietare le rimesse verso la Somalia
-Il presidente ha detto che firmerà un ordine esecutivo per bloccare i soldi che gli emigrati somali mandano a casa dagli Stati Uniti.
-
-**Perché conta:** la Somalia riceve circa 2 miliardi di dollari l'anno di rimesse dall'estero, da tutta la sua diaspora.
-
-**Da seguire:** il testo dell'ordine e gli eventuali ricorsi.
-
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cqm223kp3py8o)*
+> **Contesto — i poteri di guerra:** la War Powers Resolution del 1973 impone al presidente di informare il Congresso entro 48 ore dall'uso della forza e, in linea generale, di chiudere le ostilità dopo 60 giorni senza autorizzazione. Il Congresso può tentare di fermarlo prima, ma il presidente può opporre il veto, superabile solo con i due terzi dei voti.
 
 ## China
 
-### La stretta americana sui chip diventa legge, e la tregua commerciale è a rischio
-Trump ha annunciato che non firmerà la legge sui controlli alle esportazioni, che giudica «cattiva e pericolosa», ma nemmeno metterà il veto. In precedenza aveva detto che l'avrebbe firmata. Il testo, approvato dalla Camera per 331 a 0, entrerà in vigore il 1° gennaio.
+Pechino affronta insieme lo scontro tecnologico con Washington e un'economia che dipende molto dalle esportazioni.
 
-**Perché conta:** mantiene per almeno 18 mesi il divieto di vendere alla Cina i chip Nvidia più avanzati per l'intelligenza artificiale, impone di tracciarli e tocca anche le esportazioni di macchinari da parte degli alleati. Pechino aveva promesso «risolute contromisure». Secondo Il Sole 24 Ore, la Casa Bianca ha avvertito i repubblicani che la stretta renderebbe «inevitabile» un attacco cinese a Taiwan: è un argomento politico, non un fatto accertato.
+### Chip, Pechino promette ritorsioni
+Il ministero degli Esteri cinese ha ribadito che risponderà con «contromisure» se la nuova legge americana sarà applicata. La norma, che Trump lascerà entrare in vigore a inizio gennaio senza firmarla, impone di tracciare i chip per l'intelligenza artificiale e limita le vendite di macchinari per produrli, coinvolgendo anche gli alleati degli Stati Uniti. La Cina ha anche definito l'attacco a Cuba una grave violazione del diritto internazionale.
 
-**Per l'Europa e l'Italia:** il punto sensibile è ASML, l'azienda olandese che domina le macchine per stampare i chip.
+**Perché conta:** secondo l'Economist, Pechino ostenta indifferenza, ma le minacce rivelano preoccupazione. Tra le sue leve ci sono gli acquisti di prodotti agricoli americani e il dominio sulle terre rare, metalli essenziali per l'industria.
 
-**Impatto sui mercati:** i future sui cereali sono crollati per il timore di ritorsioni cinesi sugli acquisti agricoli. Lunedì mattina Hong Kong perdeva l'1,54%.
+**Per l'Europa e l'Italia:** le regole sui macchinari possono toccare fornitori europei. Eventuali restrizioni cinesi sulle materie prime colpirebbero anche le industrie del continente.
 
-**Da seguire:** le contromisure di Pechino, anche sulle terre rare (metalli essenziali per l'elettronica). La tregua commerciale era stata appena prorogata al 10 luglio.
+**Da seguire:** quali contromisure sceglierà Pechino e se toccheranno la tregua commerciale.
 
-*Fonti: [FT](https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/trump-non-firma-stretta-chip-ci-danneggia-la-cina-AJdLumyC), [Al Jazeera](https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill), [Japan Times](https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/)*
+*Fonti: [The Economist](https://www.economist.com/china/2026/12/28/china-scoffs-at-americas-new-chip-controls), [Japan Times](https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs)*
 
-Intanto Singapore ha incriminato la società cloud Megaspeed, sospettata di aver aiutato a contrabbandare chip Nvidia in Cina. È il primo Paese ad aprire un procedimento penale contro l'azienda ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges)).
+### Taiwan contesta le parole di Trump
+Criticando la legge, Trump ha scritto che quasi tutti i chip sono prodotti «in Cina (Taiwan!)». Taipei ha risposto che «Taiwan è Taiwan». Secondo il Wall Street Journal, il presidente avrebbe anche detto in privato ai repubblicani che negare i chip a Pechino renderebbe «inevitabile» un'invasione: è un'indiscrezione, non una dichiarazione pubblica.
 
-### Rallentano gli utili dell'industria cinese
-A novembre gli utili industriali sono cresciuti del 4,9% annuo, contro il 20,1% di ottobre. Da gennaio il rialzo è del 14,8%, trainato soprattutto dall'elettronica.
+**Perché conta:** gli Stati Uniti sono il principale sostenitore militare dell'isola, che la Cina rivendica. Ogni ambiguità della Casa Bianca pesa.
 
-**Perché conta:** la ripresa è squilibrata. Pechino sta frenando la spesa in infrastrutture e l'economia dipende molto dalle esportazioni.
+*Fonti: [Hong Kong Free Press](https://hongkongfp.com/2026/12/28/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/)*
 
-**Per l'Europa e l'Italia:** i prezzi delle merci cinesi importate nell'eurozona salgono da quattro mesi a un ritmo annuo di circa il 10%. Rischia di ridursi l'effetto calmante sull'inflazione dei prodotti a basso costo.
+### Meno spesa in infrastrutture
+Secondo il Financial Times, la Cina sta frenando la grande spesa in infrastrutture, mentre la crescita si appoggia molto sull'export.
 
-*Fonti: [Free Malaysia Today](https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november), [FT sulle infrastrutture](https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1), [FT sui prezzi](https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54?syn-25a6b1a6=1)*
+**Perché conta:** se gli investimenti interni rallentano, Pechino ha ancora più bisogno di vendere all'estero, Europa compresa.
+
+*Fonti: [FT](https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1)*
 
 ## Russia & Ukraine
 
-### Finita la tregua di Natale, ripartono i bombardamenti
-La Russia ha ripreso a colpire soprattutto centrali termiche e sottostazioni elettriche. Lunedì sono morte almeno quattro persone, tre a Zaporizhzhia e una a Zhytomyr, e parti di Kiev sono senza corrente. Mosca dice di aver abbattuto quasi 200 droni ucraini nella notte.
+La novità principale è diplomatica e riguarda la Finlandia. Sui negoziati per un cessate il fuoco non abbiamo invece trovato sviluppi verificati nelle ultime 24 ore.
 
-**Perché conta:** il presidente ucraino Volodymyr Zelensky avverte che la Russia prepara un nuovo attacco massiccio in settimana. Il Cremlino conferma però la pausa di Capodanno, mediata dagli Stati Uniti, a cui dovrebbe seguirne un'altra per il Natale ortodosso, dal 6 gennaio. Sul Natale appena passato le due parti si accusano a vicenda di violazioni.
+### Putin ammette: il missile sulla Finlandia era russo
+In una telefonata chiesta da lui, Putin ha riconosciuto al presidente finlandese Alexander Stubb che il missile da crociera Kh-101 abbattuto il 23 dicembre nel centro del Paese era russo. Ha parlato di un guasto tecnico e, secondo Stubb, si è scusato. Ha ammesso anche una breve violazione dello spazio aereo da parte di un aereo da trasporto russo il 25.
 
-**Da seguire:** se la tregua di Capodanno, di 48 ore, comincerà e reggerà.
+**Perché conta:** è un'ammissione rara, per un missile armato entrato in profondità in un Paese NATO. Stubb attribuisce a Mosca la piena responsabilità.
 
-*Fonti: [Japan Times](https://www.japantimes.co.jp/news/2026/12/28/world/russia-ukraine-resume-attacks/), [Handelsblatt](https://www.handelsblatt.com/politik/international/ukraine-russland-will-an-neujahrs-waffenruhe-festhalten/27982126.html), [Kyiv Post](https://www.kyivpost.com/post/94109)*
+**Per l'Europa e l'Italia:** il caso riguarda la difesa aerea di tutto il fianco orientale dell'Alleanza, alla cui sicurezza contribuisce anche l'Italia.
 
-Sul piano militare, Zelensky ha celebrato un attacco in Russia condotto solo con missili balistici e da crociera di produzione ucraina. Secondo il presidente, Kiev ha così raggiunto l'obiettivo di usare i propri missili balistici entro l'anno ([BBC](https://www.bbc.co.uk/news/articles/cx2447z85m8do)).
+**Da seguire:** le prossime mosse di Helsinki, da decidere nelle prossime settimane con UE e NATO, e l'indagine promessa da Mosca.
 
-### Il premier slovacco Fico va da Putin
-Robert Fico ha incontrato lunedì Vladimir Putin a Mosca. Ha detto che l'Unione Europea ha bisogno della Russia e ha respinto l'idea di una nuova «cortina di ferro». Putin spera che la visita aiuti a ricucire i rapporti con i Paesi europei.
+*Fonti: [Kyiv Independent](https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault), [FT](https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1)*
 
-**Perché conta:** le visite di leader dell'UE a Mosca sono rare dall'invasione del 2022. La Slovacchia fa parte sia dell'UE sia della NATO, e la missione mostra una crepa nella linea europea.
+### Il rischio della «zona grigia»
+L'Economist legge il missile in Finlandia e un'esplosione in Serbia come possibili ritorsioni di una Russia sempre più in difficoltà per l'Ucraina. È un'interpretazione, non un fatto accertato, e Mosca parla di incidente nel caso finlandese.
 
-**Da seguire:** le reazioni di Bruxelles.
+**Perché conta:** la «zona grigia» comprende sabotaggi e intimidazioni che restano sotto la soglia della guerra aperta ed è difficile attribuire con certezza.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/putin-and-slovakia-s-fico-meet-in-moscow-in-rare-eu-leader-visit), [Handelsblatt](https://www.handelsblatt.com/politik/international/ukraine-russland-will-an-neujahrs-waffenruhe-festhalten/27982126.html)*
+*Fonti: [The Economist](https://www.economist.com/europe/2026/12/28/as-russia-gets-desperate-the-grey-zone-gets-nastier)*
 
-### La guerra sconfina in Finlandia, Polonia e Moldova
-Il 23 dicembre la Finlandia ha abbattuto un oggetto che, secondo il presidente Alexander Stubb, era molto probabilmente un missile da crociera russo Kh-101 carico di esplosivo. Successivamente Polonia e Moldova hanno segnalato droni precipitati sul loro territorio.
+### Kiev punta sui propri missili
+Sul piano militare, Zelensky rivendica un attacco a un impianto elettronico nella regione russa di Bryansk condotto solo con armi ucraine, compresi i missili balistici Sapsan e FP-7. Il Kyiv Independent non ha potuto verificarne i risultati.
 
-**Perché conta:** Stubb ritiene che non ci siano elementi per parlare di un atto deliberato contro la Finlandia. Il rischio di incidenti che coinvolgano la NATO però cresce.
+**Perché conta:** i missili nazionali riducono la dipendenza dalle forniture e dai permessi degli alleati. I balistici, molto veloci, sono più difficili da intercettare.
 
-**Per l'Europa e l'Italia:** si rafforza il tema della difesa aerea sul fianco est dell'Alleanza, di cui l'Italia fa parte.
-
-*Fonti: [FT](https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1), [Al Jazeera](https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile)*
+*Fonti: [Kyiv Independent](https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/), [BBC](https://www.bbc.co.uk/news/articles/cx2447z85m8do)*
 
 # World Regions
 
 ## Middle East & Gulf
 
-Con l'attenzione di Washington su Cuba, restano aperti i due fronti principali della regione: lo stallo con l'Iran e la crisi in Libano.
+Si apre il fronte tra Arabia Saudita e Houthi, mentre a Gaza si continua a morire nonostante il cessate il fuoco.
 
-### L'Iran respinge la proposta americana di colloqui diretti
-Il portavoce del ministero degli Esteri iraniano, Esmaeil Baghaei, ha detto oggi che Teheran non negozierà finché gli Stati Uniti non toglieranno le sanzioni e il blocco navale. La proposta americana escludeva entrambi i punti. Intanto continuano gli attacchi alle petroliere, anche se secondo Bloomberg il greggio del Golfo continua ad arrivare sui mercati.
+### Gli Houthi colpiscono Gedda
+Secondo la coalizione a guida saudita, domenica gli Houthi hanno colpito un trasformatore in una sottostazione elettrica di Gedda. Il giorno prima un missile diretto su Riad era stato intercettato, ma i detriti hanno ucciso due stranieri e ferito 24 persone. La coalizione dice anche di aver preso di mira quattro navi che rifornivano i ribelli, e gli Houthi invitano gli armatori a lasciare i porti sauditi sul Mar Rosso.
 
-**Perché conta:** dopo la guerra iniziata a fine febbraio da Stati Uniti e Israele, il nodo resta lo stretto di Hormuz, passaggio decisivo per petrolio e gas del Golfo.
+**Perché conta:** gli Houthi, milizia yemenita alleata dell'Iran, da settembre hanno conquistato gran parte della costa dello Yemen sul Mar Rosso. Con lo stretto di Hormuz a rischio, quel mare è lo sbocco alternativo per il petrolio saudita.
 
-**Per l'Europa e l'Italia:** l'energia resta esposta. In Germania, scrive Handelsblatt, nel 2026 il consumo di prodotti petroliferi è sceso dell'11%.
+**Per l'Europa e l'Italia:** dal Mar Rosso passa la rotta di Suez, essenziale per i porti italiani e per le forniture di energia.
 
-**Impatto sui mercati:** stamattina il petrolio americano WTI ha superato gli 81 dollari e il gas ad Amsterdam è salito fino al 2,8%. ANSA collega il rialzo soprattutto all'attacco a Cuba.
+**Da seguire:** eventuali attacchi a terminali petroliferi o navi commerciali.
 
-*Fonti: [Reuters/Investing.com](https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/28/petrolio-in-rialzo-e-scatto-del-gas-dopo-lattacco-usa-a-cuba_3b937d25-2a4a-4ad6-8db9-f31c227a40db.html), [Handelsblatt](https://www.handelsblatt.com/unternehmen/energie/energie-iran-krieg-bremst-oel-und-gasverbrauch-in-deutschland/100273113.html)*
+*Fonti: [Gulf News](https://gulfnews.com/world/gulf/saudi/saudi-arabia-intercepts-houthi-drones-after-jeddah-power-station-attack-1.500797764), [gCaptain](https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis), [House of Commons Library](https://commonslibrary.parliament.uk/research-briefings/cbp-10427/)*
 
-### Beirut, esplosioni e proteste di Hezbollah
-Sabato Israele ha ucciso il capo militare di Hezbollah, il movimento armato sciita sostenuto dall'Iran. Lo stesso giorno le proteste dei suoi sostenitori hanno fermato i voli all'aeroporto di Beirut. Stanotte tre esplosioni nella periferia sud non hanno causato vittime: Hezbollah parla di un incendio in una fabbrica di scarpe, Israele nega di aver colpito.
+### Gaza, ospedali senza generatori
+Secondo il ministero della Sanità di Gaza, controllato da Hamas, i morti dall'inizio della guerra sono arrivati a 75.000. La mancanza di carburante ha fermato i generatori di due ospedali. Fuoco israeliano e raid hanno causato altre vittime e feriti.
 
-**Perché conta:** il governo di Nawaf Salam, sotto pressione di Israele e Stati Uniti, si è impegnato a disarmare Hezbollah, che si oppone.
+**Perché conta:** la tregua mediata dagli Stati Uniti nell'ottobre 2025 non ha fermato le violenze, soprattutto lungo la «linea gialla» che delimita la zona controllata da Israele.
 
-**Per l'Europa e l'Italia:** il 31 dicembre scade il mandato di UNIFIL, la missione ONU nel sud del Libano a cui l'Italia contribuisce in modo rilevante. Nel 2027 è previsto il ritiro.
+*Fonti: [Al Jazeera](https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail)*
 
-**Da seguire:** le nuove proteste e i blocchi stradali annunciati a Beirut.
+### Libano, Hezbollah sospende il blocco dell'aeroporto
+Dopo l'uccisione del suo capo militare, Hezbollah ha annunciato la sospensione del presidio che bloccava le strade per l'aeroporto di Beirut e aveva fermato i voli.
 
-*Fonti: [Al Jazeera](https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs), [The National](https://www.thenationalnews.com/news/mena/2026/12/28/beirut-prepares-for-renewed-hezbollah-protests-after-turbulent-weekend/)*
+**Da seguire:** il 31 dicembre scade il mandato di UNIFIL, la missione ONU a cui partecipa l'Italia.
+
+*Fonti: [NPR](https://npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon)*
 
 ## Indo-Pacific
 
-### Chip per l'AI: Trump lascia passare la stretta, Taiwan al centro
-Trump ha annunciato che non firmerà la legge che limita l'accesso della Cina ai chip avanzati per l'AI, ma la lascerà entrare in vigore. Il Congresso l'ha approvata senza opposizione. Impone di tracciare i chip contro il contrabbando e limita anche le vendite alla Cina di macchinari per produrli da parte dei Paesi alleati. La Casa Bianca aveva avvertito i repubblicani che la stretta renderebbe "inevitabile" un attacco cinese a Taiwan.
+### Giappone, si dimette un altro ministro di Takaichi
+Il ministro dell'Istruzione Yoshihiro Seki ha lasciato l'incarico lunedì per uno scandalo sui finanziamenti politici. Aveva ammesso altri eventi di raccolta fondi, con ospiti aziendali che pagavano fino a 90.000 yen a testa. È il secondo ministro a uscire dal governo di Sanae Takaichi.
 
-**Perché conta:** Taiwan produce gran parte dei chip più avanzati del mondo. Pechino aveva già promesso "contromisure risolute".
+**Perché conta:** Seki aveva superato una mozione di censura non vincolante al Senato, ma le nuove ammissioni hanno reso difficile restare. Per la premier è un colpo politico, in un Paese centrale per gli equilibri con la Cina.
 
-**Per l'Europa e l'Italia:** i limiti sui macchinari toccano da vicino i fornitori alleati, a partire dall'industria europea dei semiconduttori.
+**Da seguire:** la scelta del successore e le reazioni dell'opposizione.
 
-**Impatto sui mercati:** Tokyo ha chiuso a -0,49%, con vendite su tecnologia e AI. Hong Kong, a seduta ancora aperta, perdeva l'1,54%.
+*Fonti: [Japan Times](https://japantimes.co.jp/news/2026/12/28/japan/politics/education-minister-seki-resigns), [Nikkei Asia](https://asia.nikkei.com/politics/japan-education-minister-resigns-second-to-quit-takaichi-cabinet)*
 
-**Da seguire:** la risposta di Pechino.
+### Chip, la stretta americana pesa anche sugli alleati
+La legge che Trump lascerà entrare in vigore impone di tracciare i chip per evitare il contrabbando. Prevede anche limiti più severi per le esportazioni in Cina di macchinari per produrre chip da parte degli alleati degli Stati Uniti.
 
-*Fonti: [Japan Times](https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/casa-bianca-stretta-export-chip-inevitabile-attacco-cina-taiwan-AJwroOyC), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-asia-debole-future-contrastati-dopo-lattacco-usa-a-cuba_d0a88e65-5618-41a4-b6b6-c41aecdaa70d.html)*
+**Perché conta:** le regole di Washington toccano così aziende di Paesi terzi, compresi i fornitori asiatici di macchinari.
 
-### Singapore incrimina Megaspeed
-La città-Stato ha avviato la prima azione penale contro Megaspeed International, società di cloud computing sospettata di aver aiutato a far arrivare in Cina chip Nvidia soggetti a restrizioni. Secondo Il Sole 24 Ore le accuse riguardano reati finanziari.
+**Per l'Europa e l'Italia:** il vincolo riguarda potenzialmente anche l'industria europea dei semiconduttori.
 
-**Perché conta:** il Sud-est asiatico è considerato una possibile via di aggiramento dei divieti americani. Singapore mostra di voler intervenire.
+**Impatto sui mercati:** Tokyo ha chiuso in calo dello 0,49%, con vendite su tecnologia e AI. Lo yen ha perso terreno su dollaro ed euro.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges), [FT](https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/singapore-indagine-megaspeed-avrebbe-aiutato-societa-cinesi-chip-nvidia-AJ3HvlyC)*
+**Da seguire:** le contromisure promesse da Pechino.
 
-### India, il calo dell'oro pesa sulle famiglie
-Il crollo del prezzo dell'oro sta costringendo milioni di indiani a fornire nuove garanzie o rimborsi sui prestiti assicurati dai loro gioielli, un mercato da 100 miliardi di dollari. A novembre, inoltre, la produzione industriale è cresciuta al ritmo più lento da oltre un anno, anche per i giorni festivi.
+*Fonti: [Japan Times](https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-di-tokyo-chiusura-in-ribasso-049_9cda6e74-cd97-47c9-bb8f-0b5e1336c831.html)*
 
-**Perché conta:** è un doppio segnale di fragilità per i consumi e la manifattura della grande economia asiatica.
+### India, arresti per l'attacco informatico a una banca
+La polizia ha arrestato una coppia per un attacco contro la Bank of Maharashtra, istituto pubblico. È uno di diversi incidenti che hanno colpito di recente le banche indiane.
 
-*Fonti: [FT](https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/india-s-factory-output-growth-hits-over-one-year-low-in-november)*
+**Perché conta:** l'India ha digitalizzato rapidamente i pagamenti, e la sicurezza del sistema è messa alla prova.
+
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/india-police-arrest-shruti-mayur-bafna-banks-maharashtra-cyberattacks)*
+
+**Sullo sfondo, la Corea del Nord:** la scorsa settimana Kim Jong Un ha detto di aver rafforzato la posizione nucleare del Paese. Non ha citato direttamente gli Stati Uniti, nonostante Trump speri di incontrarlo nel 2027 ([Japan Times](https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/politics/kim-jong-un-nuclear-trump/)).
 
 ## BRICS+ & Global South
 
-### Cuba, i BRICS condannano gli Stati Uniti
-La Cina ha chiesto a Washington di fermare le operazioni militari. Il Brasile ha condannato gli attacchi "nei termini più forti". Il Sudafrica ha parlato di "atto di aggressione" contrario alla Carta dell'ONU e ha chiesto una riunione delle Nazioni Unite.
+### Cuba, Russia e Cina portano il caso all'ONU
+Mosca e Pechino hanno chiesto una riunione del Consiglio di Sicurezza delle Nazioni Unite sull'attacco americano a Cuba. Lo ha reso noto il portavoce della missione russa all'ONU.
 
-**Perché conta:** Cuba è dal 2025 un "Paese partner" dei BRICS, il gruppo delle grandi economie emergenti nato con Brasile, Russia, India e Cina e poi allargato. La crisi mette alla prova la capacità del blocco di andare oltre le dichiarazioni.
+**Perché conta:** Cuba è dal 2025 un «Paese partner» dei BRICS, il gruppo delle grandi economie emergenti: un gradino sotto i membri a pieno titolo. Il Consiglio può dare visibilità alle critiche, ma gli Stati Uniti hanno il diritto di veto e possono bloccare qualsiasi risoluzione.
 
-**Impatto sui mercati:** azioni e altri titoli dei Paesi emergenti sono scesi e il dollaro si è rafforzato, per l'effetto combinato dell'attacco e della stretta sui chip.
+**Per l'Europa e l'Italia:** i Paesi europei presenti in Consiglio dovranno prendere posizione, stretti tra il rapporto con Washington e la difesa del diritto internazionale.
 
-**Da seguire:** la richiesta di riunione all'ONU. Dal 1° gennaio, inoltre, la presidenza dei BRICS passa dall'India alla Cina.
+**Da seguire:** la data della riunione e la linea di Brasile e India. Il 1° gennaio la presidenza di turno dei BRICS passa dall'India alla Cina, che avrà più spazio per orientare l'agenda del gruppo.
 
-*Fonti: [Bloomberg sulla Cina](https://www.bloomberg.com/news/articles/2026-12-28/china-slams-us-for-violating-cuba-s-sovereignty-with-airstrikes), [Bloomberg sul Sudafrica](https://www.bloomberg.com/news/articles/2026-12-28/south-africa-condemns-us-attack-on-cuba-calls-for-un-meeting), [France 24](https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces), [Bloomberg sui mercati](https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower)*
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/28/mosca-russia-e-cina-chiedono-riunione-consiglio-sicurezza-onu-su-attacco-usa_5c9bd7bd-4916-4249-a09d-e107e4a10736.html)*
+
+Sul fronte economico, nelle ultime 24 ore non sono emerse novità rilevanti su de-dollarizzazione (la riduzione dell'uso del dollaro negli scambi) o sulla Nuova Banca di Sviluppo, l'istituto finanziario dei BRICS.
 
 ## Africa
 
-### Sudan ed Etiopia, rischio di allargamento della guerra
-Il Sudan ha richiamato il suo ambasciatore in Etiopia e chiuso il valico di Gallabat. Accusa Addis Abeba di aver appoggiato un attacco delle RSF (Forze di supporto rapido, i paramilitari in guerra con l'esercito dal 2023) e sostiene che vi abbiano partecipato aerei etiopi. L'Etiopia respinge le accuse e chiede un cessate il fuoco. Le affermazioni sugli aerei non sono verificate in modo indipendente.
+### Sud Sudan, parte la campagna per il primo voto nazionale
+Il presidente Salva Kiir ha aperto lunedì la campagna per le elezioni di febbraio, le prime nazionali dall'indipendenza del 2011. La commissione elettorale ha approvato in via provvisoria nove candidati e ne ha respinti altri nove. Non c'è Riek Machar, storico rivale di Kiir.
 
-**Perché conta:** uno scontro diretto trasformerebbe una guerra civile in un conflitto tra Stati nel Corno d'Africa. Arabia Saudita, Egitto, Qatar e Turchia si sono detti preoccupati.
+**Perché conta:** la rivalità tra i due è stata al centro della guerra civile scoppiata nel 2013. Un voto senza Machar rischia di riaccendere le violenze.
 
-**Per l'Europa e l'Italia:** la regione si affaccia sul Mar Rosso ed è un'area di origine e transito di migranti.
+**Da seguire:** la lista definitiva dei candidati il 18 gennaio e il voto, fissato all'11 febbraio.
 
-**Da seguire:** le mosse militari al confine; Khartoum rivendica il diritto all'autodifesa.
+*Fonti: [Reuters via US News](https://www.usnews.com/news/world/articles/2026-12-28/president-kiir-launches-campaign-in-south-sudans-first-national-election)*
 
-*Fonti: [The Defense Post](https://thedefensepost.com/2026/12/28/sudan-recalls-ethiopia-ambassador/), [BBC](https://www.bbc.co.uk/news/articles/crwyywj9gn5lo), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/sudan-recalls-its-ambassador-to-ethiopia-after-border-airstrike)*
+### Sudan, si combatte nel Nilo Azzurro
+L'esercito sudanese dice di aver distrutto domenica un radar nella regione del Nilo Azzurro, al confine con l'Etiopia. Qui affronta le RSF, le milizie paramilitari ribelli, e i loro alleati. Secondo l'agenzia ONU per le migrazioni, da gennaio oltre 250.000 persone sono state sfollate nella regione.
 
-### Somalia e Senegal
-Trump dice di voler vietare con un ordine esecutivo l'invio di denaro dagli Stati Uniti alla Somalia. Il Paese riceve circa 2 miliardi di dollari l'anno dai somali all'estero, da tutto il mondo: un sostegno vitale per molte famiglie.
+**Perché conta:** Khartoum accusa l'Etiopia di aiutare le RSF, e Addis Abeba a sua volta accusa il Sudan di sostenere gruppi armati etiopi. L'Unione Europea ha chiesto all'Etiopia di fermare gli attacchi lanciati dal suo territorio.
 
-In Senegal il ministro delle Finanze ha chiesto di rimandare in commissione la riforma fiscale, per evitare una probabile bocciatura in Parlamento.
+**Per l'Europa e l'Italia:** un conflitto più largo nel Corno d'Africa potrebbe aumentare gli sfollati e le partenze verso nord.
 
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cqm223kp3py8o), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/senegal-sends-tax-plan-back-for-review-after-committee-rejection)*
+*Fonti: [Business Upturn](https://businessupturn.com/world/sudan-army-targets-radar-in-blue-nile-as-battle-for-control-of-the-skies-intensifies/), [IntelliNews](https://www.intellinews.com/sudan-ethiopia-edge-towards-proxy-war-that-could-pull-in-egypt-eritrea-gulf-states/)*
 
 ## Latin America
 
-### Gli Stati Uniti bombardano L'Avana
-Nelle prime ore di oggi caccia F-35 americani hanno colpito un cantiere navale militare all'Avana. Il governo cubano riferisce di un ferito. Trump parla di attacco "di precisione" e avverte che a una ritorsione seguirebbe un colpo molto più duro. Il presidente Miguel Díaz-Canel definisce l'attacco del tutto ingiustificato, ma dice di voler evitare un'escalation.
+### Cuba rompe le relazioni con gli Stati Uniti
+Dopo il bombardamento, L'Avana ha annunciato la rottura dei rapporti diplomatici con Washington. Il presidente Miguel Díaz-Canel ha definito l'attacco «limitato ma del tutto ingiustificato», ha parlato di almeno un ferito e ha negato che Cuba abbia armi offensive contro gli Stati Uniti. Il governo avverte che risponderà con forza a nuovi raid, mentre Trump ha detto: «Non abbiamo finito».
 
-**Perché conta:** è il passaggio dalla pressione economica, con sanzioni e blocco del carburante, all'uso della forza. Arriva dopo l'intervento americano in Venezuela, in cui morirono 32 militari e agenti cubani.
+**Perché conta:** si chiude il canale ufficiale tra i due Paesi proprio mentre Washington chiede negoziati e minaccia altri attacchi.
 
-**Per l'Europa e l'Italia:** Italia, Germania e Francia hanno chiesto moderazione. Il ministro degli Esteri Antonio Tajani ha auspicato che non ci sia un'escalation.
+**Per l'Europa e l'Italia:** secondo Fiavet, associazione delle agenzie di viaggio, il turismo a Cuba è crollato del 90%. Dall'Italia partono circa 20.000 persone l'anno.
 
-**Impatto sui mercati:** dollaro in rialzo, oro in calo e Borse europee caute. Milano nel primo pomeriggio guadagnava lo 0,3%, con Londra chiusa per festività.
+**Da seguire:** eventuali nuovi raid e contatti tra le parti.
 
-**Da seguire:** l'eventuale risposta cubana e nuove mosse militari americane.
+*Fonti: [Axios](https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response), [CBS News](https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/), [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/28/il-turismo-a-cuba-crollato-del-90-20mila-lanno-dallitalia_4d921a09-cc20-4d52-8081-eaf5c5e742bf.html)*
 
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo), [Al Jazeera](https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/italy-s-tajani-says-he-hopes-there-won-t-be-a-cuba-escalation), [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-europa-cauta-con-londra-chiusa-e-future-in-rosso-milano-03_7b6ea9b4-0315-4da3-b5a5-e22eb31d2a23.html)*
+### Brasile, il debito può arrivare al 92% del PIL
+Il Tesoro brasiliano prevede che il debito pubblico lordo raggiunga il 92% del PIL alla fine del quarto mandato di Lula, anche rispettando gli obiettivi di bilancio.
 
-> **Contesto — Stati Uniti e Cuba:** i due Paesi sono in conflitto dalla rivoluzione castrista del 1959, e l'embargo americano dura da oltre sessant'anni. Nel 2026, dopo il Venezuela e l'Iran, Trump ha indicato più volte Cuba come possibile obiettivo successivo.
+**Perché conta:** è un livello alto per un'economia emergente, e mostra quanto sarà difficile il lavoro del nuovo ministro delle Finanze.
+
+**Impatto sui mercati:** sono esposti il real e i titoli di Stato brasiliani, sensibili ai dubbi sui conti.
+
+**Da seguire:** le prime mosse del nuovo ministro su spesa ed entrate.
+
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term)*
 
 # Security, Technology & Space
 
 ## Defence & Security
 
-### Gli Stati Uniti bombardano Cuba
-Nella notte gli Stati Uniti hanno colpito con caccia F-35 un cantiere navale militare nel porto dell'Avana. Secondo funzionari americani, sono stati centrati quattro magazzini con droni aerei e subacquei. Il presidente cubano Miguel Díaz-Canel parla di un ferito, nega di avere armi offensive e avverte che risponderà con forza a nuove aggressioni.
+Il raid americano su Cuba e un missile russo finito in Finlandia dominano la giornata. In entrambi i casi il rischio è che una crisi si allarghi.
 
-Donald Trump ha minacciato un attacco «molto più potente» se Cuba farà mosse offensive. Due funzionari statunitensi dicono però che per ora non sono previsti altri raid. Cina e Brasile hanno condannato l'operazione; Italia, Francia e Germania hanno chiesto moderazione.
+### Cuba: il Pentagono spiega il raid, l'Avana contesta la versione americana
+Secondo il generale Dan Caine, capo di stato maggiore congiunto, quattro caccia F-35A hanno colpito l'obiettivo all'1:57 di Washington (le 7:57 in Italia), con il supporto di aerei cisterna e da ricognizione. Nessuno ha sparato contro le forze americane, che restano in volo con altri caccia, pronte a intervenire.
 
-**Perché conta:** è il secondo intervento militare americano in America Latina quest'anno, dopo la cattura del venezuelano Nicolás Maduro a gennaio. Alcuni parlamentari Democratici contestano la legalità del raid, fatto senza l'autorizzazione del Congresso.
+Cuba parla di un ferito e di un piccolo incendio, e nega di avere armi pensate per attaccare gli Stati Uniti. Il suo ambasciatore all'ONU smentisce anche i colloqui che Trump dice di aver avuto con l'Avana prima dell'attacco.
 
-**Per l'Europa e l'Italia:** il ministro degli Esteri Antonio Tajani ha detto di sperare che non ci sia un'escalation.
+**Perché conta:** Washington giustifica il raid con la minaccia di un programma di droni. Il generale in pensione Wesley Clark, ex capo del comando americano per l'America Latina, sostiene invece che non ci fosse un pericolo imminente.
 
-**Impatto sui mercati:** a metà seduta salivano i titoli della difesa (Rheinmetall +2,7%, Leonardo +1,35%, Thales +1,13%). Il gas guadagnava circa il 3%, a 65,75 euro al megawattora, e il dollaro lo 0,3% sull'euro.
+**Da seguire:** un'eventuale risposta cubana e il dibattito nel Congresso americano.
 
-**Da seguire:** la reazione cubana e il nuovo Congresso, che si insedia il 3 gennaio.
+*Fonti: [Defense News](https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/), [Local10](https://www.local10.com/news/world/2026/12/28/us-military-strikes-in-cuba-here-is-official-operational-timeline/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/cuba-s-un-ambassador-denies-trump-s-claim-of-pre-strike-talks)*
 
-*Fonti: [Al Jazeera](https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba), [Breaking Defense](https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes/), [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-europa-cauta-con-londra-chiusa-e-future-in-rosso-milano-03_7b6ea9b4-0315-4da3-b5a5-e22eb31d2a23.html)*
+### Putin ammette: il missile abbattuto in Finlandia era russo
+In una telefonata con il presidente finlandese Alexander Stubb, Putin ha riconosciuto che il missile da crociera entrato in Finlandia il 23 dicembre era russo. Ha parlato di guasto tecnico e promesso un'indagine. Stubb ha chiesto una ricostruzione completa.
 
-> **Contesto — la pressione sull'Avana:** il raid arriva dopo mesi di sanzioni e restrizioni energetiche che hanno bloccato quasi tutte le importazioni di petrolio dell'isola. È l'attacco americano più diretto contro Cuba dallo sbarco fallito della Baia dei Porci, nel 1961.
+**Perché conta:** era un Kh-101, un missile a lungo raggio che la Russia usa contro l'Ucraina, e aveva una testata esplosiva. La Finlandia è nella NATO dal 2023. L'Economist lo collega, insieme a un'esplosione in Serbia, a possibili ritorsioni russe: è una lettura giornalistica, non un fatto accertato.
 
-### La guerra in Ucraina sconfina, Kiev usa i suoi missili balistici
-Il 27 dicembre un drone, ritenuto russo, è esploso nel nord della Moldavia, a circa 250 metri da una casa. Un altro drone russo era caduto poco prima in Polonia. Il 23 dicembre la Finlandia aveva abbattuto quello che ritiene un missile da crociera russo.
+*Fonti: [Kyiv Independent](https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault), [The Economist](https://www.economist.com/europe/2026/12/28/as-russia-gets-desperate-the-grey-zone-gets-nastier)*
 
-Volodymyr Zelensky ha annunciato un attacco in Russia condotto solo con missili balistici e da crociera ucraini. In Ucraina i raid russi hanno ucciso almeno 10 persone in 24 ore.
+### Kiev colpisce con missili propri
+Zelensky ha rivendicato un attacco condotto solo con missili balistici e da crociera ucraini. Kiev dice anche di aver colpito nella notte lo stabilimento aeronautico di Smolensk, in Russia; i danni sono ancora da valutare.
 
-**Perché conta:** i missili balistici sono molto veloci e difficili da intercettare. Produrli in casa rende Kiev meno dipendente dai permessi degli alleati.
+**Perché conta:** produrre in casa missili a lungo raggio riduce la dipendenza dalle forniture e dai permessi degli alleati.
 
-**Per l'Europa e l'Italia:** gli sconfinamenti toccano Paesi dell'Unione e della NATO. La Polonia prevede una zona di divieto di volo al confine ucraino entro l'inizio del 2027.
+*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cx2447z85m8do), [Kyiv Independent](https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president)*
 
-*Fonti: [Kyiv Independent](https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/), [BBC](https://www.bbc.co.uk/news/articles/cx2447z85m8do), [FT](https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1)*
+### Pentagono, gara contro i droni a reazione
+Gli Stati Uniti offrono fino a 300.000 dollari per intercettori economici contro droni a reazione, come le versioni più veloci degli Shahed iraniani (500-600 km/h). Le proposte si presentano entro il 22 gennaio. È una minaccia che riguarda anche le difese aeree europee.
 
-### Libano, ucciso il capo militare di Hezbollah
-Il gruppo sciita libanese ha confermato domenica la morte del suo comandante militare, Bilal Abu Issa, colpito sabato da un raid israeliano.
-
-**Da seguire:** un'eventuale risposta di Hezbollah e le tensioni interne sul disarmo della sua ala militare. L'Italia ha un interesse diretto nella stabilità del Libano, dove da anni schiera soldati.
-
-*Fonti: [Axios](https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander)*
+*Fonti: [Defense News](https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/)*
 
 ## Cyber & Information Warfare
 
-### Attacco informatico paralizza i servizi di Cracovia
-Un attacco del 23-24 dicembre ha bloccato gran parte dei servizi digitali del comune di Cracovia, seconda città polacca: certificati, pagamenti, email, parcheggi e abbonamenti ai trasporti. Il municipio ha scollegato i sistemi da internet e non esclude un furto di dati personali. Non ci sono responsabili identificati.
+### Attacco a Springer Nature, ferme centinaia di riviste scientifiche
+L'editore di *Nature* ha rilevato un attacco informatico il 24 dicembre e ha spento diversi sistemi. Sono bloccati l'accesso a molti articoli e il portale per inviare e revisionare le ricerche. L'azienda dice che non ci sono prove di alterazioni ai dati scientifici. Il responsabile non è noto.
 
-**Perché conta:** di recente sono state attaccate anche altre organizzazioni polacche, tra cui il gestore della rete elettrica e il gruppo energetico Orlen. Non è chiaro se i casi siano collegati.
+**Perché conta:** il gruppo pubblicherebbe oltre il 13% degli articoli scientifici mondiali. Il blocco può toccare anche università e ricercatori italiani.
 
-*Fonti: [The Record](https://therecord.media/krakow-poland-cyberattack-outages)*
+**Da seguire:** il ripristino graduale, annunciato a partire da questa settimana.
 
-### Germania, falle nel portafoglio digitale prima del lancio
-Al congresso del Chaos Computer Club, storica associazione di hacker tedeschi, alcuni ricercatori hanno mostrato come rubare un'identità attraverso «d-you», il portafoglio digitale dello Stato. In un test, una finta app di scommesse copiava i dati durante la verifica dell'età. Il ministro del Digitale Karsten Wildberger conferma il lancio il 2 gennaio.
+*Fonti: [The Record](https://therecord.media/cyberattack-disrupts-access-to-science-journals)*
 
-**Per l'Europa e l'Italia:** l'Unione punta sui portafogli di identità digitale in tutti gli Stati membri, quindi il tema della sicurezza riguarda anche l'Italia.
+### Coinbase, sottratti circa 84 milioni di dollari a Natale
+La maggiore piattaforma americana di criptovalute ha confermato il furto di fondi propri, sfruttando un errore nella gestione dei depositi. Dice che i conti dei clienti non sono stati toccati. La cifra viene dalle analisi di esperti esterni.
 
-*Fonti: [Handelsblatt](https://www.handelsblatt.com/politik/deutschland/d-you-it-experten-stehlen-digitale-identitaeten-ueber-bundes-wallet/100272069.html)*
+**Perché conta:** secondo la società di analisi Chainalysis, nel 2026 alle aziende cripto sono stati rubati oltre 10 miliardi di dollari, quasi 8 dei quali da hacker legati alla Corea del Nord. Per il caso Coinbase non c'è però alcuna attribuzione.
 
-### Mistral conferma un'intrusione
-La società francese di intelligenza artificiale ha detto che a novembre un «incidente di sicurezza» ha colpito alcune sue *sandbox*, cioè ambienti isolati usati per provare il software. È una delle aziende su cui l'Europa punta per non dipendere dai fornitori americani.
+*Fonti: [The Record](https://therecord.media/coinbase-crypto-theft-cyberattack)*
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says)*
+**In breve**
+- Ad Amburgo un intruso ha inviato falsi allarmi a 5.144 indirizzi, invitando a lasciare il grande raduno hacker del Chaos Computer Club ([The Record](https://therecord.media/cyberattack-targets-hamburg-hacker-conference)).
+- Electrolux avverte che in Australia i dati delle carte di credito dei clienti online potrebbero essere stati raccolti per quasi quattro mesi ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/electrolux-cyberattack-may-have-exposed-australian-customer-data)).
 
 ## Fact Check
 
-### «Un video mostra una grande protesta all'Avana che chiede a Trump di liberare Cuba»
+### «Questi video mostrano le bombe americane su Cuba»
 **Verdetto:** Falso.
 
-**Cosa è vero:** il filmato, circolato sui social, è generato con l'intelligenza artificiale. Il sito spagnolo di verifica Newtral ha individuato errori visivi, confermati da strumenti di rilevamento.
+**Come stanno le cose:** il raid c'è stato, ma alcuni filmati molto condivisi non c'entrano. La strada in fiamme è lo schianto di un piccolo aereo a Filadelfia, nel gennaio 2025. Un video di missili in caduta circola almeno dall'ottobre 2024 e riguarda il conflitto tra Iran e Israele.
 
-**Perché conta:** immagini di questo tipo possono far credere che esista un sostegno popolare all'intervento americano. L'autore non è noto.
+**Perché conta:** nelle prime ore di una crisi le immagini vere scarseggiano, e quelle vecchie riempiono il vuoto.
 
-*Fonti: [Newtral](https://www.newtral.es/manifestacion-cuba-ia-trump/20261228/)*
+*Fonti: [Open, Filadelfia](https://www.open.online/2026/12/28/video-filadelfia-attacco-usa-cuba-fact-check/), [Open, missili](https://www.open.online/2026/12/28/video-attacco-usa-cuba-missili-iran-israele-fact-check/)*
 
-### «Cuba stava preparando droni d'attacco contro gli Stati Uniti»
-**Verdetto:** Non dimostrato.
+### «All'Avana suonano le sirene antiaeree e la gente scappa»
+**Verdetto:** Falso.
 
-**Cosa è vero:** lo sostiene il segretario alla Difesa Pete Hegseth, secondo cui Cuba comprava e testava di nascosto droni d'attacco. Non ha però presentato prove, e l'Avana nega. A maggio il sito Axios aveva riferito di informazioni riservate su oltre 300 droni acquistati da Cuba, ma possedere droni non dimostra l'intenzione di attaccare.
+**Come stanno le cose:** il video, diffuso il 26 dicembre, mostra il crollo di una facciata nel centro storico dell'Avana, avvenuto il giorno prima. La sirena è di un camion dei pompieri.
 
-**Perché conta:** è la giustificazione ufficiale del bombardamento.
+**Perché conta:** circolava mentre cresceva l'attesa di un attacco, e sembrava confermare un panico che quella scena non documentava.
 
-*Fonti: [Al Jazeera](https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba)*
+*Fonti: [Facta](https://www.facta.news/antibufale/panico-allavana-attacco-usa-cuba)*
 
-### «La stretta sui chip renderà inevitabile un attacco cinese a Taiwan»
-**Verdetto:** Non dimostrato.
+### «Zelensky ha comprato la casa di Weinstein a New York per 37 milioni»
+**Verdetto:** Falso.
 
-**Cosa è vero:** secondo Axios, che cita fonti anonime, è l'avvertimento della Casa Bianca ai Repubblicani del Congresso. Non sono stati resi noti elementi a sostegno. La Cina ha minacciato ritorsioni, ma questo non prova che un attacco sia inevitabile.
+**Come stanno le cose:** la notizia viene da un sito clone, page-six.us, che imita la testata di gossip Page Six ed è stato registrato il 14 dicembre. La casa era stata venduta nel 2018, per circa 25,6 milioni di dollari, a una società senza legami noti con Zelensky.
 
-**Perché conta:** l'argomento serve a contrastare una legge che il governo non voleva.
+**Perché conta:** imitare un giornale vero serve a dare credibilità a un'accusa di corruzione, che può indebolire il sostegno all'Ucraina.
 
-*Fonti: [Il Sole 24 Ore](https://www.ilsole24ore.com/art/casa-bianca-stretta-export-chip-inevitabile-attacco-cina-taiwan-AJwroOyC)*
+*Fonti: [Open](https://www.open.online/2026/12/28/zelensky-casa-weinstein-page-six-fact-check/)*
 
 ## Technology & AI
 
-### Chip alla Cina, Trump non firma ma lascia passare la legge
-Domenica Trump ha detto che non firmerà la legge che limita l'accesso cinese ai chip per l'intelligenza artificiale, ma la lascerà entrare in vigore. L'ha definita «cattiva e pericolosa» per gli Stati Uniti, dopo aver detto giorni prima che l'avrebbe firmata. Il Congresso l'aveva approvata senza voti contrari (331 a 0 alla Camera e all'unanimità al Senato).
+### Chip per l'AI, la nuova legge americana agita i mercati
+Trump ha definito la legge «cattiva e pericolosa», ma la lascerà entrare in vigore senza firmarla. Il testo impone di tracciare i chip per l'intelligenza artificiale, per impedirne il contrabbando, e stringe i limiti sulle macchine per produrli, anche per le esportazioni degli alleati verso la Cina.
 
-La legge impone di tracciare i chip per impedirne il contrabbando. Punta anche a far applicare agli alleati restrizioni più severe sulle vendite alla Cina di macchinari per produrli.
+La novità della giornata è la reazione dei mercati: Wall Street ha aperto la settimana in calo e i futures sui cereali sono crollati, per il timore che Pechino colpisca le esportazioni agricole americane.
 
-**Perché conta:** la Cina ha minacciato ritorsioni, e la tregua commerciale tra le due potenze è a rischio.
+**Perché conta:** i chip avanzati sono il motore dell'AI, e Washington vuole conservare il vantaggio sulla Cina. Secondo l'Economist, Pechino ostenta disprezzo, ma le sue minacce di ritorsione tradiscono preoccupazione.
 
-**Per l'Europa e l'Italia:** il caso più delicato è l'olandese ASML, che produce le macchine indispensabili per i chip più avanzati. Sono coinvolti anche i fornitori europei della filiera.
+**Per l'Europa e l'Italia:** le regole sugli alleati possono pesare sull'industria europea delle macchine per chip, in particolare sull'olandese ASML. Una ritorsione cinese sulle materie prime critiche colpirebbe anche le filiere europee.
 
-**Impatto sui mercati:** a metà seduta Soitec perdeva l'1,45%, ASML l'1,3%, Technoprobe lo 0,3% e STMicroelectronics lo 0,25%. In calo anche i future sui cereali, per il timore che Pechino colpisca le esportazioni agricole americane.
+**Impatto sui mercati:** sotto pressione semiconduttori e cereali. In Europa il contraccolpo è stato limitato: il Dax tedesco ha chiuso in rialzo per la sesta seduta di fila.
 
-**Da seguire:** l'entrata in vigore, attesa nei primi giorni di gennaio, e la risposta cinese.
+**Da seguire:** le contromisure che la Cina ha promesso.
 
-*Fonti: [FT](https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1), [Japan Times](https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/grains-plunge-as-us-chip-curbs-risk-china-trade-retaliation), [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-europa-cauta-con-londra-chiusa-e-future-in-rosso-milano-03_7b6ea9b4-0315-4da3-b5a5-e22eb31d2a23.html)*
+*Fonti: [Japan Times](https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/), [FT](https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/grains-plunge-as-us-chip-curbs-risk-china-trade-retaliation), [The Economist](https://www.economist.com/china/2026/12/28/china-scoffs-at-americas-new-chip-controls), [Handelsblatt](https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-schliesst-erneut-im-plus/100280554.html)*
 
-> **Contesto — come si fermano i chip:** dal 2022 Washington limita le vendite alla Cina dei processori più potenti, con regole decise soprattutto dal governo. Scrivendole in una legge, il Congresso riduce lo spazio del presidente per allentarle in cambio di concessioni commerciali.
+> **Contesto — una legge senza firma:** negli Stati Uniti, se il presidente non firma e non mette il veto entro dieci giorni (domeniche escluse), mentre il Congresso è in sessione, il testo diventa comunque legge. Trump può così prendere le distanze senza scontrarsi con un Congresso che potrebbe superare un suo veto.
 
-### Singapore incrimina Megaspeed per i server Nvidia
-La procura di Singapore ha formulato due accuse contro Megaspeed, società di servizi cloud sospettata di aver aiutato a far arrivare in Cina chip Nvidia. Riguardano server del valore di quasi 162 milioni di dollari, che sarebbero stati ottenuti con la frode. Formalmente sono reati finanziari, non violazioni dei controlli sulle esportazioni. L'azienda in passato ha negato di aver violato le regole americane.
+### India, l'AI contro 50 milioni di cause arretrate
+I tribunali indiani hanno oltre 50 milioni di procedimenti pendenti. Strumenti come Adalat AI e Nyaay AI puntano ad alleggerire il lavoro e accelerare le sentenze.
 
-**Perché conta:** sono le prime accuse penali contro il gruppo. Il caso mostra che i chip vietati possono passare da Paesi terzi.
+**Perché conta:** è un banco di prova su larga scala per l'AI nella giustizia. L'Italia, che ha a sua volta processi lenti, ha interesse a capire che cosa funziona. L'AI Act europeo considera «ad alto rischio» diversi usi di questi sistemi nei tribunali.
 
-**Da seguire:** la prossima udienza, il 22 febbraio.
-
-*Fonti: [FT](https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/singapore-indagine-megaspeed-avrebbe-aiutato-societa-cinesi-chip-nvidia-AJ3HvlyC)*
+*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cj93rx4wy4dro)*
 
 ## Space
 
-### Stazione spaziale, installata la pompa di ricambio
-Domenica gli astronauti Anil Menon e Joshua Kutryk hanno montato una nuova pompa all'esterno della Stazione spaziale internazionale. Serve a riattivare uno dei due circuiti ad ammoniaca che raffreddano la stazione, fermo per un guasto. Un primo tentativo, la vigilia di Natale, si era bloccato su un raccordo che non si staccava.
+### Vega C porta in orbita sei satelliti radar italiani
+Il razzo Vega C, realizzato dall'italiana Avio, è partito il 28 dicembre alle 10:44 italiane da Kourou, nella Guyana francese. A bordo c'erano sei satelliti radar costruiti da Thales Alenia Space per la costellazione IRIDE.
 
-**Da seguire:** martedì 29 è prevista una terza passeggiata spaziale per collegare i tubi.
+**Perché conta:** IRIDE è il programma italiano di osservazione della Terra, finanziato con il PNRR e sviluppato con l'Agenzia spaziale europea e quella italiana. I satelliti radar «vedono» anche di notte e attraverso le nuvole, utile per frane, alluvioni e controllo del territorio.
 
-*Fonti: [NASA](https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/), [Spaceflight Now](https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/)*
+**Per l'Europa e l'Italia:** è un successo per l'industria nazionale e per l'accesso autonomo dell'Europa allo spazio. La serie radar dovrà arrivare a 12 satelliti.
 
-### Ericsson: per reggere a Starlink le telecom europee si uniscano
-Per Narvinger, capo della svedese Ericsson, sostiene che gli operatori europei dovrebbero fondersi per competere con rivali più grandi, di fronte alla minaccia di Starlink, la rete satellitare di Elon Musk.
+*Fonti: [Euronews](https://www.euronews.com/2026/12/28/italys-iride-constellation-adds-six-radar-satellites-launched-from-kourou)*
 
-**Per l'Europa e l'Italia:** il tema tocca il dibattito sulle fusioni tra operatori e l'autonomia europea nelle connessioni via satellite, a cui punta la costellazione dell'Unione IRIS².
+### Artemis III, il razzo va verso la rampa
+La NASA ha avviato il trasferimento in rampa di una versione parziale del razzo SLS, per una prova di rifornimento. Nel 2027 la missione dovrebbe portare quattro astronauti in orbita terrestre, per provare l'aggancio con i moduli lunari di SpaceX e Blue Origin.
 
-*Fonti: [FT](https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a)*
+**Perché conta:** è il passaggio necessario prima dell'allunaggio, previsto con Artemis IV nel 2028. Intanto gli Accordi Artemis, i principi guidati dagli Stati Uniti per l'esplorazione pacifica, sono arrivati a 79 Paesi, con 20 adesioni nel 2026. L'Italia è tra i fondatori.
 
-### Gli appuntamenti del 2027
-- **Artemis III (NASA):** quattro astronauti proveranno in orbita terrestre l'aggancio con i veicoli lunari di SpaceX e Blue Origin.
-- **Plato (Agenzia spaziale europea):** lancio previsto ad aprile per cercare pianeti rocciosi, con un contributo italiano alle ottiche.
-- **Chang'e-7 (Cina):** missione per cercare ghiaccio al polo sud della Luna.
-
-*Fonti: [MIT Technology Review](https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/)*
+*Fonti: [Space.com](https://space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live), [NASA](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/), [MIT Technology Review](https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/)*
 
 # Economy, Markets & Energy
 
 ## Global Economy & Central Banks
 
-L'anno si chiude con il denaro più caro. A dicembre le banche centrali di Stati Uniti, area euro e Giappone hanno tutte alzato i tassi, mentre lo shock energetico legato alla guerra con l'Iran tiene alta l'inflazione.
+A dicembre Fed, BCE e Banca del Giappone hanno alzato i tassi. La giornata di oggi ricorda che il denaro caro pesa soprattutto su chi ha molto debito.
 
-| Banca centrale | Ultima decisione | Tasso di riferimento |
-|---|---|---|
-| Federal Reserve (USA) | 9 dicembre, +0,25 | 4,00-4,25% |
-| BCE (area euro) | 17 dicembre, +0,25 | 2,75% (depositi) |
-| Bank of Japan | 18 dicembre, rialzo | 1,5% secondo ricostruzioni di mercato |
+### Stati Uniti, il rendimento a dieci anni resta sopra il 5%
+Il titolo di Stato americano a dieci anni rende il 5,04% e quello a due anni il 4,82%. Secondo le cronache di mercato, il Tesoro ha collocato 69 miliardi di dollari di titoli a due anni al 4,864%, il massimo da maggio 2024, con una domanda debole. Il 9 dicembre la Fed, la banca centrale americana, aveva alzato i tassi al 4-4,25%.
 
-### Fed, mercoledì i verbali: si cerca il ritmo dei prossimi rialzi
-Mercoledì 30 dicembre sono attesi i verbali della riunione del 9, chiusa con un voto di 12 a 0. Le previsioni mediane dei membri indicano tassi al 4,6% a fine 2027, contro il 4,1% di fine 2026. L'inflazione PCE, l'indice preferito dalla Fed, è stimata al 3,7% nel 2026 e al 2,4% nel 2027.
+**Perché conta:** il rendimento americano è il riferimento per il costo del denaro nel mondo. Se gli investitori chiedono di più agli Stati Uniti, tendono a chiedere di più anche ad altri governi, imprese e famiglie.
 
-**Perché conta:** quelle stime implicano altri rialzi l'anno prossimo, con un'economia che la Fed vede ancora forte (+2,5% nel 2027).
+**Da seguire:** mercoledì i verbali della Fed, cioè il resoconto della discussione interna sui tassi.
 
-**Per l'Europa e l'Italia:** tassi americani alti sostengono il dollaro. Per noi significa energia e materie prime, pagate in dollari, più costose.
+*Fonti: [Federal Reserve](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm), [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html)*
 
-**Da seguire:** quanti membri nei verbali chiedono di agire già a gennaio.
+### Brasile, il debito salirà anche rispettando gli obiettivi
+Il Tesoro brasiliano prevede che il debito pubblico lordo arrivi al 92% del PIL entro la fine del quarto mandato del presidente Lula. Succederebbe anche se il governo centrasse tutti i suoi obiettivi di bilancio.
 
-*Fonti: [Federal Reserve](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm), [proiezioni Fed](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm)*
+**Perché conta:** è la più grande economia dell'America Latina, e il problema finirà subito sul tavolo del nuovo ministro delle Finanze. Il real oggi ha perso lo 0,6% sul dollaro.
 
-### BCE: l'inflazione tornerà al 2% solo nel 2029
-Il tasso sui depositi, quello che la BCE paga alle banche e che guida il costo del credito, è al 2,75% dal 23 dicembre. Secondo le proiezioni dell'istituto, il caro energia spingerà i prezzi soprattutto nel 2027. La crescita è prevista all'1,4% l'anno tra 2027 e 2029.
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term)*
 
-**Per l'Europa e l'Italia:** mutui variabili e prestiti alle imprese restano sotto pressione.
+### Il calendario di fine anno
 
-*Fonti: [BCE, tassi](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html), [BCE, proiezioni](https://www.ecb.europa.eu/press/projections/html/index.en.html), [Bank of Japan](https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/index.htm)*
-
-### Manovra al Senato, corsa contro il tempo
-La legge di bilancio è in commissione al Senato, con voto atteso entro martedì 29. Le opposizioni hanno presentato 1.200 emendamenti, ma il testo è considerato blindato.
-
-**Perché conta:** va approvata entro il 31 dicembre per evitare l'esercizio provvisorio, cioè una gestione limitata della spesa.
-
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html)*
-
-### Asia: India in frenata, giovedì tocca alla Cina
-A novembre la produzione industriale indiana è cresciuta al ritmo più basso da oltre un anno, sotto tutte le stime degli economisti. Hanno pesato i giorni festivi e un confronto sfavorevole con l'anno prima. Giovedì 31 la Cina pubblica il PMI, un sondaggio tra le imprese: sopra 50 indica espansione, sotto 50 contrazione.
-
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/india-s-factory-output-growth-hits-over-one-year-low-in-november)*
+| Quando | Cosa |
+|---|---|
+| Martedì 29 | Voto del Senato sulla manovra |
+| Mercoledì 30 | Verbali della Fed |
+| Giovedì 31 | Indici PMI ufficiali in Cina (sondaggi tra le imprese sull'attività) |
+| In settimana | Produzione industriale e vendite al dettaglio in Giappone |
 
 ## Markets & Finance
 
-### Cuba e chip frenano i mercati, l'Europa tiene
-L'attacco americano a una struttura militare all'Avana e la stretta sui chip verso la Cina hanno colpito Asia e mercati emergenti. Seul ha perso il 2,05%, Tokyo lo 0,49% e Taiwan lo 0,45%, mentre Hong Kong in mattinata cedeva circa l'1,5%. Alle 13:43 italiane i future sull'S&P 500, che anticipano l'apertura di Wall Street, segnavano -0,6%.
+### Europa in rialzo, Wall Street in lieve calo
+Milano ha chiuso a +0,40% (51.396 punti), con Leonardo in testa e bene Amplifon e Technoprobe. Francoforte ha guadagnato lo 0,57% e Parigi lo 0,23%, mentre a New York l'S&P 500 ha perso lo 0,16% tra l'attacco a Cuba e i timori sui chip. Lo spread, cioè la differenza di rendimento tra BTP e Bund tedeschi a dieci anni, è stabile a 105,8 punti, con il BTP al 4,31%.
 
-In Europa, con Londra chiusa e scambi ridotti, alle 14:31 Milano saliva dello 0,3%, Francoforte dello 0,24% e Parigi dello 0,15%. Il dollaro guadagnava lo 0,3% sull'euro.
+**Perché conta:** la reazione è stata contenuta. Il VIX, che misura il nervosismo di Wall Street, è salito del 4% ma resta basso, a 15,4. Handelsblatt segnala che in Germania pochi investitori si stanno proteggendo da un eventuale ribasso, e questo potrebbe amplificare le cadute.
 
-**Perché conta:** nelle crisi gli investitori tendono a rifugiarsi nel dollaro e a vendere le attività più rischiose. L'oro, invece, scende: circa 3.607 dollari l'oncia (-0,86%) nella rilevazione delle 13:42 italiane.
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-milano-chiude-a-040-con-leonardo-in-testa_84ff878a-1004-4493-be7c-759dfb1dfbdb.html), [ANSA spread](https://www.ansa.it/sito/notizie/economia/2026/12/28/lo-spread-tra-btp-e-bund-chiude-stabile-a-1058-punti-base_efac50a6-0fe8-478a-801a-885819d58750.html), [Handelsblatt](https://www.handelsblatt.com/finanzen/anlagestrategie/trends/dax-die-weihnachtsrally-hat-die-marktstimmung-komplett-gedreht/100278383.html)*
 
-**Impatto sui mercati:** salgono difesa (Rheinmetall +2,7%, Leonardo +1,35%) ed energia (Eni +0,95%). Scendono i chip (ASML -1,3%, Soitec -1,45%).
+### Dollaro forte, oro e yen giù
+L'indice del dollaro sale dello 0,3% e servono 162,7 yen per un dollaro, nonostante il recente rialzo dei tassi giapponesi. L'oro scende dell'1,1% a 3.606 dollari l'oncia, anche in una giornata di guerra.
 
-**Da seguire:** l'apertura di Wall Street e la reazione cinese.
+**Perché conta:** l'oro non paga interessi, quindi diventa meno attraente quando le obbligazioni rendono molto.
 
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-europa-cauta-con-londra-chiusa-e-future-in-rosso-milano-03_7b6ea9b4-0315-4da3-b5a5-e22eb31d2a23.html), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower)*
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-europa-a-ranghi-ridotti-senza-londra-future-in-rosso-milano-03_d67539bc-152d-4f00-85e2-d6c27fcb3a2e.html)*
 
-### Spread a 107, la Francia paga più dell'Italia
-Il BTP a dieci anni rende il 4,33%, il Bund tedesco il 3,26% e il titolo francese il 4,72%. Lo spread, la differenza tra Italia e Germania, è di 107 punti (1,07 punti percentuali).
+### Criptovalute, furto a Coinbase e Strategy si ferma
+La piattaforma Coinbase ha confermato un incidente di sicurezza a Natale, con il furto di oltre 80 milioni di dollari in criptovalute. Strategy, la società con più bitcoin in portafoglio, ha interrotto gli acquisti dopo otto settimane e ha ricomprato proprie azioni privilegiate per 243 milioni. Le sue perdite non ancora realizzate sono circa 23 miliardi.
 
-**Per l'Europa e l'Italia:** il mercato oggi chiede alla Francia circa 0,4 punti in più che all'Italia per prestarle denaro.
+**Impatto sui mercati:** il bitcoin perde l'1,1%, a circa 48.700 dollari. Secondo Handelsblatt è la prima volta che chiude in perdita due anni di fila.
 
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-europa-cauta-con-londra-chiusa-e-future-in-rosso-milano-03_7b6ea9b4-0315-4da3-b5a5-e22eb31d2a23.html)*
-
-### Operazioni e tensioni
-- Prysmian ha rilevato le attività nella fibra ottica dell'olandese TKH.
-- In India il calo dell'oro sta costringendo milioni di debitori a versare nuove garanzie sui prestiti assicurati dal metallo, un mercato da 100 miliardi di dollari ([FT](https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1)).
+*Fonti: [The Record](https://therecord.media/coinbase-crypto-theft-cyberattack), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares), [Handelsblatt](https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-experten-blicken-skeptisch-auf-die-entwicklung-der-kryptowaehrung/100274413.html)*
 
 ## Trade, Tariffs & Sanctions
 
-### Chip alla Cina: Trump non firma, ma la legge passerà
-Trump ha detto che non firmerà l'Export Controls Modernization Act, ma lo lascerà diventare legge. Giudica il testo «cattivo e pericoloso», pochi giorni dopo aver detto che l'avrebbe firmato. Il Congresso lo ha approvato senza voti contrari (331 a 0 alla Camera). Il ministero del Commercio cinese ha promesso «contromisure risolute», senza dire quali.
+### Chip, i mercati agricoli temono la risposta cinese
+I future su soia e cereali, cioè i contratti per consegne future, sono scesi con forza: il grano ha perso il 2,3%. Il timore è che la Cina risponda alla nuova legge americana sui chip colpendo gli acquisti agricoli dagli Stati Uniti. Per ora Pechino ha promesso contromisure «risolute», senza annunciarne di specifiche.
 
-**Perché conta:** la legge impone di tracciare i chip per l'intelligenza artificiale contro il contrabbando. Spinge inoltre gli alleati a limitare la vendita alla Cina di macchine per produrli. È a rischio la tregua commerciale tra le due potenze. Secondo Axios, ripreso dal Sole 24 Ore, la Casa Bianca ha avvertito i repubblicani che la stretta rende «inevitabile» un attacco cinese a Taiwan.
+**Perché conta:** la legge, che Trump lascerà passare senza firmarla, vieta di vendere alla Cina i chip Nvidia più avanzati della famiglia Blackwell. Chiede anche sistemi per localizzare i chip esportati, contro il contrabbando. La Cina è un cliente decisivo per gli agricoltori americani, e quindi la soia è una leva politica.
 
-**Per l'Europa e l'Italia:** la più esposta è l'olandese ASML, leader nelle macchine per chip. Una ritorsione cinese potrebbe toccare le filiere europee.
+**Per l'Europa e l'Italia:** la legge punta a restringere anche le esportazioni di macchinari per fabbricare chip da parte degli alleati degli Stati Uniti. Sono quindi coinvolti i fornitori europei del settore.
 
-**Impatto sui mercati:** giù i titoli tecnologici. Secondo Bloomberg, crollano anche i future sui cereali per il timore che Pechino colpisca le importazioni agricole dagli USA.
+**Da seguire:** il 1° gennaio, quando la legge dovrebbe entrare in vigore, e le mosse di Pechino.
 
-**Da seguire:** l'entrata in vigore, attesa nei primi giorni di gennaio, e le mosse di Pechino.
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation), [Japan Times](https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/), [CNBC](https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html)*
 
-*Fonti: [FT](https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/casa-bianca-stretta-export-chip-inevitabile-attacco-cina-taiwan-AJwroOyC), [Global Times, posizione ufficiale cinese](https://www.globaltimes.cn/page/202612/1376901.shtml), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/grains-plunge-as-us-chip-curbs-risk-china-trade-retaliation)*
-
-### Singapore incrimina Megaspeed per i chip Nvidia
-La società di servizi cloud è accusata di aver aiutato a far arrivare in Cina di contrabbando chip avanzati di Nvidia. In caso di condanna rischia una multa.
-
-**Perché conta:** mostra che i divieti si possono aggirare passando da Paesi terzi, il problema che la nuova legge americana vuole affrontare.
-
-*Fonti: [Handelsblatt](https://www.handelsblatt.com/unternehmen/industrie/cloudanbieter-singapur-erhebt-anklage-gegen-megaspeed-wegen-nvidia-chips/100280532.html)*
+> **Contesto — una legge senza firma:** negli Stati Uniti, se il presidente non firma e non mette il veto entro dieci giorni, con il Congresso in sessione, il testo diventa legge. Trump l'ha definita «dannosa e pericolosa» per i rapporti con la Cina, ma ha scelto di non bloccarla.
 
 ## Energy & Critical Minerals
 
-### Gas su del 3% dopo l'attacco a Cuba
-Al TTF di Amsterdam, il mercato di riferimento europeo, il gas è passato da un calo in apertura a un rialzo di circa il 3%, a 65,75 euro al megawattora. Resta però sotto i livelli di una settimana fa (circa -8%). Il petrolio si muove poco: in mattinata il Brent era a 90,77 dollari al barile e il WTI, il greggio americano, a 81,13.
+### Gas di nuovo sopra i 66 euro con il freddo in arrivo
+Ad Amsterdam il TTF, il prezzo di riferimento europeo del gas, è salito di oltre il 3% e ha superato i 66 euro al megawattora, pur restando sotto di circa l'8% in una settimana. Pesano le previsioni di temperature più basse. Negli Stati Uniti è successo il contrario: il gas è crollato fino al 15% per le attese di clima mite.
 
-**Perché conta:** Cuba non è un grande produttore. Il rialzo riflette soprattutto il nervosismo per una nuova crisi, in un mercato già provato dalla guerra con l'Iran e dai problemi nello Stretto di Hormuz.
+**Perché conta:** secondo Gas Infrastructure Europe, il 27 dicembre gli stoccaggi dell'Unione erano pieni al 54,8%, contro una media di circa il 73% negli ultimi cinque anni. La Germania era al 45,4%. Scorte basse rendono i prezzi più sensibili a ogni ondata di freddo.
 
-**Per l'Europa e l'Italia:** il gas incide molto sul prezzo dell'elettricità italiana. Per ora i carburanti si muovono appena: secondo il ministero delle Imprese, la benzina self è a 1,865 euro al litro.
+**Per l'Europa e l'Italia:** dal 1° gennaio si fermano anche le importazioni di GNL (gas liquefatto trasportato via nave) russo con contratti a lungo termine. Un rincaro duraturo del gas si rifletterebbe su bollette e costi delle imprese.
 
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/28/petrolio-in-rialzo-e-scatto-del-gas-dopo-lattacco-usa-a-cuba_3b937d25-2a4a-4ad6-8db9-f31c227a40db.html)*
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/28/il-prezzo-del-gas-conferma-corsa-sopra-i-66-euro-al-megawattora_ba1ec811-3a8e-462b-a7d0-ffd0c239ca54.html), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts), Gas Infrastructure Europe*
 
-### Germania: consumi di petrolio giù dell'11%
-Nel 2026 i tedeschi hanno consumato circa l'11% di prodotti petroliferi in meno. Il gas, al netto dell'effetto del clima, è calato solo dello 0,3%. Le rinnovabili sono salite del 5,6% e il solare ha superato gli obiettivi.
+### Terre rare, la possibile arma di Pechino
+Il 23 dicembre Reuters ha riferito che la Cina valuta ampie restrizioni all'export di terre rare, fino a un possibile divieto, se la legge sui chip passerà. Non c'è ancora una decisione. Oggi i titoli delle società minerarie americane del settore sono saliti.
 
-**Perché conta:** secondo l'associazione di settore BDEW sono i prezzi alti a far risparmiare. Se i prezzi scendono, la tendenza potrebbe invertirsi.
+**Perché conta:** le terre rare sono metalli indispensabili per i magneti di auto elettriche, turbine eoliche e sistemi militari, e la Cina domina la filiera. Un blocco colpirebbe anche le industrie europee.
 
-*Fonti: [Handelsblatt](https://www.handelsblatt.com/unternehmen/energie/energie-iran-krieg-bremst-oel-und-gasverbrauch-in-deutschland/100273113.html)*
+*Fonti: [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-jump-trump-150850933.html)*
 
-### Dal 1° gennaio stop al GNL russo a lungo termine
-Venerdì scatta il divieto europeo di importare gas naturale liquefatto (GNL, trasportato via nave) dalla Russia con contratti di lungo periodo. Il gas russo via tubo seguirà più avanti nel 2027.
+### Petrolio, Cuba non provoca una fiammata
+Il greggio americano WTI cede circa l'1%, a 80 dollari al barile, e il Brent è indicato a 88 dollari. Le rilevazioni sul Brent però non coincidono: in mattinata era intorno a 90,7. Il fattore principale resta il Golfo, tra attacchi alle petroliere nello stretto di Hormuz e diplomazia bloccata con l'Iran.
 
-**Perché conta:** l'Europa rinuncia a una fonte mentre le forniture dal Qatar, importanti anche per l'Italia, restano condizionate dalla guerra.
-
-*Fonti: Consiglio dell'UE*
-
-### Reti elettriche, il collo di bottiglia britannico
-Nel Regno Unito i ritardi negli allacci alla rete minacciano il passaggio a bus e camion elettrici. Le aziende di trasporto chiedono la stessa priorità dell'industria pesante. Sulle materie prime, il rame resta forte (+1,5% in una settimana): è essenziale proprio per reti ed elettrificazione.
-
-*Fonti: [FT](https://www.ft.com/content/acf05267-6296-4b58-9af2-e6f9c1c47da8?syn-25a6b1a6=1)*
+*Fonti: [Zee Business](https://www.zeebiz.com/markets/commodities/news-crude-oil-prices-today-brent-near-91-wti-around-81-amid-us-iran-tensions-what-is-driving-prices-407728)*
 
 # Outlook
 
 ## Market Implications
 
-| Settore o attività | Pressione probabile | Motivo | Già nei prezzi? |
+| Asset o settore | Pressione probabile | Motivo | Già nei prezzi? |
 |---|---|---|---|
-| Difesa europea | Al rialzo | Cuba, riarmo, sconfinamenti | In buona parte, probabilmente |
-| Chip e tecnologia | Al ribasso | Legge USA, possibili ritorsioni | Solo in parte |
-| Banche europee | Mista | Tassi alti, rischio sul credito | Rialzi BCE già noti |
-| Auto e lusso | Mista, rischio al ribasso | Esposizione alla Cina | Ritorsioni non ancora |
-| Energetici (Eni) | Al rialzo | Gas, Hormuz | In parte |
-| Utility e reti | Mista | Tassi alti, investimenti in rete | In parte |
-| Spread BTP-Bund | Mista | Manovra in chiusura, rischio globale | Manovra probabilmente sì |
-| Tassi | Al rialzo | Inflazione da energia | Alcuni rialzi già attesi |
-| EUR/USD | Al ribasso | Dollaro come rifugio, Fed | In parte |
-| Petrolio e gas | Al rialzo, volatili | Iran, Cuba, stop al GNL russo | Stop europeo già noto |
-| Oro | Mista | Crisi contro dollaro forte e tassi | Oggi in calo |
-| Mercati emergenti | Al ribasso | Cuba, chip, dollaro | Prima reazione oggi |
+| Banche europee e italiane | Mista | Tassi alti aiutano i margini, ma pesano sul credito | In gran parte |
+| Difesa (Leonardo) | Al rialzo | Cuba, missile in Finlandia | In parte: Leonardo +1,71% |
+| Energia e utility | Mista | Gas su, petrolio giù | In parte |
+| Auto e lusso | Al ribasso (rischio) | Ritorsioni cinesi, terre rare | Poco chiaro |
+| Spread BTP-Bund | Stabile | Manovra verso l'approvazione | Sì: 105,8 punti |
+| Obbligazioni e tassi | Rendimenti alti | Banche centrali, domanda debole di titoli USA | In parte |
+| EUR/USD | Al ribasso | Dollaro forte | In parte |
+| Petrolio | Mista | Golfo teso, Cuba poco rilevante | Poco chiaro |
+| Gas europeo | Al rialzo | Freddo, scorte basse | In parte |
+| Oro | Al ribasso | Rendimenti alti | Oggi -1,1% |
+| Tech e AI | Al ribasso | Stretta sui chip | In parte |
+| Emergenti | Mista | Dollaro forte, debito brasiliano | In parte |
 
-**Cosa è già successo.** La reazione è stata netta in Asia (Seul -2,05%) e contenuta in Europa, dove Milano saliva dello 0,3% in una seduta con pochi scambi. Alle 13:43 i future sull'S&P 500 perdevano lo 0,6%.
+**Cosa è già successo.** La reazione a Cuba è stata contenuta: Milano +0,40%, S&P 500 -0,16%. I movimenti più forti hanno riguardato le materie prime: grano -2,3% e gas americano fino a -15%.
 
-**Cosa può succedere.** Il tema con più effetti economici sembra quello dei chip, perché tocca filiere globali e cereali. Cuba pesa soprattutto sull'umore degli investitori.
-
-**Cosa cambierebbe il quadro.** Contromisure cinesi sulle terre rare o un incidente a Hormuz peggiorerebbero le cose. Una risposta prudente di Pechino e dell'Avana le calmerebbe.
+**Cosa può cambiare.** Contromisure cinesi concrete, soprattutto sulle terre rare, o una nuova escalation nel Golfo peserebbero di più del raid di oggi. Un inverno mite e un'intesa tra Washington e Pechino ridurrebbero la pressione.
 
 ## Market Opportunities & Risks
 
-### Semiconduttori e AI
-**Cosa muove il tema:** la corsa agli investimenti nell'AI e, ora, lo scontro sui chip.
-**Chi è esposto:** ASML, STMicroelectronics, Technoprobe, Nvidia, ETF sui semiconduttori.
-**Rischi:** ritorsioni cinesi, vendite perse in Cina, attese di crescita troppo alte.
-**Orizzonte e prezzi:** la domanda di AI è un tema di lungo periodo, molto affollato; nel breve comanda la politica.
+### Obbligazioni: rendimenti alti
+**Cosa succede:** BTP decennali al 4,31% e titoli americani al 5,04%. **Strumenti esposti:** titoli di Stato, fondi ed ETF obbligazionari, banche e assicurazioni. **Opportunità e rischi:** le cedole sono più generose, ma se i tassi salgono ancora il prezzo dei titoli già emessi scende, soprattutto di quelli lunghi. **Orizzonte:** medio-lungo. **Quanto è già nei prezzi:** il mercato si aspetta altri rialzi della Fed; il rischio è che siano più numerosi del previsto.
 
-### Difesa
-**Cosa muove il tema:** riarmo europeo e crisi internazionali. La Germania ha autorizzato nel 2026 esportazioni di armi per 20,71 miliardi di euro (dato al 3 dicembre), un record.
-**Chi è esposto:** Leonardo, Rheinmetall, Thales, Fincantieri, ETF sulla difesa.
-**Rischi:** bilanci pubblici stretti, accordi di pace, consegne in ritardo, critiche politiche.
-**Orizzonte e prezzi:** tema di lungo periodo, ma noto da anni e in buona parte probabilmente già nei prezzi.
+### Metalli strategici
+**Cosa succede:** la minaccia cinese sulle terre rare. **Strumenti esposti:** società minerarie come MP Materials e Lynas, ETF sui metalli critici, industrie che usano magneti. **Cosa può andare storto:** se Washington e Pechino trovano un accordo, il rialzo può sgonfiarsi in fretta. È un settore piccolo e molto volatile. **Orizzonte:** il tema strategico è lungo, la reazione di oggi è di breve. Parte del rischio sembra già nei prezzi.
 
-*Fonti: [Handelsblatt](https://www.handelsblatt.com/politik/deutschland/waffenlieferungen-sprunghafter-anstieg-der-ruestungsexporte-auf-rekordhoehe/100280498.html)*
+### Gas e utility
+**Cosa succede:** scorte europee basse e freddo in arrivo. **Strumenti esposti:** future sul gas, produttori di energia, utility, industrie energivore come chimica, carta e ceramica. **Rischi:** un inverno mite o più navi di GNL farebbero scendere i prezzi. Le utility non guadagnano sempre dai rincari: dipende dai contratti e dagli interventi dei governi. **Orizzonte:** breve.
 
-### Titoli di Stato e BTP
-**Cosa muove il tema:** rendimenti alti (BTP decennale al 4,33%, Treasury americano al 5,02% all'ultima chiusura).
-**Chi è esposto:** BTP, Bund, Treasury, ETF obbligazionari, banche.
-**Rischi:** altri rialzi dei tassi, spread in allargamento e, per i titoli in dollari, il cambio.
-**Orizzonte e prezzi:** le cedole contano nel lungo periodo; nel breve i prezzi dipendono dalle banche centrali, e parte dei rialzi futuri è già attesa.
+### Criptovalute
+**Cosa succede:** bitcoin debole, perdite per chi ne ha accumulati molti e un nuovo furto. **Strumenti esposti:** bitcoin, ETF collegati, titoli come Coinbase e Strategy. **Rischi:** forti oscillazioni, attacchi informatici e possibili vendite forzate. Il rimbalzo settimanale (+3,6%) non basta a indicare un'inversione.
 
-### Energia
-**Cosa muove il tema:** gas caro, guerra, elettrificazione.
-**Chi è esposto:** Eni, TotalEnergies, Shell, gestori di reti come Snam e Terna, produttori di cavi come Prysmian, materie prime.
-**Rischi:** una tregua o un surplus di petrolio farebbero scendere i prezzi; i governi possono tassare gli extraprofitti o intervenire sulle tariffe.
-**Orizzonte e prezzi:** petrolio e gas sono scommesse volatili di breve periodo, le reti un tema più lento, sensibile ai tassi.
+### Investing basics: il rischio di cambio
+Chi vive in Italia e compra un titolo in dollari guadagna o perde anche sul cambio. Un esempio semplificato: un titolo americano rende il 5% in un anno, ma nello stesso periodo il dollaro perde il 5% sull'euro. Il guadagno in euro si azzera quasi del tutto.
 
-### Investing basics: la duration
-La duration misura quanto il prezzo di un'obbligazione reagisce ai tassi. In modo approssimato: con una duration di 8, se i rendimenti salgono di un punto il prezzo scende di circa l'8%, e viceversa.
+Vale anche al contrario: un dollaro che si rafforza aumenta il risultato. Esistono strumenti «coperti dal cambio» (*hedged*) che riducono questo effetto, ma la copertura ha un costo, legato anche alla differenza tra i tassi americani ed europei. Un rendimento più alto in un'altra valuta, quindi, non è automaticamente un affare migliore.
 
-Per questo anche un titolo di Stato può perdere valore se venduto prima della scadenza. Chi lo tiene fino alla fine riceve il capitale nominale, salvo insolvenza, ma l'inflazione può ridurne il potere d'acquisto.
-
-*Contenuto informativo, non è una raccomandazione di investimento.*
+*Contenuto a scopo informativo, non è una consulenza finanziaria personale.*
 
 ## Scenarios
 
 ### Cuba
-- **Base (probabile):** nessun altro raid a breve, come indicano due funzionari americani. Continuano pressione economica e scontro diplomatico.
-- **Positivo (poco probabile):** si apre un negoziato, con concessioni sui prigionieri politici e sul carburante.
-- **Negativo (poco probabile, ma grave):** un incidente o una ritorsione porta a un attacco molto più ampio.
+- **Base (probabile):** scontro diplomatico, nessuna risoluzione ONU per il veto americano, relazioni interrotte e minacce senza una guerra aperta.
+- **Positivo (poco probabile nel breve):** si apre un canale indiretto di negoziato e i raid si fermano.
+- **Negativo (poco probabile, ma possibile):** nuovi bombardamenti o una risposta cubana allargano il conflitto.
 
-**Segnali:** movimenti militari attorno all'isola, riunione all'ONU, mosse del nuovo Congresso dal 3 gennaio.
+**Segnali:** mosse militari, voti al Congresso sui poteri di guerra, eventuali mediatori.
 
-### Chip e rapporti tra Stati Uniti e Cina
-- **Base (probabile):** Pechino risponde con misure mirate, ma nessuno rompe formalmente la tregua prorogata al 10 luglio.
-- **Positivo (poco probabile):** la Cina si limita alle proteste e la legge viene applicata con cautela.
-- **Negativo (possibile):** stretta cinese su terre rare e acquisti agricoli, con danni alle industrie europee.
+### Chip e Cina
+- **Base (probabile):** la legge entra in vigore e Pechino risponde con misure mirate, senza rompere la tregua commerciale.
+- **Positivo (possibile):** un negoziato ammorbidisce l'applicazione della legge ed evita ritorsioni.
+- **Negativo (poco probabile, ma pesante):** la Cina blocca le terre rare o taglia gli acquisti agricoli, con danni anche per l'industria europea.
 
-**Segnali:** annunci di Pechino dopo il 1° gennaio, licenze sulle terre rare, nuove regole americane per gli alleati e quindi per ASML.
+**Segnali:** annunci del governo cinese, licenze per le terre rare, ordini di soia americana.
 
-### Iran ed energia
-- **Base (probabile):** stallo, attacchi alle petroliere e greggio che continua comunque a uscire dal Golfo. I prezzi restano alti e instabili.
-- **Positivo (improbabile a breve):** un compromesso su sanzioni e blocco navale riapre il dialogo e raffredda gas e petrolio.
-- **Negativo (possibile):** le forniture attraverso Hormuz si riducono molto e i prezzi salgono bruscamente, alimentando l'inflazione.
+### Energia per l'inverno
+- **Base (probabile):** gas instabile, guidato soprattutto dal meteo.
+- **Positivo (possibile):** clima mite e più navi di gas liquefatto fanno scendere i prezzi.
+- **Negativo (possibile):** freddo prolungato e attacchi a impianti o navi nel Mar Rosso e a Hormuz causano un forte rincaro.
 
-**Segnali:** posizioni sul blocco navale, frequenza degli attacchi, prezzo del gas.
+**Segnali:** livello degli stoccaggi, previsioni del tempo, attacchi ai terminali petroliferi sauditi.
 
 ## What to Watch
 
 | Data | Evento | Perché conta |
 |---|---|---|
-| Mar 29 dicembre | Voto finale sulla manovra | Evita l'esercizio provvisorio |
-| Mer 30 dicembre | Verbali della Fed (ore 20 italiane) | Ritmo dei prossimi rialzi |
-| Gio 31 dicembre | PMI cinese | Stato dell'industria |
-| Gio 31 dicembre | Scade il mandato di UNIFIL | Sicurezza dei soldati nel Libano del sud |
-| A Capodanno | Tregua di 48 ore in Ucraina | Test per la mediazione americana |
-| Ven 1° gennaio | Legge USA sui chip; stop al GNL russo a lungo termine | Commercio ed energia |
-| Ven 1° gennaio | Cina alla guida dei BRICS, Lituania del Consiglio UE | Nuove priorità |
-| Sab 2 gennaio | Lancio del portafoglio digitale tedesco | Sicurezza dell'identità digitale |
-| Dom 3 gennaio | Nuovo Congresso USA | Poteri di guerra su Cuba |
-| Lun 4 gennaio | Scadenza dell'avviso aereo su Cuba | Voli, salvo proroghe |
-| Mar 5 gennaio | [Inflazione Istat di dicembre](https://www.istat.it/wp-content/uploads/2026/12/CS_Prezzi-al-consumo_Def_Novembre2026.pdf) | Carovita in Italia |
+| Mar 29 dic | Voto finale sulla manovra | Evita l'esercizio provvisorio |
+| Mar 29 dic, 16:00 | Consiglio di Sicurezza ONU su Cuba | Europa costretta a esporsi |
+| Mer 30 dic, 20:00 | Verbali della Fed | Indizi sui prossimi tassi |
+| Gio 31 dic | PMI ufficiali in Cina | Stato dell'economia cinese |
+| Gio 31 dic | Scade il mandato di UNIFIL in Libano | Partecipa l'Italia |
+| Ven 1 gen | Lituania alla guida del Consiglio UE; Cina alla guida dei BRICS | Cambiano le agende |
+| Ven 1 gen | Stop al GNL russo con contratti lunghi | Forniture europee |
+| Inizio gennaio | Legge USA sui chip | Possibili ritorsioni cinesi |
+| Dom 3 gen | Inizia il nuovo Congresso USA | Nuovi equilibri anche su Cuba |
+
+Poco oltre, il 6 gennaio, è attesa la stima dell'inflazione di dicembre nell'area euro.
 
 ## Explained
 
-### I controlli sulle esportazioni di chip
-Sono regole che stabiliscono cosa si può vendere, a chi e con quale permesso. Funzionano così: si individuano i prodotti sensibili, si richiede una licenza o si vieta la vendita, poi si controlla dove finiscono. La nuova legge chiede anche sistemi per localizzare i chip. È come un pacco tracciato che non può cambiare indirizzo.
+### Il veto al Consiglio di Sicurezza
+Il Consiglio è l'organo dell'ONU che si occupa di pace e guerra. Ha 15 membri, di cui cinque permanenti: Stati Uniti, Russia, Cina, Francia e Regno Unito. Per approvare una risoluzione servono almeno nove voti e nessun no dei permanenti. È come un condominio in cui cinque proprietari possono bloccare da soli ogni delibera. Per questo domani su Cuba si potrà discutere, ma gli Stati Uniti potranno fermare qualsiasi testo. **Numero chiave:** 5 veti.
 
-Il caso Megaspeed a Singapore mostra il rischio di passaggi da Paesi terzi. Trump non ha firmato né messo il veto: in questo caso, trascorsi dieci giorni, il testo diventa legge. **Numero chiave:** 331 a 0, il voto della Camera.
+### Rendimenti e prezzo delle obbligazioni
+Un'obbligazione è un prestito che paga una cedola, cioè un interesse. Se i nuovi titoli offrono di più, quelli vecchi diventano meno appetibili: per venderli bisogna abbassare il prezzo. È come rivendere un abbonamento caro quando ne esce uno più conveniente. Quindi rendimenti in salita significano prezzi in discesa, e nuovo debito più costoso per gli Stati. **Numero chiave:** 5,04%, il decennale americano.
 
-### Il TTF e la bolletta elettrica
-Il TTF è il mercato olandese che fa da riferimento per il prezzo del gas in Europa. L'elettricità all'ingrosso si vende con un'asta: si usano prima le centrali più economiche, poi le più care. L'ultima necessaria fissa il prezzo per tutte, e in Italia spesso è a gas.
+### I controlli sull'export di chip
+Uno Stato decide quali tecnologie si possono vendere e a chi. La nuova legge americana agisce su tre piani: vieta i chip più avanzati alla Cina, chiede di localizzare quelli esportati e limita le macchine per produrli, anche quelle degli alleati. È come negare non solo il pane, ma anche il forno. Pechino può rispondere con ciò che controlla, come le terre rare. **Numero chiave:** 3 leve, cioè chip, tracciamento e macchinari.
 
-È come se l'ultimo taxi chiamato decidesse la tariffa di tutta la fila. Per questo una crisi lontana può arrivare in bolletta. **Numero chiave:** 65,75 euro al megawattora, il prezzo di oggi.
-
-### Lo spread
-È la distanza tra il rendimento del titolo di Stato italiano a dieci anni e quello tedesco, considerato il più sicuro. Se gli investitori si fidano meno, vendono BTP: il prezzo scende, il rendimento sale e lo spread si allarga.
-
-È come il sovrapprezzo che una banca chiede a un cliente ritenuto più rischioso. Oggi il BTP rende il 4,33% e il Bund il 3,26%. La Francia paga più dell'Italia. **Numero chiave:** 107 punti, cioè 1,07 punti percentuali.
+### Gli stoccaggi di gas
+Sono grandi depositi sotterranei, spesso vecchi giacimenti. Si riempiono nei mesi caldi e si svuotano d'inverno. Funzionano come una dispensa: se è mezza vuota, basta un imprevisto per dover comprare in fretta, a qualunque prezzo. Il riferimento europeo di quel prezzo è il TTF di Amsterdam. **Numero chiave:** 54,8% di riempimento nell'UE al 27 dicembre.
 
 ## Glossary
 
-- **Voto di fiducia:** voto su cui il governo mette in gioco la propria permanenza.
-- **Esercizio provvisorio:** spesa pubblica limitata quando il bilancio non è approvato in tempo.
-- **Future:** contratto per comprare o vendere in futuro a un prezzo fissato oggi.
-- **PMI:** sondaggio tra le imprese; sopra 50 indica espansione.
-- **PCE:** indice dei prezzi dei consumi, preferito dalla Fed.
+- **Esercizio provvisorio:** regime di spesa limitata se il bilancio non è approvato entro dicembre.
+- **Zona grigia:** azioni ostili, come sabotaggi, sotto la soglia della guerra.
+- **Houthi:** milizia yemenita alleata dell'Iran.
+- **Terre rare:** metalli essenziali per magneti, elettronica e armamenti.
 - **GNL:** gas naturale liquefatto, trasportato via nave.
-- **Terre rare:** metalli essenziali per elettronica e difesa.
-- **ASML:** azienda olandese che domina le macchine per produrre chip avanzati.
+- **VIX:** indice che misura il nervosismo della Borsa americana.
+- **PMI:** sondaggio tra le imprese; sopra 50 indica espansione.
+- **BRICS:** gruppo di grandi economie emergenti, tra cui Cina, India, Russia e Brasile.
 - **UNIFIL:** missione dell'ONU nel sud del Libano.
-- **RSF:** paramilitari sudanesi in guerra con l'esercito.
-- **BRICS:** gruppo di grandi economie emergenti, tra cui Cina, India e Brasile.
+- **Kh-101:** missile da crociera russo a lungo raggio.
+- **IRIDE:** programma italiano di satelliti per osservare la Terra.

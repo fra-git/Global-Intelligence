@@ -1,101 +1,101 @@
 {
   "edition": "DAILY",
-  "generated_at": "2026-12-28T13:44:34.012678+00:00",
+  "generated_at": "2026-12-28T21:41:28.626595+00:00",
   "mode": "ai",
   "desks": {
     "europe": {
       "mode": "ai",
       "model": "claude-sonnet-5-6",
       "web_tool_calls": 0,
-      "turns": 26,
+      "turns": 20,
       "usage": {
-        "input_tokens": 10,
-        "output_tokens": 14568,
-        "cache_read_input_tokens": 105769,
-        "cache_creation_input_tokens": 38529
+        "input_tokens": 8,
+        "output_tokens": 13452,
+        "cache_read_input_tokens": 76337,
+        "cache_creation_input_tokens": 37108
       },
       "session_ids": [
-        "e88e958c-aca9-43e3-bf25-9a2c4d3bfa5c"
+        "17bb7c4f-90f2-4fd7-b0b0-e2f1861a10cc"
       ],
       "repair": null,
       "missing": [],
-      "words": 1905,
+      "words": 1647,
       "feed_items": 45
     },
     "powers": {
       "mode": "ai",
       "model": "claude-sonnet-5-6",
       "web_tool_calls": 0,
-      "turns": 19,
+      "turns": 10,
       "usage": {
         "input_tokens": 8,
-        "output_tokens": 11143,
-        "cache_read_input_tokens": 60503,
-        "cache_creation_input_tokens": 28572
+        "output_tokens": 9314,
+        "cache_read_input_tokens": 62202,
+        "cache_creation_input_tokens": 22135
       },
       "session_ids": [
-        "ffc3541e-9175-4d1a-ad95-aa0ace3b5a2d"
+        "f1ecb690-578a-4f53-8ebb-d8bd6924de6d"
       ],
       "repair": null,
       "missing": [],
-      "words": 1374,
+      "words": 1170,
       "feed_items": 45
     },
     "world": {
       "mode": "ai",
       "model": "claude-sonnet-5-6",
       "web_tool_calls": 0,
-      "turns": 13,
+      "turns": 10,
       "usage": {
         "input_tokens": 8,
-        "output_tokens": 12065,
-        "cache_read_input_tokens": 59786,
-        "cache_creation_input_tokens": 26775
+        "output_tokens": 13309,
+        "cache_read_input_tokens": 66518,
+        "cache_creation_input_tokens": 28774
       },
       "session_ids": [
-        "445d90c2-4de0-425c-8d48-05ad077c3c96"
+        "b0342e6b-bfc6-43c3-8f2c-4de56dc30fbf"
       ],
       "repair": null,
       "missing": [],
-      "words": 1692,
+      "words": 1612,
       "feed_items": 45
     },
     "sectech": {
       "mode": "ai",
       "model": "claude-sonnet-5-6",
       "web_tool_calls": 0,
-      "turns": 29,
+      "turns": 32,
       "usage": {
         "input_tokens": 10,
-        "output_tokens": 15637,
-        "cache_read_input_tokens": 104887,
-        "cache_creation_input_tokens": 33735
+        "output_tokens": 17703,
+        "cache_read_input_tokens": 122313,
+        "cache_creation_input_tokens": 44059
       },
       "session_ids": [
-        "997d7a82-f33e-495a-859d-81e5a11a13c2"
+        "b954dbd7-f4f6-4232-8f95-706ad1efa5dc"
       ],
       "repair": null,
       "missing": [],
-      "words": 1885,
+      "words": 1878,
       "feed_items": 45
     },
     "economy": {
       "mode": "ai",
       "model": "claude-sonnet-5-6",
       "web_tool_calls": 0,
-      "turns": 32,
+      "turns": 11,
       "usage": {
-        "input_tokens": 16,
-        "output_tokens": 18384,
-        "cache_read_input_tokens": 224513,
-        "cache_creation_input_tokens": 37887
+        "input_tokens": 6,
+        "output_tokens": 12604,
+        "cache_read_input_tokens": 47782,
+        "cache_creation_input_tokens": 27763
       },
       "session_ids": [
-        "7f7b3fc2-7388-4664-88cf-cf1f1bf96ab3"
+        "28c349b4-a80a-4d9a-bd16-15b19515e464"
       ],
       "repair": null,
       "missing": [],
-      "words": 2043,
+      "words": 1826,
       "feed_items": 45
     },
     "editor": {
@@ -104,38 +104,38 @@
       "web_tool_calls": 0,
       "turns": 7,
       "usage": {
-        "input_tokens": 6,
-        "output_tokens": 12874,
-        "cache_read_input_tokens": 75205,
-        "cache_creation_input_tokens": 39745
+        "input_tokens": 8,
+        "output_tokens": 15337,
+        "cache_read_input_tokens": 108441,
+        "cache_creation_input_tokens": 36762
       },
       "session_ids": [
-        "8ab97b1a-9abc-4e7d-94cf-929a62776840"
+        "b88af8f8-f342-4a48-96ea-ae6102511add"
       ],
       "repair": null,
       "missing": [],
-      "words": 1516
+      "words": 1459
     }
   },
   "usage_total": {
-    "input_tokens": 58,
-    "output_tokens": 84671,
-    "cache_read_input_tokens": 630663,
-    "cache_creation_input_tokens": 205243
+    "input_tokens": 48,
+    "output_tokens": 81719,
+    "cache_read_input_tokens": 483593,
+    "cache_creation_input_tokens": 196601
   },
   "fallback_sections": [],
-  "words": 10768,
+  "words": 9945,
   "pages": 26,
-  "phone_pages": 38,
-  "feed_items": 261,
+  "phone_pages": 37,
+  "feed_items": 311,
   "feed_status": {
     "BBC World": "ok (23)",
     "BBC Europe": "ok (23)",
     "BBC Middle East": "ok (29)",
-    "BBC Africa": "ok (31)",
+    "BBC Africa": "ok (32)",
     "BBC Latin America": "ok (16)",
     "BBC Asia": "ok (17)",
-    "BBC US & Canada": "ok (28)",
+    "BBC US & Canada": "ok (31)",
     "BBC Technology": "ok (21)",
     "The Economist Europe": "ok (300)",
     "The Economist Middle East & Africa": "ok (300)",
@@ -146,15 +146,15 @@
     "The Economist Science & Technology": "ok (300)",
     "Politico Europe": "error: HTTPError",
     "ANSA Top News": "ok (10)",
-    "ANSA Economia": "ok (36)",
-    "ANSA Politica": "ok (6)",
+    "ANSA Economia": "ok (48)",
+    "ANSA Politica": "ok (11)",
     "Il Sole 24 Ore Italia": "ok (12)",
     "Il Sole 24 Ore Economia": "ok (12)",
     "Il Sole 24 Ore Mondo": "ok (8)",
     "Bloomberg Markets": "ok (20)",
     "Bloomberg Politics": "ok (20)",
-    "Bloomberg Technology": "ok (11)",
-    "Bloomberg Economics": "ok (9)",
+    "Bloomberg Technology": "ok (15)",
+    "Bloomberg Economics": "ok (8)",
     "FT World": "ok (25)",
     "FT Markets": "ok (25)",
     "FT Technology": "ok (25)",
@@ -181,7 +181,7 @@
     "War on the Rocks": "ok (100)",
     "The Record (cyber)": "ok (5)",
     "MIT Technology Review": "ok (10)",
-    "SpaceNews": "ok (10)",
+    "SpaceNews": "ok (9)",
     "C4ISRNET": "ok (10)",
     "NASA News": "ok (10)",
     "ECB Press": "ok (15)",
@@ -191,10 +191,10 @@
     {
       "chat": "8878562919",
       "message_ids": [
-        78,
-        79
+        80,
+        81
       ],
-      "at": "2026-12-28T13:50:26.620643+00:00"
+      "at": "2026-12-28T21:47:00.563127+00:00"
     }
   ]
 }
