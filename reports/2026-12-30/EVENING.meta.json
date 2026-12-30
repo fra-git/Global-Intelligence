@@ -1,47 +1,47 @@
 {
   "edition": "EVENING",
-  "generated_at": "2026-12-30T00:58:27.562958+00:00",
+  "generated_at": "2026-12-30T18:46:24.926010+00:00",
   "mode": "ai",
   "desks": {
     "evening": {
       "mode": "ai",
       "model": "claude-sonnet-5-6",
       "web_tool_calls": 0,
-      "turns": 15,
+      "turns": 19,
       "usage": {
-        "input_tokens": 6,
-        "output_tokens": 17924,
-        "cache_read_input_tokens": 53104,
-        "cache_creation_input_tokens": 40280
+        "input_tokens": 8,
+        "output_tokens": 19573,
+        "cache_read_input_tokens": 87046,
+        "cache_creation_input_tokens": 43044
       },
       "session_ids": [
-        "497ddad7-896a-4105-9e57-bd3acf4aeaeb"
+        "d87fc6f5-3719-45c1-9733-91057b23874b"
       ],
       "repair": null,
       "missing": [],
-      "words": 2266,
+      "words": 2537,
       "feed_items": 60
     }
   },
   "usage_total": {
-    "input_tokens": 6,
-    "output_tokens": 17924,
-    "cache_read_input_tokens": 53104,
-    "cache_creation_input_tokens": 40280
+    "input_tokens": 8,
+    "output_tokens": 19573,
+    "cache_read_input_tokens": 87046,
+    "cache_creation_input_tokens": 43044
   },
   "fallback_sections": [],
-  "words": 2278,
+  "words": 2549,
   "pages": 5,
-  "phone_pages": 7,
-  "feed_items": 184,
+  "phone_pages": 8,
+  "feed_items": 317,
   "feed_status": {
-    "BBC World": "ok (28)",
-    "BBC Europe": "ok (21)",
-    "BBC Middle East": "ok (29)",
-    "BBC Africa": "ok (32)",
-    "BBC Latin America": "ok (15)",
+    "BBC World": "ok (33)",
+    "BBC Europe": "ok (22)",
+    "BBC Middle East": "ok (30)",
+    "BBC Africa": "ok (31)",
+    "BBC Latin America": "ok (19)",
     "BBC Asia": "ok (17)",
-    "BBC US & Canada": "ok (24)",
+    "BBC US & Canada": "ok (25)",
     "BBC Technology": "ok (21)",
     "The Economist Europe": "ok (300)",
     "The Economist Middle East & Africa": "ok (300)",
@@ -52,15 +52,15 @@
     "The Economist Science & Technology": "ok (300)",
     "Politico Europe": "error: HTTPError",
     "ANSA Top News": "ok (10)",
-    "ANSA Economia": "ok (39)",
-    "ANSA Politica": "ok (11)",
+    "ANSA Economia": "ok (42)",
+    "ANSA Politica": "ok (9)",
     "Il Sole 24 Ore Italia": "ok (12)",
-    "Il Sole 24 Ore Economia": "ok (10)",
-    "Il Sole 24 Ore Mondo": "ok (7)",
+    "Il Sole 24 Ore Economia": "ok (12)",
+    "Il Sole 24 Ore Mondo": "ok (9)",
     "Bloomberg Markets": "ok (20)",
     "Bloomberg Politics": "ok (20)",
     "Bloomberg Technology": "ok (20)",
-    "Bloomberg Economics": "ok (6)",
+    "Bloomberg Economics": "ok (11)",
     "FT World": "ok (25)",
     "FT Markets": "ok (25)",
     "FT Technology": "ok (25)",
@@ -97,10 +97,10 @@
     {
       "chat": "8878562919",
       "message_ids": [
-        88,
-        89
+        92,
+        93
       ],
-      "at": "2026-12-30T01:00:38.954431+00:00"
+      "at": "2026-12-30T18:48:51.057149+00:00"
     }
   ]
 }
