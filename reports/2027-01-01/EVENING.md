@@ -1,156 +1,146 @@
 # Evening Update
-*Friday 01 January 2027 — 01:57 Italy time*
+*Friday 01 January 2027 — 19:46 Italy time*
 
 # Evening Update
 
 ## What Changed Today
 
-- **Iran, petrolio di nuovo in corsa:** Teheran avverte che risponderà in modo «immediato e illimitato» a un attacco, mentre Trump valuta nuovi raid e non ha ancora deciso. L'Iran sostiene inoltre che sette petroliere hanno preso fuoco su mine nello Stretto di Hormuz, ma non ci sono conferme indipendenti. Il Brent ha chiuso a 90,26 dollari (+3,7%).
-- **Dazi al 35% sulle auto canadesi:** Trump alza dal 25% le tariffe su auto e componenti. Il premier Mark Carney le definisce ingiustificate: la filiera nordamericana è molto integrata.
-- **Wall Street chiude male il 2026:** l'S&P 500 ha perso lo 0,9% e il rendimento del titolo di Stato americano a 10 anni è salito al 5,20%. Il credito più caro pesa anche sull'Europa.
-- **Ucraina, la tregua in gran parte tiene:** Mosca e Kiev si accusano di violazioni, ma hanno completato un altro scambio di prigionieri. Secondo il Cremlino, gli inviati americani vogliono nuovi colloqui a gennaio.
-- **Mattarella: «Tornati ai tempi delle cannoniere»:** nel messaggio di fine anno il presidente ha difeso una pace che non sia «vassallaggio» e ha messo in guardia dal potere concentrato attraverso l'AI.
-- **Xi cambia tono su Taiwan:** nel discorso di Capodanno ha insistito sul dialogo pacifico per la «riunificazione», dopo parole di Trump che hanno allarmato Taipei.
-- **Cuba, la crisi si allarga alla politica americana:** dopo i raid, Trump ha ordinato di indagare su persone e gruppi legati all'Avana usando una legge anticomunista della Guerra fredda.
-- **Germania, benzina più cara da mezzanotte:** con la fine dello sconto fiscale i prezzi sono saliti di circa 12 centesimi al litro in un'ora.
+- **Iran, Trump frena ma non esclude i raid:** «Niente di imminente, ma l'Iran si sta comportando male», ha detto il presidente americano. Teheran risponde di essere «pronta alla guerra», e il Regno Unito ha ritirato temporaneamente il personale dell'ambasciata.
+- **Gaza, una giornata di raid molto pesante:** almeno 18 palestinesi uccisi, secondo medici e testimoni. Sul disarmo di Hamas ora c'è una scadenza, il 15 aprile, indicata dal ministro della Difesa israeliano.
+- **Cuba, le prove dell'intelligence non parlano di minaccia imminente:** i servizi americani descrivono un programma di droni in crescita. Non dicono però che l'Avana avesse deciso di attaccare, e questo indebolisce la giustificazione dei raid.
+- **Ucraina, tregua agli sgoccioli:** scade stasera alle 22:01 italiane. Kiev conta sei civili uccisi dal suo inizio e annuncia i primi caccia svedesi Gripen a febbraio.
+- **Cina, prima legge organica sull'intelligenza artificiale:** la bozza impone il controllo umano e prevede ritorsioni contro le restrizioni straniere. Pechino promette anche contromisure al divieto americano sulle sue auto.
+- **Germania, attacchi informatici alla politica:** la CDU, il partito del cancelliere Merz, ha spento una piattaforma interna su cui comparivano messaggi falsi. Il parlamento del Brandeburgo ha oscurato parte del sito.
+- **Kashmir e Tunisia, due stragi:** le valanghe nel Kashmir indiano hanno ucciso almeno 72 persone. Al largo della Tunisia sono morti almeno 25 migranti, tra cui molti bambini.
 
 ## Europe & Italy
 
-### Mattarella: la pace «non è vassallaggio»
-Nel suo dodicesimo messaggio di fine anno il presidente ha detto che «siamo tornati ai tempi delle cannoniere», cioè della politica fatta con la forza militare. Ha definito la pace «il primo diritto dei popoli», da non confondere con la sottomissione, e ha denunciato «forme di nuovo colonialismo». Sull'AI ha avvertito del rischio che il potere si concentri nelle mani di pochi.
+### Attacco alla piattaforma della CDU e a un parlamento regionale
+La sera di San Silvestro sulla piattaforma interna «CDU plus» è comparso più volte lo stesso messaggio critico contro Friedrich Merz, apparentemente firmato da sezioni locali. Le sezioni negano di averlo scritto. Il partito ha spento il portale ipotizzando un attacco. Il parlamento del Brandeburgo ha messo offline parte del sito per un possibile attacco a un fornitore di servizi. Finora non è stato indicato un responsabile.
 
-**Perché conta:** il messaggio apre un anno in cui l'Italia andrà al voto, con la politica estera e la difesa tra i temi più divisivi.
+**Perché conta:** arriva negli stessi giorni dei blocchi informatici di banche italiane e del fisco francese, ma non risultano collegamenti tra i casi.
 
-*Fonti: [Open](https://www.open.online/2026/12/31/mattarella-discorso-fine-anno-2026/)*
+*Fonti: [Handelsblatt](https://www.handelsblatt.com/politik/deutschland/bundespolitik-cyberangriffe-treffen-politik-landtage-und-cdu-betroffen/100137034.html)*
 
-### Macron si congeda, Merz annuncia riforme
-Nel suo ultimo messaggio di Capodanno da presidente, Emmanuel Macron ha ammesso: «Non siamo riusciti in tutto e me ne assumo la mia parte». Il cancelliere tedesco Friedrich Merz ha promesso per il 2027 riforme di sanità, assistenza e pensioni, e ha confermato il sostegno all'Ucraina.
+### La CSU vuole indebolire il mercato europeo della CO2
+La CSU, il partito bavarese alleato della CDU, chiede di alleggerire il sistema ETS, cioè i permessi a pagamento per le emissioni di CO2. Lo scrive in un documento per il ritiro di Seeon, dal 6 all'8 gennaio. Vuole anche incentivi alle auto elettriche legati alla produzione in Europa.
 
-**Per l'Europa e l'Italia:** nel 2027 la Francia sceglie il nuovo presidente. L'esito peserà sui rapporti con Roma e sulle scelte comuni dell'Unione.
+**Per l'Europa e l'Italia:** se la posizione passasse nel governo tedesco, chi chiede di rivedere l'ETS, Italia compresa, avrebbe un alleato pesante.
 
-*Fonti: [Ouest-France](https://www.ouest-france.fr/politique/emmanuel-macron/direct-video-vux-demmanuel-macron-suivez-la-derniere-allocution-du-31-decembre-du-president-de-la-republique-11a4167e-0535-11f2-a857-f1736a6d7287), [ZDF](https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html)*
+*Fonti: [Handelsblatt](https://www.handelsblatt.com/politik/deutschland/bundespolitik-cyberangriffe-treffen-politik-landtage-und-cdu-betroffen/100137034.html)*
 
-### Germania: l'AfD chiede di abbattere il «muro», e il pieno rincara
-Ulrich Siegmund, primo capo di governo regionale del partito di estrema destra AfD, ha chiesto «una chance equa» nel suo primo messaggio di fine anno in Sassonia-Anhalt. Vuole la fine del «Brandmauer», il rifiuto degli altri partiti di collaborare con l'AfD. Intanto sono scaduti lo sconto fiscale sui carburanti (16,7 centesimi al litro) e il limite di un solo aumento di prezzo al giorno.
+### Italia, il lavoro invecchia: a rischio 3 milioni di addetti
+Secondo Istat e Banca d'Italia, entro il 2040 il Paese rischia di perdere tre milioni di occupati e cinque milioni di persone in età da lavoro. Il ricambio generazionale è una sfida per il 30% delle aziende. Per il centro studi di Confindustria, l'81,2% delle imprese prevede misure per i giovani e il 77,1% per i più anziani.
 
-**Perché conta:** Siegmund guida dall'8 dicembre un governo di minoranza. È un banco di prova per tutta la politica tedesca.
+**Perché conta:** meno lavoratori significa meno crescita e più difficoltà a pagare le pensioni.
 
-*Fonti: [Handelsblatt](https://www.handelsblatt.com/politik/deutschland/neujahrsansprache-siegmund-bittet-geben-sie-uns-eine-faire-chance/100281265.html), [Handelsblatt](https://www.handelsblatt.com/politik/deutschland/kraftstoffkosten-spritpreise-springen-um-mitternacht/100281300.html)*
+*Fonti: [Il Sole 24 Ore](https://www.ilsole24ore.com/art/ricambio-generazionale-sfida-il-30percento-aziende-AJo6KF0C)*
 
-### La Lituania eredita la lite sui motori a benzina e diesel
-Vilnius guida da oggi il Consiglio dell'Unione Europea, l'organo dei governi, per sei mesi. Dall'Irlanda riceve il dossier irrisolto sullo stop alle nuove auto a combustione dal 2035, che la Germania vuole ammorbidire.
+### Mattarella, quasi 11 milioni davanti alla tv
+Il messaggio di fine anno ha avuto il 72,1% di share. Giorgia Meloni ha risposto che il governo lavora a un ordine mondiale «basato su pace e diritto», Elly Schlein l'ha definito «una bussola». Il presidente ha parlato anche di minacce nucleari e dell'«illusione» che un algoritmo permetta di controllare le escalation.
 
-**Per l'Europa e l'Italia:** il compromesso deciderà le regole per un'industria che in Italia conta molto, soprattutto nella componentistica.
-
-*Fonti: [Handelsblatt](https://www.handelsblatt.com/politik/international/stabwechsel-in-bruessel-russlands-nachbar-litauen-hat-eu-ratsvorsitz-uebernommen/100281303.html)*
+*Fonti: [ANSA](https://www.ansa.it/sito/notizie/topnews/2027/01/01/quasi-11-milioni-di-telespettatori-per-il-messaggio-di-fine-anno-di-mattarella_96f5f080-7c13-4742-a476-629f8efa3646.html), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/meloni-mattarella-lavoriamo-ordine-mondiale-basato-pace-e-diritto-schlein-il-discorso-e-bussola-il-nuovo-anno-AJG2o71C)*
 
 ### In breve
-- **Aiuti a Kiev:** in Gazzetta Ufficiale il decreto che proroga l'invio di mezzi militari e civili e l'assistenza sanitaria agli sfollati ucraini ([Il Sole 24 Ore](https://www.ilsole24ore.com/art/ucraina-decreto-gazzetta-prorogata-l-assistenza-sanitaria-gli-sfollati-AJelEl1C)).
-- **Autostrade:** da oggi pedaggi su del 2,1%, con alcune tratte escluse ([Il Sole 24 Ore](https://www.ilsole24ore.com/art/autostrade-mit-primo-gennaio-aumento-pedaggi-21percento-AJeFos1C)).
-- **Melfi:** Logitech ha comunicato via email il licenziamento a 40 lavoratori dell'indotto Stellantis ([ANSA](https://www.ansa.it/sito/notizie/economia/2026/12/31/uilm-fismic-licenziati-via-email-40-lavoratori-della-logitech-di-melfi_a2168cd9-9e90-4d10-813c-098af87eca2f.html)).
-- **Polonia:** il premier Donald Tusk afferma che il drone caduto nel Paese era russo, contraddicendo Putin ([Handelsblatt](https://www.handelsblatt.com/politik/international/ukraine-berichte-ueber-verstoesse-gegen-neujahrs-waffenruhe-im-ukraine-krieg/27982126.html)).
+- **Rincari:** oltre ai pedaggi (+2,1%), crescono le accise sul tabacco e alcune tariffe telefoniche ([Il Sole 24 Ore](https://www.ilsole24ore.com/art/rincari-2027-pedaggi-sigarette-AJmEtK2C)).
+- **Saldi:** per Confcommercio interessano 16 milioni di famiglie, con un budget di 137 euro ([ANSA](https://www.ansa.it/sito/notizie/economia/2027/01/01/confcommercio-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_61af7343-5b37-4ef3-8c19-860867683748.html)).
+- **BCE:** Christine Lagarde, il cui mandato scade quest'anno, inizia il 2027 con l'inflazione ancora lontana dall'obiettivo del 2% ([Bloomberg](https://www.bloomberg.com/news/articles/2027-01-01/lagarde-2027-inflation-european-central-bank-ecb-goal)).
 
 ## World
 
-### Iran: «Siamo pronti alla guerra»
-Il ministro degli Esteri Abbas Araghchi ha detto che Teheran è pronta come mai prima. L'esercito esclude di accettare un conflitto «limitato». Secondo Axios, Trump ha riunito mercoledì i suoi responsabili della sicurezza senza decidere. La marina iraniana parla di 13 petroliere incendiate dalle mine in due notti.
+### Iran: diplomazia in movimento mentre Washington valuta
+Mercoledì Trump ha riunito i consiglieri per la sicurezza a Mar-a-Lago e dice di non aver deciso. Il ministro degli Esteri iraniano Abbas Araghchi sostiene che il Paese è più pronto che mai alla guerra, ma lascia aperta la via diplomatica. Secondo Axios, domenica arriveranno a Teheran i ministri degli Esteri di Arabia Saudita, Egitto, Pakistan, Qatar e Turchia.
 
-**Perché conta:** da Hormuz passava prima della guerra circa un quinto del petrolio mondiale. Un nuovo attacco americano potrebbe provocare ritorsioni sulle navi.
+**Perché conta:** la guerra avviata da Stati Uniti e Israele il 28 febbraio 2026 è in stallo, con il blocco navale americano ancora attivo. Nuovi raid potrebbero riaccenderla.
 
-**Per l'Europa e l'Italia:** il rischio immediato è un rincaro di carburanti e gas.
+**Per l'Europa e l'Italia:** il rischio passa soprattutto dai prezzi di petrolio e gas.
 
-**Da seguire:** la decisione di Trump.
+*Fonti: [Al Jazeera](https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps), [Asharq Al-Awsat](https://english.aawsat.com/world/5359105-trump-says-no-attacks-imminent-iran-%E2%80%98misbehaving%E2%80%99), [FT](https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1)*
 
-*Fonti: [Al Jazeera](https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes), [Anadolu](https://www.aa.com.tr/en/energy/oil/oil-prices-extend-gains-to-over-5-as-iran-reports-7-tanker-fires-in-strait-of-hormuz/61993)*
+### Gaza, il conto alla rovescia sul disarmo
+I bilanci di oggi variano: almeno 18 morti per la BBC, 20 per Asharq Al-Awsat. Israele dice di colpire miliziani di Hamas. Il ministro della Difesa Avigdor Lieberman afferma che il Board of Peace, l'organismo guidato da Trump per Gaza, ha dato ad Hamas tempo fino al 15 aprile per consegnare le armi. Dopo, Israele si considererebbe libero di agire.
 
-### Stati Uniti contro Canada, la guerra dell'auto
-Il nuovo dazio del 35% colpisce anche la componentistica. La data di avvio sarà fissata dal segretario al Commercio. Trump ha annunciato anche tariffe ridotte per i costruttori che aprono nuovi impianti negli Stati Uniti.
+**Perché conta:** il nuovo premier Gadi Eisenkot, ex capo di stato maggiore, non ha cambiato linea su Hamas.
 
-**Perché conta:** è il segnale che Washington usa i dazi per spostare le fabbriche sul proprio territorio, anche a spese degli alleati.
+*Fonti: [BBC](https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o), [Asharq Al-Awsat](https://english.aawsat.com/arab-world/5359120-israeli-strikes-gaza-kill-20-highest-daily-toll-under-eisenkot)*
 
-**Per l'Europa e l'Italia:** sono esposti i gruppi che producono in Canada, tra cui Stellantis.
+### Cuba, la lettera dei servizi americani
+La lettera al Congresso dice che l'Avana lavora ai droni almeno dal 2019 e li produce dal 2022 circa. Avverte che, se il regime si sentisse minacciato, cittadini e interessi americani sarebbero a rischio. Un ufficiale cubano ammette la produzione di droni nel sito colpito, ma solo «a scopo difensivo». I Democratici contestano i raid, fatti senza il voto del Congresso.
 
-*Fonti: [ANSA](https://www.ansa.it/sito/notizie/topnews/2026/12/31/trump-rialza-al-35-i-dazi-su-auto-e-componentistica-dal-canada_0216eac7-ec5f-4b2a-a4a8-9767866ef67f.html), [FT](https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-auto-tariff-rate-for-firms-that-expand-us-production)*
+*Fonti: [AP/ABC](https://abcnews.com/US/wireStory/us-intel-agencies-brief-congress-provide-evidence-cuba-139298570), [Il Sole 24 Ore](https://www.ilsole24ore.com/art/l-avana-nell-impianto-colpito-usa-si-costruivano-droni-a-scopo-difensivo-AJOeiT2C)*
 
-### Russia e Ucraina: tregua fragile, 350 prigionieri per parte
-Kiev conta 3.940 violazioni russe e tre morti. Mosca attribuisce agli ucraini 420 violazioni, ma riconosce che i combattimenti sono calati. Nel messaggio di Capodanno Putin non ha proposto aperture e ha detto che la Russia prevarrà; Zelensky ha puntato sulla resistenza.
+### Ucraina, ultime ore di tregua
+Russia e Ucraina si accusano di migliaia di violazioni, anche se l'intensità dei combattimenti è calata. Volodymyr Zelensky dice che i primi Gripen arriveranno a febbraio e che Kiev tratta con Washington per 100 nuovi F-16. Secondo il Cremlino, gli inviati americani Witkoff e Kushner lavorano a nuovi negoziati.
 
-**Da seguire:** la scadenza intorno alla mezzanotte di oggi, ora di Mosca; un nuovo scambio il 7 gennaio, annunciato da Kiev ma non confermato da Mosca; i possibili colloqui ad Abu Dhabi.
+*Fonti: [CBC](https://cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906), [Handelsblatt](https://www.handelsblatt.com/politik/international/ukraine-sechs-tote-zivilisten-in-der-ukraine-verstoesse-gegen-die-waffenruhe/27982126.html)*
 
-*Fonti: [Handelsblatt](https://www.handelsblatt.com/politik/international/ukraine-berichte-ueber-verstoesse-gegen-neujahrs-waffenruhe-im-ukraine-krieg/27982126.html), [BBC](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo), [The Tribune](https://www.tribuneindia.com/news/world/putin-says-together-we-will-prevail-as-russia-welcomes-2027-amid-war-with-ukraine)*
-
-### Cuba: soldati all'Avana, polemica a Washington
-Dopo il raid americano di lunedì, mezzi militari sono comparsi nella capitale. Trump dice di lavorare per far uscire gli americani rimasti sull'isola. Ha confermato di aver ricevuto un'informativa israeliana su possibili droni cubani contro la sua residenza in Florida. Secondo Reuters, però, l'intelligence americana non ha confermato il trasferimento di droni iraniani all'Avana.
-
-*Fonti: [BBC](https://www.bbc.co.uk/news/articles/c6d99l5721g3o), [Al Jazeera](https://www.aljazeera.com/latin-america/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-31/trump-cold-war-law-probe-cuba-democratic-socialists-america-dsa-communist-control-act)*
-
-### Cina: mano tesa a Taiwan, stretta sulla finanza
-Un anno fa Xi definiva la riunificazione «inarrestabile»; ora insiste sul percorso pacifico, senza rinunciare all'obiettivo. Il Parlamento cinese ha intanto approvato una legge che rafforza il controllo del Partito comunista sulla finanza. Dal 1° aprile gli operatori stranieri non autorizzati non potranno offrire servizi finanziari in Cina.
-
-*Fonti: [Japan Times](https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/), [Al Jazeera](https://www.aljazeera.com/asia-pacific/), [Handelsblatt](https://www.handelsblatt.com/politik/international/neues-gesetz-china-reguliert-finanzsektor-kuenftig-schaerfer/100281247.html)*
-
-### Africa e America Latina in breve
-- **Congo:** governo e alleanza ribelle annunciano una «pausa umanitaria», che potrebbe aprire l'accesso a zone colpite da Ebola.
-- **Sudan:** un drone ha colpito un hotel nell'est del Paese, uccidendo un cameraman di Al Jazeera ([Al Jazeera](https://www.aljazeera.com/africa/)).
-- **Brasile, Colombia, Panama:** Lula lascia Marina Silva fuori dal nuovo governo; il presidente colombiano annuncia un'offensiva dopo un attacco con droni; l'ex presidente panamense Martinelli è condannato a 10 anni per riciclaggio ([Al Jazeera](https://www.aljazeera.com/latin-america/)).
+### In breve
+- **Stati Uniti e Canada:** il premier Mark Carney definisce ingiustificati i dazi al 35% su auto e componenti. Trump dice che un accordo «probabilmente» si farà ([Il Sole 24 Ore](https://www.ilsole24ore.com/art/trump-rialzo-dazi-import-automotive-canada-bando-auto-cinesi-pechino-reagisce-AJoNc81C)).
+- **Cina:** il gigante immobiliare Country Garden sospende di nuovo i pagamenti sul debito estero, dopo un anno di ristrutturazione ([Handelsblatt](https://www.handelsblatt.com/finanzen/immobilien/immobilien-chinesischer-immobilienriese-country-garden-setzt-erneut-zahlungen-aus/100281360.html)).
+- **Libano:** a Beirut sostenitori di Hezbollah hanno aggredito soldati e polizia durante proteste antigovernative, ferendo 24 agenti ([Bloomberg](https://www.bloomberg.com/news/articles/2027-01-01/hezbollah-supporters-attack-security-forces-in-lebanon-s-capital)).
+- **Africa:** il Ghana affida a un'azienda cinese un'autostrada da 3 miliardi di dollari ([Bloomberg](https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway)). La Nigeria richiama l'ambasciatore all'ONU che aveva promesso sostegno a Cuba senza autorizzazione ([Bloomberg](https://www.bloomberg.com/news/articles/2027-01-01/nigeria-recalls-un-envoy-over-unauthorized-remarks-on-cuba)).
+- **Indonesia:** parte un nuovo controllo sulle esportazioni di olio di palma, carbone e ferroleghe ([Bloomberg](https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight)).
 
 ## Markets Close
 
-Giovedì Milano e Francoforte erano chiuse: il FTSE MIB termina il 2026 a 51.683 punti. Le altre Borse europee hanno fatto una seduta breve e con pochi scambi.
+Oggi le Borse europee e americane erano chiuse per Capodanno. I dati sono quelli dell'ultima seduta disponibile.
 
-| Mercato | Chiusura | Variazione del giorno |
+| Mercato | Livello | Variazione |
 |---|---|---|
-| Parigi | circa 8.377 | -0,32% |
-| Londra | circa 10.954 | +0,05% |
-| S&P 500 | 7.265,61 | -0,90% |
+| FTSE MIB | 51.683 | +0,19% |
+| DAX | 26.585 | +0,35% |
+| CAC 40 | 8.378 | -0,32% |
+| S&P 500 | 7.266 | -0,90% |
 | Nasdaq 100 | 27.264 | -1,06% |
-| Treasury 10 anni | 5,20% | da 5,06% |
-| Euro/dollaro | 1,06 | -0,30% |
-| Brent | 90,26 $ | +3,71% |
-| Gas europeo (TTF) | 66,62 €/MWh | +4,25% |
-| Rame (USA) | 6,03 $/libbra | +10,92% |
-| Oro | 3.588,90 $ | +1,56% |
+| Treasury USA 10 anni | 5,20% | in rialzo |
+| EUR/USD | 1,06 | -0,43% |
+| Brent | 90,33 $ | +3,8% |
+| Gas europeo (TTF) | 66,65 €/MWh | +4,3% |
+| Oro | 3.597 $ | +1,8% |
+| Rame USA | 5,98 $/libbra | +10,1% |
 
-**Perché si sono mossi:** petrolio e rame, spinto dai dazi americani, riaccendono i timori d'inflazione. Gli investitori si aspettano altri rialzi dei tassi dalla Federal Reserve, e il dollaro è ai massimi da marzo 2025. L'S&P 500 ha comunque guadagnato il 6,1% nell'anno.
+**Perché:** a muovere i prezzi sono stati il rischio Iran, il dazio americano sul rame e i rendimenti in salita. Una correzione: stamattina abbiamo scritto che il Brent ha chiuso il 2026 in rialzo del 7%. Sull'intero anno il rialzo è in realtà di circa il 48% ([The National](https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/)).
 
-**Cosa guardare:** oggi i mercati sono chiusi per festa. Alla riapertura di lunedì 4 i più esposti saranno energia, compagnie aeree, auto, tecnologia e chi usa molto rame, come i produttori di cavi. Un'escalation in Iran spingerebbe ancora greggio e gas.
-
-*Fonti: [Il Sole 24 Ore](https://www.ilsole24ore.com/art/borsa-europa-chiude-seduta-lieve-calo-ma-archivia-2026-positivo-rally-petrolio-AJDQlj1C), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears)*
+**Alla riapertura di lunedì:** i comparti più esposti sono energia e compagnie aeree (petrolio), auto con impianti in Canada come Stellantis (dazi), produttori e utilizzatori di rame, come l'industria dei cavi. I tassi alti pesano sui titoli tecnologici e sui Paesi molto indebitati. Secondo i dati LSEG, il mercato stima all'85% un rialzo di un quarto di punto della Federal Reserve a fine gennaio ([MarketScreener](https://www.marketscreener.com/news/week-ahead-for-fx-bonds-u-s-jobs-data-in-focus-in-first-trading-week-of-2027-ce7959d9db89f320)).
 
 ## Technology, Defence & Space
 
-### Chip per l'AI: la domanda corre ancora
-Le esportazioni della Corea del Sud sono cresciute a dicembre per il diciannovesimo mese di fila, trainate dai semiconduttori. Sandra Rivera, consigliera di Equinix (centri dati) ed ex dirigente Intel, prevede che nel 2027 la domanda di chip resterà molto superiore all'offerta.
+### La Cina scrive le regole dell'intelligenza artificiale
+Pechino ha pubblicato la bozza della sua prima legge organica sull'AI. I sistemi devono restare sotto controllo umano e, se diventano incontrollabili, possono essere distrutti. Sviluppatori e fornitori avrebbero più responsabilità. Il testo autorizza anche ritorsioni contro restrizioni straniere «discriminatorie».
 
-**Perché conta:** la Corea è uno dei primi produttori di chip di memoria, quindi il suo export è un termometro del boom dell'AI.
+**Perché conta:** la legge unisce sicurezza e competizione con gli Stati Uniti, che limitano l'accesso cinese ai chip avanzati.
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2027-01-01/south-korea-exports-rise-for-19th-month-on-historic-chip-boom), [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video)*
+**Per l'Europa e l'Italia:** l'UE ha già il suo AI Act. Le aziende europee che operano in Cina potrebbero dover rispettare due sistemi di regole diversi.
 
-### Cucinelli conferma il furto di dati e la richiesta di riscatto
-L'azienda ha ricevuto la richiesta il 30 dicembre e verifica se sia legata alla violazione già segnalata. Quella aveva esposto nomi, indirizzi e ordini dei clienti, ma secondo la società non carte di credito né password. Il gruppo criminale Emperador sostiene di aver colpito quattro marchi italiani del lusso, tra cui Gucci, Prada e Loro Piana, chiedendo in totale circa 1,6 milioni di dollari.
+**Da seguire:** le modifiche alla bozza prima dell'approvazione.
 
-**Per l'Europa e l'Italia:** chi ha comprato da questi marchi faccia attenzione a email o messaggi sospetti su ordini e spedizioni.
+*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law), [FT](https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1), [Handelsblatt](https://www.handelsblatt.com/politik/international/ki-gesetz-china-will-kontrollverlust-bei-ki-per-gesetz-verhindern/100281369.html)*
 
-*Fonti: [The Record](https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom)*
+### New York e Illinois: incidenti dell'AI da segnalare subito
+Nei due Stati entrano in vigore leggi che obbligano le grandi aziende di AI a segnalare rapidamente le violazioni di sicurezza.
 
-### Attacchi informatici, cinque Stati americani in emergenza
-La Virginia è il quinto Stato a dichiarare l'emergenza in dicembre, dopo attacchi alle agenzie per i servizi sociali e la fauna selvatica. Gli attacchi ai sistemi dei sussidi di disoccupazione stanno anche rendendo meno leggibili i dati sul lavoro.
+**Perché conta:** in attesa di regole federali più strette, di cui discuterà il nuovo Congresso, sono i singoli Stati a muoversi.
 
-**Perché conta:** un attacco informatico può bloccare servizi essenziali e perfino sporcare le statistiche su cui si decidono i tassi.
+*Fonti: [FT](https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1)*
 
-*Fonti: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week)*
+### Falle negli iPhone, gli hacker accelerano
+Secondo alcuni ricercatori, gruppi di hacker stanno cercando di sfruttare vulnerabilità di iOS scoperte di recente. Una tecnica potrebbe permettere di entrare negli account senza password né altre verifiche.
+
+**Per l'Europa e l'Italia:** conviene installare gli aggiornamenti del telefono.
+
+*Fonti: [Japan Times](https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/)*
 
 ### In breve
-- **Nvidia-Groq:** la startup Groq chiede di archiviare la causa sull'accordo da 20 miliardi di dollari con Nvidia, che prevedeva la licenza della tecnologia e il passaggio di personale ([FT](https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1)).
-- **Spazio:** la DARPA, l'agenzia di ricerca del Pentagono, studia se ricavare propellente per razzi dagli asteroidi ([Defense News](https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/)).
-- **Quotazioni:** secondo Gary Gensler, ex capo della SEC (l'autorità di Borsa americana), SpaceX, Anthropic e SK Hynix hanno raccolto circa l'80% del valore delle quotazioni del 2026 ([Bloomberg](https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video)).
+- **Sicurezza informatica:** con le minacce legate all'AI, gli stipendi dei massimi responsabili sono saliti del 50%, fino a diversi milioni di dollari ([FT](https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72?syn-25a6b1a6=1)).
+- **India:** il miliardario Gautam Adani vuole vendere modelli di AI e potenza di calcolo, oltre a gestire centri dati ([Bloomberg](https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers)).
+- **Spazio:** nessuna notizia rilevante nella giornata.
 
 ## Overnight & Tomorrow
 
-- **Asia:** è festa e le grandi Borse sono ferme. I rischi di queste ore sono geopolitici.
-- **Golfo:** attenzione a una decisione di Trump sull'Iran e a nuovi incidenti a Hormuz.
-- **Ucraina:** va verificato se la tregua reggerà fino alla scadenza. È prevista un'altra pausa per il Natale ortodosso, all'inizio della prossima settimana.
-- **Energia:** da oggi il divieto europeo sul gas liquefatto russo si estende ai contratti lunghi. Da osservare l'effetto sui prezzi, con le scorte già basse.
-- **Libano:** scaduto il mandato dei caschi blu di UNIFIL, cresce la pressione sull'esercito libanese perché affronti Hezbollah senza rompere la pace interna ([Al Jazeera](https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace)).
-- **Lunedì 4 gennaio:** riaprono i mercati, con la prima reazione ai dazi sul Canada e a ciò che sarà successo in Iran.
-- **Martedì 5 gennaio:** in Brasile è previsto l'insediamento di Lula per il nuovo mandato.
+- **Stasera, 22:01:** scade la tregua in Ucraina. Va visto se riprenderanno subito i grandi attacchi alle reti elettriche.
+- **Notte e weekend:** l'Iran è il rischio principale. Un raid a mercati chiusi si scaricherebbe sui prezzi alla riapertura.
+- **Sabato 2:** in Asia, attenzione alle eventuali contromisure cinesi sulle auto, annunciate ma senza data.
+- **Domenica 3:** si insedia il nuovo Congresso americano. A Teheran è attesa la missione dei cinque ministri degli Esteri.
+- **Lunedì 4:** riaprono le Borse. Dalle 7 è previsto il ritorno dei servizi online delle banche italiane servite dal consorzio CSE.
+- **Mercoledì 6:** stima dell'inflazione dell'eurozona a dicembre, dopo il 3,7% di novembre. È un dato decisivo per le prossime mosse della BCE.
+- **Venerdì 8:** dati sull'occupazione americana, gli ultimi di questo tipo prima della riunione della Fed del 26 e 27 gennaio.

@@ -1,43 +1,43 @@
 {
   "edition": "EVENING",
-  "generated_at": "2027-01-01T00:57:29.106131+00:00",
+  "generated_at": "2027-01-01T18:46:44.156285+00:00",
   "mode": "ai",
   "desks": {
     "evening": {
       "mode": "ai",
       "model": "claude-sonnet-5-6",
       "web_tool_calls": 0,
-      "turns": 38,
+      "turns": 16,
       "usage": {
-        "input_tokens": 14,
-        "output_tokens": 23989,
-        "cache_read_input_tokens": 242473,
-        "cache_creation_input_tokens": 59420
+        "input_tokens": 8,
+        "output_tokens": 17597,
+        "cache_read_input_tokens": 87022,
+        "cache_creation_input_tokens": 41539
       },
       "session_ids": [
-        "2624003e-ba2a-4110-b7bc-6b79da0655f3"
+        "32fdf8bd-ec52-42ad-b874-4d4939f32643"
       ],
       "repair": null,
       "missing": [],
-      "words": 2486,
+      "words": 2272,
       "feed_items": 60
     }
   },
   "usage_total": {
-    "input_tokens": 14,
-    "output_tokens": 23989,
-    "cache_read_input_tokens": 242473,
-    "cache_creation_input_tokens": 59420
+    "input_tokens": 8,
+    "output_tokens": 17597,
+    "cache_read_input_tokens": 87022,
+    "cache_creation_input_tokens": 41539
   },
   "fallback_sections": [],
-  "words": 2498,
+  "words": 2284,
   "pages": 5,
-  "phone_pages": 8,
-  "feed_items": 134,
+  "phone_pages": 7,
+  "feed_items": 144,
   "feed_status": {
-    "BBC World": "ok (37)",
-    "BBC Europe": "ok (23)",
-    "BBC Middle East": "ok (30)",
+    "BBC World": "ok (41)",
+    "BBC Europe": "ok (25)",
+    "BBC Middle East": "ok (31)",
     "BBC Africa": "ok (31)",
     "BBC Latin America": "ok (18)",
     "BBC Asia": "ok (17)",
@@ -52,15 +52,15 @@
     "The Economist Science & Technology": "ok (300)",
     "Politico Europe": "error: HTTPError",
     "ANSA Top News": "ok (10)",
-    "ANSA Economia": "ok (32)",
-    "ANSA Politica": "ok (10)",
+    "ANSA Economia": "ok (8)",
+    "ANSA Politica": "ok (16)",
     "Il Sole 24 Ore Italia": "ok (12)",
     "Il Sole 24 Ore Economia": "ok (12)",
-    "Il Sole 24 Ore Mondo": "ok (8)",
+    "Il Sole 24 Ore Mondo": "ok (7)",
     "Bloomberg Markets": "ok (20)",
-    "Bloomberg Politics": "ok (20)",
-    "Bloomberg Technology": "ok (16)",
-    "Bloomberg Economics": "ok (12)",
+    "Bloomberg Politics": "ok (18)",
+    "Bloomberg Technology": "ok (12)",
+    "Bloomberg Economics": "ok (7)",
     "FT World": "ok (25)",
     "FT Markets": "ok (25)",
     "FT Technology": "ok (25)",
@@ -97,10 +97,10 @@
     {
       "chat": "8878562919",
       "message_ids": [
-        100,
-        101
+        104,
+        105
       ],
-      "at": "2027-01-01T01:00:43.071250+00:00"
+      "at": "2027-01-01T18:48:55.070025+00:00"
     }
   ]
 }
